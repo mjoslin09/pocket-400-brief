@@ -1,122 +1,394 @@
 {
  "date": "2026-12-04",
  "asof": "Markets as of the Fri 4 Dec close",
- "refreshed": "Sat 5 Dec, 6:45am CT",
+ "refreshed": "Mon 7 Dec, 6:45am CT",
  "numbers": [
-  {"label": "S&P 500", "value": "7,297", "change": "−1.47% on the day", "dir": "down",
+  {
+   "label": "S&P 500",
+   "value": "7,297",
+   "change": "−1.47% on the day",
+   "dir": "down",
    "note": "Nasdaq −2.37%, Dow −0.77%, VIX 21.67",
-   "src": {"t": "Yahoo Finance: S&P 500 history", "u": "https://finance.yahoo.com/quote/%5EGSPC/history/", "paywall": false}},
-  {"label": "10-yr Treasury", "value": "5.02%", "change": "−6 bp on the day", "dir": "down",
+   "src": {
+    "t": "Yahoo Finance: S&P 500 history",
+    "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+    "paywall": false
+   }
+  },
+  {
+   "label": "10-yr Treasury",
+   "value": "5.02%",
+   "change": "−6 bp on the day",
+   "dir": "down",
    "note": "2-yr 4.80%; 2s10s +21 bp. CNBC market quote; Treasury par rate for 4 Dec not yet posted",
-   "src": {"t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs", "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html", "paywall": false}},
-  {"label": "Fed funds", "value": "3.75–4.00%", "change": "Next FOMC 9 Dec: ~94% a 25 bp hike", "dir": "flat",
+   "src": {
+    "t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs",
+    "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "paywall": false
+   }
+  },
+  {
+   "label": "Fed funds",
+   "value": "3.75–4.00%",
+   "change": "Next FOMC 9 Dec: ~94% a 25 bp hike",
+   "dir": "flat",
    "note": "Raised 25 bp on 17 Sep; ~6% for a 50 bp hike (CME FedWatch via CNBC)",
-   "src": {"t": "Federal Reserve: open market operations", "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm", "paywall": false}},
-  {"label": "WTI crude", "value": "$83.15", "change": "−$1.21 (−1.4%) on the day", "dir": "down",
+   "src": {
+    "t": "Federal Reserve: open market operations",
+    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "paywall": false
+   }
+  },
+  {
+   "label": "WTI crude",
+   "value": "$83.15",
+   "change": "−$1.21 (−1.4%) on the day",
+   "dir": "down",
    "note": "Front-month (Jan) futures; no second source",
-   "src": {"t": "Yahoo Finance: WTI crude history", "u": "https://finance.yahoo.com/quote/CL%3DF/history/", "paywall": false}},
-  {"label": "Brent crude", "value": "$91.63", "change": "−$1.31 (−1.4%) on the day", "dir": "down",
+   "src": {
+    "t": "Yahoo Finance: WTI crude history",
+    "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
+    "paywall": false
+   }
+  },
+  {
+   "label": "Brent crude",
+   "value": "$91.63",
+   "change": "−$1.31 (−1.4%) on the day",
+   "dir": "down",
    "note": "WTI–Brent spread about $8.50; no second source",
-   "src": {"t": "Yahoo Finance: Brent crude history", "u": "https://finance.yahoo.com/quote/BZ%3DF/history/", "paywall": false}},
-  {"label": "Henry Hub gas", "value": "$3.584/MMBtu", "change": "−$0.075 (−2.0%) on the day", "dir": "down",
+   "src": {
+    "t": "Yahoo Finance: Brent crude history",
+    "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
+    "paywall": false
+   }
+  },
+  {
+   "label": "Henry Hub gas",
+   "value": "$3.584/MMBtu",
+   "change": "−$0.075 (−2.0%) on the day",
+   "dir": "down",
    "note": "Front-month futures; no second source",
-   "src": {"t": "Yahoo Finance: Henry Hub gas history", "u": "https://finance.yahoo.com/quote/NG%3DF/history/", "paywall": false}},
-  {"label": "Dollar index", "value": "104.9", "change": "−0.13% on the day", "dir": "down",
+   "src": {
+    "t": "Yahoo Finance: Henry Hub gas history",
+    "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
+    "paywall": false
+   }
+  },
+  {
+   "label": "Dollar index",
+   "value": "104.9",
+   "change": "−0.13% on the day",
+   "dir": "down",
    "note": "EUR/USD 1.081",
-   "src": {"t": "Yahoo Finance: Dollar index history", "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/", "paywall": false}},
-  {"label": "HY / IG spreads", "value": "348 / 93 bp", "change": "0 / −1 bp", "dir": "flat", "asof": "2026-12-03",
+   "src": {
+    "t": "Yahoo Finance: Dollar index history",
+    "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+    "paywall": false
+   }
+  },
+  {
+   "label": "HY / IG spreads",
+   "value": "348 / 93 bp",
+   "change": "0 / −1 bp",
+   "dir": "flat",
+   "asof": "2026-12-03",
    "note": "Tight by history: credit markets open; latest reading is Thu 3 Dec",
-   "src": {"t": "FRED: ICE BofA US High Yield OAS", "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "paywall": false}}
+   "src": {
+    "t": "FRED: ICE BofA US High Yield OAS",
+    "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+    "paywall": false
+   }
+  }
  ],
  "drivers": [
-  {"title": "AI selloff hits Nasdaq",
+  {
+   "title": "AI selloff hits Nasdaq",
    "text": "The Nasdaq fell 2.37% and the S&P 500 1.47%. A WSJ report said OpenAI ended November about 20% below its internal revenue target, and Nvidia and AMD each fell more than 7% in afternoon trading.",
-   "src": {"t": "News Beep: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower", "u": "https://www.newsbeep.com/us/939279/", "paywall": false}},
-  {"title": "Payrolls fall, hike still priced",
+   "src": {
+    "t": "News Beep: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower",
+    "u": "https://www.newsbeep.com/us/939279/",
+    "paywall": false
+   }
+  },
+  {
+   "title": "Payrolls fall, hike still priced",
    "text": "November payrolls fell 6,000 against a forecast gain of 86,000, and unemployment dipped to 4.0%. The 10-year fell 6 bp to about 5.02%, yet CME FedWatch still shows about a 94% chance of a 25 bp hike on 9 Dec.",
-   "src": {"t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs", "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html", "paywall": false}},
-  {"title": "Sponsors take Capital Power private",
+   "src": {
+    "t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs",
+    "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "paywall": false
+   }
+  },
+  {
+   "title": "Sponsors take Capital Power private",
    "text": "Apollo Funds and CPP Investments agreed on 3 Dec to buy Capital Power at C$85 per share, about C$21B enterprise value including debt. It is a large power take-private, signed with the 10-year above 5%.",
-   "src": {"t": "Capital Power release via Yahoo Finance", "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html", "paywall": false}}
+   "src": {
+    "t": "Capital Power release via Yahoo Finance",
+    "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html",
+    "paywall": false
+   }
+  }
  ],
  "deals": [
-  {"name": "Apollo and CPP Investments to buy Capital Power", "parties": ["Apollo Funds", "CPP Investments", "Capital Power", "OMERS", "Temasek"],
-   "value": "~C$14B equity, ~C$21B EV; C$85/share cash (23% premium)", "status": "Announced; close expected 2H 2027",
+  {
+   "name": "Apollo and CPP Investments to buy Capital Power",
+   "parties": [
+    "Apollo Funds",
+    "CPP Investments",
+    "Capital Power",
+    "OMERS",
+    "Temasek"
+   ],
+   "value": "~C$14B equity, ~C$21B EV; C$85/share cash (23% premium)",
+   "status": "Announced; close expected 2H 2027",
    "date": "3 Dec",
-   "banks": ["Evercore (Capital Power)", "TD Securities (Capital Power)", "BMO Capital Markets (Apollo)", "RBC Capital Markets (Apollo)", "SMBC (Apollo)", "J.P. Morgan (CPP Investments)"],
-   "src": {"t": "Capital Power release via Yahoo Finance", "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html", "paywall": false}},
-  {"name": "Core & Main to buy Harrington Process Solutions", "parties": ["Core & Main", "Harrington Process Solutions", "Bain Capital", "CD&R"],
-   "value": "$2.05B cash (~10.7x 2026 adj. EBITDA incl. synergies)", "status": "Announced; close expected 1Q 2027 pending HSR",
+   "banks": [
+    "Evercore (Capital Power)",
+    "TD Securities (Capital Power)",
+    "BMO Capital Markets (Apollo)",
+    "RBC Capital Markets (Apollo)",
+    "SMBC (Apollo)",
+    "J.P. Morgan (CPP Investments)"
+   ],
+   "src": {
+    "t": "Capital Power release via Yahoo Finance",
+    "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html",
+    "paywall": false
+   }
+  },
+  {
+   "name": "Core & Main to buy Harrington Process Solutions",
+   "parties": [
+    "Core & Main",
+    "Harrington Process Solutions",
+    "Bain Capital",
+    "CD&R"
+   ],
+   "value": "$2.05B cash (~10.7x 2026 adj. EBITDA incl. synergies)",
+   "status": "Announced; close expected 1Q 2027 pending HSR",
    "date": "3 Dec",
-   "banks": ["Goldman Sachs (Core & Main)", "Jefferies (Harrington)", "Solomon Partners (Harrington)"],
-   "src": {"t": "Core & Main release via Stock Titan", "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html", "paywall": false}},
-  {"name": "Hershey to acquire Built Brands", "parties": ["Hershey", "Built Brands"],
-   "value": "$2.8B cash plus up to $400M contingent", "status": "Announced; close expected 1Q 2027",
-   "date": "3 Dec", "banks": [],
-   "src": {"t": "Nutrition Insight: Hershey to acquire Built Brands", "u": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html", "paywall": false}},
-  {"name": "Clariant to acquire Ashland", "parties": ["Clariant", "Ashland", "CD&R"],
-   "value": "~$4.7B EV, $74/share cash (~29% premium to unaffected price)", "status": "Announced; close expected toward end of 2027",
+   "banks": [
+    "Goldman Sachs (Core & Main)",
+    "Jefferies (Harrington)",
+    "Solomon Partners (Harrington)"
+   ],
+   "src": {
+    "t": "Core & Main release via Stock Titan",
+    "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html",
+    "paywall": false
+   }
+  },
+  {
+   "name": "Clariant to acquire Ashland",
+   "parties": [
+    "Clariant",
+    "Ashland",
+    "CD&R"
+   ],
+   "value": "~$4.7B EV, $74/share cash (~29% premium to unaffected price)",
+   "status": "Announced; close expected toward end of 2027",
    "date": "30 Nov",
-   "banks": ["Citi (Ashland)", "Lazard (Ashland)", "J.P. Morgan (Clariant)", "Morgan Stanley (Clariant)", "Barclays (CD&R)", "UBS (CD&R)"],
-   "src": {"t": "Ashland 8-K: press release", "u": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm", "paywall": false}}
+   "banks": [
+    "Citi (Ashland)",
+    "Lazard (Ashland)",
+    "J.P. Morgan (Clariant)",
+    "Morgan Stanley (Clariant)",
+    "Barclays (CD&R)",
+    "UBS (CD&R)"
+   ],
+   "src": {
+    "t": "Ashland 8-K: press release",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm",
+    "paywall": false
+   }
+  }
  ],
  "calendar": [
-  {"d": "Mon 7 Dec", "e": "Toll Brothers earnings after the close"},
-  {"d": "Tue 8 Dec", "e": "10-year Treasury auction, the first test of demand after the jobs miss"},
-  {"d": "Wed 9 Dec", "e": "FOMC decision; a 25 bp hike is about 94% priced"},
-  {"d": "Wed 9 Dec", "e": "Adobe and Broadcom earnings (Broadcom date from a calendar site, not confirmed by the company)"},
-  {"d": "Thu 10 Dec", "e": "30-year Treasury auction; Costco earnings (timing per calendar site)"}
+  {
+   "d": "Tue 8 Dec",
+   "e": "10-year Treasury auction, the first test of demand after the jobs miss"
+  },
+  {
+   "d": "Wed 9 Dec",
+   "e": "FOMC decision and dot plot; a 25 bp hike is about 94% priced"
+  },
+  {
+   "d": "Wed 9 Dec",
+   "e": "Broadcom earnings, a read on AI trade sentiment"
+  },
+  {
+   "d": "Thu 10 Dec",
+   "e": "CPI report and 30-year Treasury auction"
+  }
  ],
- "sowhat": {"text": "A weak jobs print did not move the Fed, so financing stays expensive with the 10-year near 5%, and the AI selloff adds risk to tech valuations. Even so, sponsor and strategic buyers keep signing power and industrial deals, such as Apollo and CPP's C$21B EV bid for Capital Power and Core & Main's $2.05B Harrington purchase."},
+ "sowhat": {
+  "text": "A weak jobs print did not move the Fed, so financing stays expensive with the 10-year near 5%, and the AI selloff adds risk to tech valuations. Even so, sponsor and strategic buyers keep signing power and industrial deals, such as Apollo and CPP's C$21B EV bid for Capital Power and Core & Main's $2.05B Harrington purchase."
+ },
  "pitch": "The S&P 500 fell about 1.5% on Friday to 7,297 and the Nasdaq fell 2.4%, as an AI selloff hit chips after a report that OpenAI is well short of its revenue target. The jobs report was a surprise: payrolls fell 6,000, but the 10-year only dropped to about 5.0% and markets still price roughly a 94% chance of a Fed hike on 9 December. Oil slipped about 1.4%, with WTI at $83 and Brent at $92. On deals, Apollo and CPP Investments agreed to take Capital Power private at about C$21 billion enterprise value, and Core & Main is buying Harrington for $2.05 billion, so power and industrial M&A keeps moving even with expensive debt.",
  "quiz": [
-  {"q": "How much did the S&P 500 fall on Fri 4 Dec?", "a": "About 1.47%, to 7,297.",
-   "options": ["About 0.5%", "About 1.5%", "About 2.4%", "About 3.0%"], "correct": 1},
-  {"q": "Why did the Nasdaq fall more than the Dow on Fri 4 Dec?", "a": "An AI and chip selloff hit the Nasdaq after a WSJ report that OpenAI was about 20% below its internal revenue target; Nvidia and AMD fell more than 7% in afternoon trading.",
-   "options": ["A surprise Fed rate cut", "An AI and chip selloff after the OpenAI revenue report", "A sharp rise in oil prices", "A strong jobs report lifting yields"], "correct": 1},
-  {"q": "Who is selling Harrington Process Solutions to Core & Main, and for how much?", "a": "Bain Capital, for $2.05B in cash.",
-   "options": ["Bain Capital, $2.05B", "CD&R, $750M", "Apollo Funds, $2.05B", "Clariant, $4.7B"], "correct": 0}
+  {
+   "q": "How much did the S&P 500 fall on Fri 4 Dec?",
+   "a": "About 1.47%, to 7,297.",
+   "options": [
+    "About 0.5%",
+    "About 1.5%",
+    "About 2.4%",
+    "About 3.0%"
+   ],
+   "correct": 1
+  },
+  {
+   "q": "Why did the Nasdaq fall more than the Dow on Fri 4 Dec?",
+   "a": "An AI and chip selloff hit the Nasdaq after a WSJ report that OpenAI was about 20% below its internal revenue target; Nvidia and AMD fell more than 7% in afternoon trading.",
+   "options": [
+    "A surprise Fed rate cut",
+    "An AI and chip selloff after the OpenAI revenue report",
+    "A sharp rise in oil prices",
+    "A strong jobs report lifting yields"
+   ],
+   "correct": 1
+  },
+  {
+   "q": "Who is selling Harrington Process Solutions to Core & Main, and for how much?",
+   "a": "Bain Capital, for $2.05B in cash.",
+   "options": [
+    "Bain Capital, $2.05B",
+    "CD&R, $750M",
+    "Apollo Funds, $2.05B",
+    "Clariant, $4.7B"
+   ],
+   "correct": 0
+  }
  ],
  "chat": [
-  {"q": "What's your read on rates right now?", "kind": "coffee",
+  {
+   "q": "What's your read on rates right now?",
+   "kind": "coffee",
    "a": "Payrolls fell 6,000 in November, and the 10-year dropped 6 bp to about 5.02%, with the 2-year at 4.80%. Even so, CME FedWatch shows about a 94% chance of a 25 bp hike on 9 December from the current 3.75–4.00% range. High rates make leveraged buyouts harder to finance and favor cash-rich strategic and infrastructure buyers.",
-   "tip": "Lead with the surprise: a weak jobs number and a hike still priced."},
-  {"q": "What's your read on oil this week?", "kind": "coffee",
+   "tip": "Lead with the surprise: a weak jobs number and a hike still priced."
+  },
+  {
+   "q": "What's your read on oil this week?",
+   "kind": "coffee",
    "a": "WTI fell 1.4% to $83.15 and Brent fell 1.4% to $91.63 on Friday, so the WTI–Brent spread is about $8.50. I did not find a confirmed driver for Friday's move, so I would not over-explain it. For energy M&A, lower crude pressures E&P valuations, while power assets are driven more by electricity demand.",
-   "tip": "It is fine to say you have not confirmed the cause."},
-  {"q": "What deals are you following?", "kind": "coffee",
+   "tip": "It is fine to say you have not confirmed the cause."
+  },
+  {
+   "q": "What deals are you following?",
+   "kind": "coffee",
    "a": "Apollo and CPP Investments agreed to buy Capital Power at C$85 per share, about C$21B EV, with Evercore and TD advising Capital Power and BMO, RBC and SMBC advising Apollo. Core & Main agreed to buy Harrington from Bain for $2.05B, with Goldman advising Core & Main. Both are infrastructure-linked deals signed with the 10-year above 5%.",
-   "tip": "Mention advisers; bankers will ask."},
-  {"q": "How is the Core & Main deal being financed?", "kind": "coffee",
-   "a": "The $2.05B cash price is funded with cash on hand, about $1.25B of new committed incremental term loan and a $750M convertible preferred investment from CD&R. Pro forma net leverage is about 3.3x at close. The preferred adds equity-like capital without all the debt, which matters when rates are high.",
-   "tip": "Name the three funding pieces."},
-  {"q": "If the 10-year rose 50 bp, what happens to a DCF?", "kind": "interview",
+   "tip": "Mention advisers; bankers will ask."
+  },
+  {
+   "q": "How is the Core & Main deal being financed?",
+   "kind": "coffee",
+   "a": "The $2.05B cash price is funded with cash on hand, about $1.25B of new committed debt and a $750M convertible preferred investment from CD&R. Pro forma net leverage is about 3.3x at close. The preferred adds equity-like capital without all the debt, which matters when rates are high.",
+   "tip": "Name the three funding pieces."
+  },
+  {
+   "q": "If the 10-year rose 50 bp, what happens to a DCF?",
+   "kind": "interview",
    "a": "A higher risk-free rate raises the discount rate, so present value falls, most for long-duration cash flows and terminal value. From today's 5.02% that would mean about 5.52%. Levered buyers would also see financing costs rise, pressuring LBO returns.",
-   "tip": "Walk through the WACC mechanics first."},
-  {"q": "Why would sponsors still pay a premium for a power company like Capital Power?", "kind": "interview",
+   "tip": "Walk through the WACC mechanics first."
+  },
+  {
+   "q": "Why would sponsors still pay a premium for a power company like Capital Power?",
+   "kind": "interview",
    "a": "Apollo and CPP are paying a 23% premium at C$85 per share, about C$21B EV, and CPP expects to hold about 35% with OMERS and Temasek investing alongside Apollo. Long-term infrastructure capital can look past a 5.02% 10-year if it values stable power cash flows. The 2H 2027 close makes shareholder, court and regulatory approvals the key risk.",
-   "tip": "Cover premium, equity partners and timeline."}
+   "tip": "Cover premium, equity partners and timeline."
+  }
  ],
  "sources": [
-  {"t": "Yahoo Finance: S&P 500 history", "u": "https://finance.yahoo.com/quote/%5EGSPC/history/", "paywall": false},
-  {"t": "Yahoo Finance: Nasdaq history", "u": "https://finance.yahoo.com/quote/%5EIXIC/history/", "paywall": false},
-  {"t": "Yahoo Finance: Dow history", "u": "https://finance.yahoo.com/quote/%5EDJI/history/", "paywall": false},
-  {"t": "Yahoo Finance: VIX history", "u": "https://finance.yahoo.com/quote/%5EVIX/history/", "paywall": false},
-  {"t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs", "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html", "paywall": false},
-  {"t": "Federal Reserve: open market operations", "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm", "paywall": false},
-  {"t": "Yahoo Finance: WTI crude history", "u": "https://finance.yahoo.com/quote/CL%3DF/history/", "paywall": false},
-  {"t": "Yahoo Finance: Brent crude history", "u": "https://finance.yahoo.com/quote/BZ%3DF/history/", "paywall": false},
-  {"t": "Yahoo Finance: Henry Hub gas history", "u": "https://finance.yahoo.com/quote/NG%3DF/history/", "paywall": false},
-  {"t": "Yahoo Finance: Dollar index history", "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/", "paywall": false},
-  {"t": "Yahoo Finance: EUR/USD history", "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/", "paywall": false},
-  {"t": "FRED: ICE BofA US High Yield OAS", "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "paywall": false},
-  {"t": "FRED: ICE BofA US Corporate OAS", "u": "https://fred.stlouisfed.org/series/BAMLC0A0CM", "paywall": false},
-  {"t": "News Beep: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower", "u": "https://www.newsbeep.com/us/939279/", "paywall": false},
-  {"t": "24/7 Wall St: Nasdaq Composite today, 4 Dec", "u": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/", "paywall": false},
-  {"t": "Capital Power release via Yahoo Finance", "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html", "paywall": false},
-  {"t": "Core & Main release via Stock Titan", "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html", "paywall": false},
-  {"t": "Nutrition Insight: Hershey to acquire Built Brands", "u": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html", "paywall": false},
-  {"t": "Ashland 8-K: press release", "u": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm", "paywall": false},
-  {"t": "December 2026 earnings calendar", "u": "https://news.ifyouspent.com/en/news/december-2026-earnings-calendar-what-to-watch", "paywall": false}
+  {
+   "t": "Yahoo Finance: S&P 500 history",
+   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Nasdaq history",
+   "u": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Dow history",
+   "u": "https://finance.yahoo.com/quote/%5EDJI/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: VIX history",
+   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "paywall": false
+  },
+  {
+   "t": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs",
+   "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "paywall": false
+  },
+  {
+   "t": "Federal Reserve: open market operations",
+   "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: WTI crude history",
+   "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Brent crude history",
+   "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Henry Hub gas history",
+   "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Dollar index history",
+   "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: EUR/USD history",
+   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
+   "paywall": false
+  },
+  {
+   "t": "FRED: ICE BofA US High Yield OAS",
+   "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "paywall": false
+  },
+  {
+   "t": "FRED: ICE BofA US Corporate OAS",
+   "u": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+   "paywall": false
+  },
+  {
+   "t": "News Beep: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower",
+   "u": "https://www.newsbeep.com/us/939279/",
+   "paywall": false
+  },
+  {
+   "t": "Capital Power release via Yahoo Finance",
+   "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html",
+   "paywall": false
+  },
+  {
+   "t": "Core & Main release via Stock Titan",
+   "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html",
+   "paywall": false
+  },
+  {
+   "t": "Ashland 8-K: press release",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm",
+   "paywall": false
+  },
+  {
+   "t": "Reuters via Kitco: Wall St Week Ahead, Fed outlook",
+   "u": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+   "paywall": false
+  }
  ]
 }
