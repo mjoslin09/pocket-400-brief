@@ -1,14 +1,14 @@
 {
- "date": "2026-12-08",
- "asof": "Markets as of the Tue 8 Dec close",
- "refreshed": "Wed 9 Dec, 6:45am CT",
+ "date": "2026-12-09",
+ "asof": "Markets as of the Wed 9 Dec close",
+ "refreshed": "Thu 10 Dec, 6:50am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,257",
-   "change": "+0.48% on the day",
-   "dir": "up",
-   "note": "Nasdaq +0.84%, Dow +0.63%, VIX 21.83",
+   "value": "7,258",
+   "change": "+0.01% on the day",
+   "dir": "flat",
+   "note": "Nasdaq +0.16%, Dow −0.01%, VIX 20.73",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "5.01%",
-   "change": "Unchanged on the day",
-   "dir": "flat",
-   "note": "2-yr 4.83%; 2s10s +18 bp",
+   "value": "4.92%",
+   "change": "−9 bp",
+   "dir": "down",
+   "note": "2-yr 4.78%; 2s10s +14 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
@@ -29,22 +29,22 @@
   },
   {
    "label": "Fed funds",
-   "value": "3.75–4.00%",
-   "change": "FOMC today 9 Dec: ~95% odds of a hike to 4.00–4.25%",
-   "dir": "flat",
-   "note": "Raised 25 bp on 17 Sep; odds per fed funds futures via a market recap",
+   "value": "4.00–4.25%",
+   "change": "Raised 25 bp on 9 Dec, unanimous",
+   "dir": "up",
+   "note": "Median dot: two more hikes in 2027; next FOMC 26–27 Jan",
    "src": {
-    "t": "Federal Reserve: open market operations",
-    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "t": "CNBC: Fed rate decision, December 2026 live updates",
+    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
     "paywall": false
    }
   },
   {
    "label": "WTI crude",
-   "value": "$82.29",
-   "change": "+$0.70 (+0.9%)",
-   "dir": "up",
-   "note": "Jan futures; Yahoo history only, no second settle source",
+   "value": "$82.01",
+   "change": "−$0.28 (−0.3%)",
+   "dir": "down",
+   "note": "Jan futures; Yahoo history, other sites show $82.18 to $82.35",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$90.75",
-   "change": "+$0.86 (+1.0%)",
-   "dir": "up",
-   "note": "WTI–Brent spread $8.46; Yahoo history only",
+   "value": "$89.70",
+   "change": "−$1.05 (−1.2%)",
+   "dir": "down",
+   "note": "WTI–Brent spread $8; Yahoo history only",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.607/MMBtu",
-   "change": "+$0.130 (+3.7%)",
+   "value": "$3.65/MMBtu",
+   "change": "+$0.04 (+1.1%)",
    "dir": "up",
-   "note": "Jan futures; cause of the move not confirmed",
+   "note": "Front-month futures; Yahoo history only, no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -78,8 +78,8 @@
   {
    "label": "Dollar index",
    "value": "104.7",
-   "change": "+0.10% on the day",
-   "dir": "up",
+   "change": "−0.1% on the day",
+   "dir": "down",
    "note": "EUR/USD 1.087",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "363 / 96 bp",
-   "change": "+8 / +2 bp",
-   "dir": "up",
-   "asof": "2026-12-07",
-   "note": "Latest FRED reading is Mon 7 Dec; the 8 Dec print is not posted yet",
+   "value": "360 / 95 bp",
+   "change": "−3 / −1 bp",
+   "dir": "down",
+   "asof": "2026-12-08",
+   "note": "Latest FRED reading is from 8 Dec; still tight versus history",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,218 +103,186 @@
  ],
  "drivers": [
   {
-   "title": "Tech rebounds ahead of the Fed",
-   "text": "The Nasdaq rose 0.84% and the S&P 500 0.48% as software and cybersecurity names led a bounce after Monday's selloff. The VIX eased to 21.83 from 23.26.",
+   "title": "Fed hikes to 4.00–4.25%",
+   "text": "The Fed raised rates 25 bp in a unanimous vote, the second hike of 2026, and the median dot points to two more in 2027. Stocks fell as much as 1.4% on the S&P 500 and then recovered to flat by the close.",
    "src": {
-    "t": "Vista P Global: Daily market summary for Tue 8 Dec 2026",
-    "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
+    "t": "CNBC: Fed rate decision, December 2026 live updates",
+    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
     "paywall": false
    }
   },
   {
-   "title": "Fed hike expected today",
-   "text": "A 25 bp hike to 4.00–4.25% is priced at roughly 95%, and the dot plot is the focus. The 10-year held at 5.01% and November CPI follows on Thursday.",
+   "title": "Treasury yields fall after the hike",
+   "text": "The 10-year fell 9 bp to 4.92% and the 2-year fell 5 bp to 4.78%, so the curve steepened slightly. Lower long yields eased financing math despite the hawkish dots.",
    "src": {
-    "t": "CNBC: Stock market today live updates",
-    "u": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+    "t": "U.S. Treasury: Daily Par Yield Curve Rates",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
     "paywall": false
    }
   },
   {
-   "title": "Power and energy take-privates",
-   "text": "The $35.1B EV take-private of AES closed on 2 Dec, and Apollo and CPP agreed to buy Capital Power at about C$21B EV. Both are funded largely with equity, which shows infrastructure capital is still available with the 10-year at 5%.",
+   "title": "Chips rally, software and megacaps lag",
+   "text": "The Philadelphia semiconductor index rose 3.29% and Micron jumped 11.11%. Microsoft fell 3.98% and Salesforce 4.70%, so AI hardware outpaced software.",
    "src": {
-    "t": "AES release: completion of acquisition by GIP and EQT-led consortium",
-    "u": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
+    "t": "CEOeconomy: NYSE market close, 9 Dec 2026",
+    "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-09",
     "paywall": false
    }
   }
  ],
  "deals": [
   {
-   "name": "BKV to buy SM Energy's Eagle Ford assets",
-   "parties": [
-    "BKV",
-    "SM Energy"
-   ],
-   "value": "$2B; ~95,000 net acres, ~278 MMcfe/d",
-   "status": "Announced; close expected 1Q 2027",
-   "date": "7 Dec",
-   "banks": [
-    "Citigroup (bridge financing, BKV)"
-   ],
-   "src": {
-    "t": "HDFC Sky: BKV falls on acquisition (SM Energy Eagle Ford)",
-    "u": "https://hdfcsky.com/news/bkv-falls-30-83percent-on-acquisition-brighthouse-drops-19-72percent-on-merger-termination-eupraxia-plunges-56-30percent-on-trial-results",
-    "paywall": false
-   }
-  },
-  {
    "name": "Apollo and CPP Investments to buy Capital Power",
    "parties": [
-    "Apollo Funds",
-    "CPP Investments",
     "Capital Power",
-    "OMERS",
-    "Temasek"
+    "Apollo Funds",
+    "CPP Investments"
    ],
-   "value": "~C$14B equity, ~C$21B EV; C$85/share cash (23% premium)",
+   "value": "C$14B equity, ~C$21B EV; C$85/share cash",
    "status": "Announced; close expected 2H 2027",
    "date": "3 Dec",
    "banks": [
-    "Evercore (Capital Power)",
-    "TD Securities (Capital Power)",
-    "BMO Capital Markets (Apollo)",
-    "RBC Capital Markets (Apollo)",
-    "SMBC (Apollo)",
+    "Evercore and TD Securities (Capital Power)",
+    "BMO Capital Markets, RBC Capital Markets, SMBC (Apollo)",
     "J.P. Morgan (CPP Investments)"
    ],
    "src": {
-    "t": "Capital Power release via Yahoo Finance",
-    "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html",
+    "t": "Capital Power: agreement to be acquired by Apollo Funds and CPP Investments",
+    "u": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
     "paywall": false
    }
   },
   {
-   "name": "Core & Main to buy Harrington Process Solutions",
+   "name": "Verizon to buy Fidium",
    "parties": [
-    "Core & Main",
-    "Harrington Process Solutions",
-    "Bain Capital",
-    "CD&R"
+    "Verizon",
+    "Fidium",
+    "Searchlight",
+    "BCI"
    ],
-   "value": "$2.05B cash (~10.7x 2026 adj. EBITDA incl. synergies)",
-   "status": "Announced; close expected 1Q 2027 pending HSR",
+   "value": "~$6.5B (~9.5x 2027E EBITDA, adjusted)",
+   "status": "Signed; close expected early 2028",
+   "date": "7 Dec",
+   "banks": [
+    "Evercore (Verizon)",
+    "BofA Securities and Lazard (Fidium)"
+   ],
+   "src": {
+    "t": "Verizon: acquires Fidium and Array spectrum",
+    "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+    "paywall": false
+   }
+  },
+  {
+   "name": "Hershey to buy BUILT Brands",
+   "parties": [
+    "Hershey",
+    "BUILT Brands"
+   ],
+   "value": "$2.8B cash, plus up to $400M contingent",
+   "status": "Announced; close expected 1Q 2027",
    "date": "3 Dec",
    "banks": [
-    "Goldman Sachs (Core & Main)",
-    "Jefferies (Harrington)",
-    "Solomon Partners (Harrington)"
+    "Morgan Stanley (Hershey)",
+    "Houlihan Lokey (BUILT Brands)"
    ],
    "src": {
-    "t": "Core & Main release via Stock Titan",
-    "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html",
-    "paywall": false
-   }
-  },
-  {
-   "name": "GIP and EQT-led group completes AES take-private",
-   "parties": [
-    "AES",
-    "Global Infrastructure Partners",
-    "EQT",
-    "CalPERS",
-    "Qatar Investment Authority"
-   ],
-   "value": "$15.00/share; $10.7B equity, ~$35.1B EV",
-   "status": "Closed",
-   "date": "2 Dec",
-   "banks": [
-    "J.P. Morgan (AES)",
-    "Wells Fargo (AES)",
-    "Goldman Sachs (GIP, CalPERS, QIA)",
-    "Citi (EQT)"
-   ],
-   "src": {
-    "t": "AES release: completion of acquisition by GIP and EQT-led consortium",
-    "u": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
+    "t": "Hershey 8-K exhibit 99.1: BUILT Brands acquisition",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
     "paywall": false
    }
   }
  ],
  "calendar": [
   {
-   "d": "Wed 9 Dec",
-   "e": "FOMC decision and dot plot; a 25 bp hike is widely expected"
-  },
-  {
-   "d": "Wed 9 Dec",
-   "e": "Broadcom fiscal Q4 earnings after the close (call 5pm ET), a read on AI demand"
-  },
-  {
    "d": "Thu 10 Dec",
-   "e": "November CPI report"
+   "e": "November CPI and jobless claims, 8:30am ET"
   },
   {
-   "d": "This week",
-   "e": "$119B of Treasury note and bond auctions"
+   "d": "Mon 14 Dec",
+   "e": "Oracle fiscal Q2 earnings (date estimated, not confirmed by Oracle)"
+  },
+  {
+   "d": "Thu 17 Dec",
+   "e": "Micron earnings"
+  },
+  {
+   "d": "Wed 27 Jan",
+   "e": "FOMC decision (meeting 26–27 Jan)"
   }
  ],
  "sowhat": {
-  "text": "Financing stays expensive with the 10-year at 5.01% and a Fed hike due today, but equity-heavy infrastructure and power take-privates keep closing. Watch the dot plot and Thursday's CPI for the direction of 2027 financing costs."
+  "text": "A hiking Fed with more hikes projected keeps financing expensive, but a lower 10-year at 4.92% and spreads near 360 / 95 bp leave credit open. Big strategic and infrastructure-fund deals, such as Apollo and CPP for Capital Power, are getting done."
  },
- "pitch": "The S&P 500 rose about half a percent on Tuesday to 7,257 as tech bounced back, and the Nasdaq gained 0.8%. The 10-year is steady at 5.01%, and the Fed is expected to hike 25 basis points today, with CPI on Thursday. Oil edged up, with WTI at about $82 and Brent at about $91. On deals, BKV agreed to buy SM Energy's Eagle Ford assets for $2 billion, Apollo and CPP are taking Capital Power private at about C$21 billion enterprise value, and the $35 billion AES take-private closed last week, so energy and power M&A keeps moving despite expensive debt.",
+ "pitch": "The Fed raised rates a quarter point to 4.00 to 4.25 percent and its median projection shows two more hikes in 2027. Stocks sold off by about 1.4 percent at the low and then recovered, so the S&P 500 closed flat at about 7,258. The 10-year Treasury fell 9 basis points to 4.92 percent, and oil was little changed with WTI near 82 dollars. Chips led, with Micron up 11 percent. On M&A, financing is expensive but available: Apollo and CPP Investments agreed to buy Capital Power for about 14 Canadian billion in equity, and Verizon is paying about 6.5 billion dollars for Fidium.",
  "quiz": [
   {
-   "q": "Where did the S&P 500 close on Tue 8 Dec?",
-   "a": "7,257, up 0.48%.",
+   "q": "Where did the 10-year Treasury close on Wed 9 Dec?",
+   "a": "4.92%, down 9 bp.",
    "options": [
-    "About 7,050",
-    "About 7,150",
-    "About 7,257",
-    "About 7,400"
+    "About 4.6%",
+    "About 4.7%",
+    "About 4.9%",
+    "About 5.3%"
    ],
    "correct": 2
   },
   {
-   "q": "Why did stocks bounce on Tue 8 Dec after Monday's selloff?",
-   "a": "Software and cybersecurity names led a tech rebound ahead of Wednesday's expected Fed hike.",
+   "q": "Why did the S&P 500 finish flat after falling as much as 1.4% on Wed 9 Dec?",
+   "a": "Stocks sold off on the Fed hike and the two-more-hikes dot plot, then recovered as yields fell and chips rallied.",
    "options": [
-    "Software and cybersecurity names led a tech rebound",
-    "The Fed cut rates",
-    "The 10-year yield fell below 4%",
-    "Tesla and SpaceX agreed to merge"
+    "Stocks sold off on the hike, then recovered as yields fell and chips rallied",
+    "The Fed cut rates at the last minute",
+    "Oil prices spiked above $100",
+    "The Fed announced a pause with no change in rates"
    ],
    "correct": 0
   },
   {
-   "q": "Which consortium completed the AES take-private, and at what enterprise value?",
-   "a": "GIP (BlackRock) and EQT with CalPERS and QIA, at about $35.1B EV.",
+   "q": "Who is buying Capital Power, and at what price per share?",
+   "a": "Apollo Funds and CPP Investments, at C$85 in cash.",
    "options": [
-    "GIP and EQT with CalPERS and QIA, about $35.1B",
-    "Apollo and CPP Investments, about C$21B",
-    "Bain Capital and CD&R, about $2.05B",
-    "BKV and Citigroup, about $2B"
+    "Verizon, at C$85",
+    "Apollo Funds and CPP Investments, at C$85",
+    "Hershey, at C$28",
+    "Apollo Funds and CPP Investments, at C$140"
    ],
-   "correct": 0
+   "correct": 1
   }
  ],
  "chat": [
   {
-   "q": "What's your read on rates right now?",
+   "q": "What's your read on rates after the Fed meeting?",
    "kind": "coffee",
-   "a": "The 10-year is at 5.01% and the 2-year at 4.83%, and futures price about a 95% chance of a 25 bp hike today from 3.75–4.00%. The dot plot and Thursday's CPI matter as much as the move itself. Expensive debt favors strategic and equity-heavy infrastructure buyers over leveraged sponsors.",
-   "tip": "Say what you are watching: the guidance, not just the decision."
-  },
-  {
-   "q": "What's your read on oil this week?",
-   "kind": "coffee",
-   "a": "WTI settled at $82.29 and Brent at $90.75, each up about 1%, for a spread of about $8.46. I have not confirmed a single cause for the move. Crude near $82 matters for E&P valuations and upstream deals like BKV's $2B Eagle Ford purchase.",
-   "tip": "It is fine to say the cause is unconfirmed."
-  },
-  {
-   "q": "What deals are you following?",
-   "kind": "coffee",
-   "a": "The GIP and EQT-led consortium closed AES at $15 per share, about $35.1B EV, with J.P. Morgan advising AES and Goldman and Citi on the buy side. Apollo and CPP are buying Capital Power at C$85 per share, about C$21B EV. BKV agreed to buy SM Energy's Eagle Ford assets for $2B.",
-   "tip": "Name the advisers; bankers will ask."
-  },
-  {
-   "q": "How is the Core & Main deal being financed?",
-   "kind": "coffee",
-   "a": "The $2.05B price is funded with cash on hand, about $1.25B of new committed debt and a $750M convertible preferred investment from CD&R. Pro forma net leverage is about 3.3x at close. The preferred adds equity-like capital, which helps when rates are high.",
-   "tip": "Name the three funding pieces."
+   "a": "The Fed raised 25 bp to 4.00–4.25% and the median dot shows two more hikes in 2027, yet the 10-year fell 9 bp to 4.92%. The curve steepened a little, with 2s10s at +14 bp. For M&A, funding stays costly, which favors well-capitalized strategics and infrastructure funds over highly levered sponsors.",
+   "tip": "Name the decision and the guidance, then the market reaction."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the discount rate, so present value falls, most for terminal value and long-duration cash flows. From 5.01% that would mean about 5.51%. Levered buyers also face higher financing costs, which pressures LBO returns.",
-   "tip": "Walk through the WACC mechanics first."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers the present value of cash flows, and long-duration cash flows suffer most. With the 10-year at 4.92%, a 50 bp rise would take it near 5.4%. Terminal value is the most exposed piece because it is discounted the longest."
   },
   {
-   "q": "Why was AES financed with all equity, and what does that say about the market?",
+   "q": "What deals are you following?",
+   "kind": "coffee",
+   "a": "Apollo and CPP Investments are buying Capital Power for about C$14B of equity and C$21B of enterprise value, at C$85 per share. Verizon is paying about $6.5B for Fidium, and Hershey is buying BUILT Brands for $2.8B. Power and infrastructure assets are drawing large-scale private capital even with the Fed hiking.",
+   "tip": "Mention the advisers: Evercore for Capital Power, Evercore for Verizon."
+  },
+  {
+   "q": "How should we read credit markets right now?",
    "kind": "interview",
-   "a": "The consortium funded 100% of the $10.7B equity price with equity, leaving about $35.1B EV including debt already on the business. With the 10-year at 5.01%, buyers with long-dated capital such as infrastructure funds and pensions have an edge over leveraged financing. It shows power assets still attract large pools of capital.",
-   "tip": "Link the structure back to the rate level."
+   "a": "The latest FRED reading, from 8 Dec, shows high yield at 360 bp and investment grade at 95 bp, both modestly tighter on the day. That is tight by history even with the Fed hiking, so issuers still have access. The risk is a repricing if the 2027 hike path steepens."
+  },
+  {
+   "q": "What is your read on oil this week?",
+   "kind": "coffee",
+   "a": "WTI settled at $82.01 and Brent at $89.70, both lower on the day, leaving a $8 spread. Energy prices are a reason the Fed is cautious on inflation. For energy M&A, steady prices support deal pricing and sponsor interest in power assets."
+  },
+  {
+   "q": "Why did chips outperform on Wednesday?",
+   "kind": "interview",
+   "a": "The Philadelphia semiconductor index rose 3.29% and Micron jumped 11.11%, while Microsoft fell 3.98% and Salesforce 4.70%. I would say money rotated toward AI hardware names. I do not have the cause confirmed, so I would frame it as what the tape showed, not why.",
+   "tip": "Be upfront about what you know versus what you are inferring."
   }
  ],
  "sources": [
@@ -344,8 +312,18 @@
    "paywall": false
   },
   {
-   "t": "Federal Reserve: open market operations",
-   "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "t": "CNBC: Fed rate decision, December 2026 live updates",
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "paywall": false
+  },
+  {
+   "t": "CEOeconomy: NYSE market close, 9 Dec 2026",
+   "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-09",
+   "paywall": false
+  },
+  {
+   "t": "The Closing Print: Post-market summary, 9 Dec 2026",
+   "u": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/",
    "paywall": false
   },
   {
@@ -384,38 +362,23 @@
    "paywall": false
   },
   {
-   "t": "Vista P Global: Daily market summary for Tue 8 Dec 2026",
-   "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
+   "t": "Capital Power: agreement to be acquired by Apollo Funds and CPP Investments",
+   "u": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
    "paywall": false
   },
   {
-   "t": "CNBC: Stock market today live updates",
-   "u": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "t": "Verizon: acquires Fidium and Array spectrum",
+   "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
    "paywall": false
   },
   {
-   "t": "HDFC Sky: BKV falls on acquisition (SM Energy Eagle Ford)",
-   "u": "https://hdfcsky.com/news/bkv-falls-30-83percent-on-acquisition-brighthouse-drops-19-72percent-on-merger-termination-eupraxia-plunges-56-30percent-on-trial-results",
+   "t": "Hershey 8-K exhibit 99.1: BUILT Brands acquisition",
+   "u": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
    "paywall": false
   },
   {
-   "t": "Capital Power release via Yahoo Finance",
-   "u": "https://finance.yahoo.com/energy/articles/capital-power-announces-agreement-acquired-130000987.html",
-   "paywall": false
-  },
-  {
-   "t": "Core & Main release via Stock Titan",
-   "u": "https://www.stocktitan.net/news/CNM/core-main-to-acquire-harrington-process-solutions-expanding-its-1nppd22pfvgp.html",
-   "paywall": false
-  },
-  {
-   "t": "AES release: completion of acquisition by GIP and EQT-led consortium",
-   "u": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
-   "paywall": false
-  },
-  {
-   "t": "Broadcom: fourth quarter and fiscal 2026 results date",
-   "u": "https://investingnews.com/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026/",
+   "t": "Federal Reserve: FOMC calendars",
+   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "paywall": false
   }
  ]
