@@ -1,14 +1,14 @@
 {
- "date": "2026-12-09",
- "asof": "Markets as of the Wed 9 Dec close",
- "refreshed": "Thu 10 Dec, 6:50am CT",
+ "date": "2026-12-10",
+ "asof": "Markets as of the Thu 10 Dec close",
+ "refreshed": "Fri 11 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,258",
-   "change": "+0.01% on the day",
-   "dir": "flat",
-   "note": "Nasdaq +0.16%, Dow −0.01%, VIX 20.73",
+   "value": "7,047",
+   "change": "−2.91% on the day",
+   "dir": "down",
+   "note": "Nasdaq −3.03%, Dow −3.13%, VIX 26.23",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,34 +17,34 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.92%",
-   "change": "−9 bp",
-   "dir": "down",
-   "note": "2-yr 4.78%; 2s10s +14 bp",
+   "value": "4.93%",
+   "change": "+1 bp",
+   "dir": "up",
+   "note": "2-yr 4.78%; 2s10s +15 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
     "paywall": false
    }
   },
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Raised 25 bp on 9 Dec, unanimous",
+   "change": "Raised 25 bp on 9 Dec",
    "dir": "up",
-   "note": "Median dot: two more hikes in 2027; next FOMC 26–27 Jan",
+   "note": "Signaled at least two more hikes in 2027; next FOMC 26–27 Jan",
    "src": {
-    "t": "CNBC: Fed rate decision, December 2026 live updates",
-    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "t": "CBS News: Stocks tumble as investors fret over stubborn inflation and rising interest rates",
+    "u": "https://cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes",
     "paywall": false
    }
   },
   {
    "label": "WTI crude",
-   "value": "$82.01",
-   "change": "−$0.28 (−0.3%)",
+   "value": "$81.91",
+   "change": "−$0.10 (−0.1%)",
    "dir": "down",
-   "note": "Jan futures; Yahoo history, other sites show $82.18 to $82.35",
+   "note": "Jan futures; Yahoo history only",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,9 +53,9 @@
   },
   {
    "label": "Brent crude",
-   "value": "$89.70",
-   "change": "−$1.05 (−1.2%)",
-   "dir": "down",
+   "value": "$90.18",
+   "change": "+$0.48 (+0.5%)",
+   "dir": "up",
    "note": "WTI–Brent spread $8; Yahoo history only",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
@@ -65,8 +65,8 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.65/MMBtu",
-   "change": "+$0.04 (+1.1%)",
+   "value": "$3.97/MMBtu",
+   "change": "+$0.33 (+8.9%)",
    "dir": "up",
    "note": "Front-month futures; Yahoo history only, no driver confirmed",
    "src": {
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "104.7",
-   "change": "−0.1% on the day",
-   "dir": "down",
-   "note": "EUR/USD 1.087",
+   "value": "105.7",
+   "change": "+1.0% on the day",
+   "dir": "up",
+   "note": "Yahoo history only",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "360 / 95 bp",
-   "change": "−3 / −1 bp",
-   "dir": "down",
-   "asof": "2026-12-08",
-   "note": "Latest FRED reading is from 8 Dec; still tight versus history",
+   "value": "365 / 95 bp",
+   "change": "+5 / 0 bp",
+   "dir": "up",
+   "asof": "2026-12-09",
+   "note": "Latest FRED reading is from 9 Dec, before the sell-off",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,29 +103,29 @@
  ],
  "drivers": [
   {
-   "title": "Fed hikes to 4.00–4.25%",
-   "text": "The Fed raised rates 25 bp in a unanimous vote, the second hike of 2026, and the median dot points to two more in 2027. Stocks fell as much as 1.4% on the S&P 500 and then recovered to flat by the close.",
+   "title": "Stocks sink 2.9% on sticky inflation",
+   "text": "The S&P 500 fell 2.91% and the Dow lost 1,587 points, its worst day since 5 Nov, after November CPI showed prices up 3.7% from a year earlier. A day after the Fed's hike and its signal of two more in 2027, investors worried about further tightening.",
    "src": {
-    "t": "CNBC: Fed rate decision, December 2026 live updates",
-    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "t": "CNBC: Dow drops 1,500 points, worst day since early November",
+    "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
     "paywall": false
    }
   },
   {
-   "title": "Treasury yields fall after the hike",
-   "text": "The 10-year fell 9 bp to 4.92% and the 2-year fell 5 bp to 4.78%, so the curve steepened slightly. Lower long yields eased financing math despite the hawkish dots.",
+   "title": "AI financing scare hits chips",
+   "text": "Nscale paused a data center campus in West Virginia linked to Anthropic while it secures funding, and Caterpillar, a planned gas power supplier to the site, fell sharply. Nvidia dropped more than 5%, AMD and Intel about 7% each, and CoreWeave 6%.",
+   "src": {
+    "t": "CNBC: Dow drops 1,500 points, worst day since early November",
+    "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "paywall": false
+   }
+  },
+  {
+   "title": "Banks fall, yields little changed",
+   "text": "The KBW Bank ETF fell about 3% and the VIX closed at 26.23, while the 10-year Treasury barely moved at 4.93%. Equity stress did not spill into rates, which matters for how bankers read financing conditions.",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-    "paywall": false
-   }
-  },
-  {
-   "title": "Chips rally, software and megacaps lag",
-   "text": "The Philadelphia semiconductor index rose 3.29% and Micron jumped 11.11%. Microsoft fell 3.98% and Salesforce 4.70%, so AI hardware outpaced software.",
-   "src": {
-    "t": "CEOeconomy: NYSE market close, 9 Dec 2026",
-    "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-09",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
     "paywall": false
    }
   }
@@ -156,9 +156,7 @@
    "name": "Verizon to buy Fidium",
    "parties": [
     "Verizon",
-    "Fidium",
-    "Searchlight",
-    "BCI"
+    "Fidium"
    ],
    "value": "~$6.5B (~9.5x 2027E EBITDA, adjusted)",
    "status": "Signed; close expected early 2028",
@@ -195,94 +193,94 @@
  ],
  "calendar": [
   {
-   "d": "Thu 10 Dec",
-   "e": "November CPI and jobless claims, 8:30am ET"
+   "d": "Mon 14 Dec",
+   "e": "Oracle fiscal Q2 earnings after the close, call 4pm CT"
   },
   {
-   "d": "Mon 14 Dec",
-   "e": "Oracle fiscal Q2 earnings (date estimated, not confirmed by Oracle)"
+   "d": "Tue 15 Dec",
+   "e": "November PPI, 8:30am ET"
   },
   {
    "d": "Thu 17 Dec",
-   "e": "Micron earnings"
+   "e": "Micron fiscal Q1 earnings, call 2:30pm MT"
   },
   {
-   "d": "Wed 27 Jan",
-   "e": "FOMC decision (meeting 26–27 Jan)"
+   "d": "Tue 26 Jan",
+   "e": "FOMC meeting begins; decision Wed 27 Jan"
   }
  ],
  "sowhat": {
-  "text": "A hiking Fed with more hikes projected keeps financing expensive, but a lower 10-year at 4.92% and spreads near 360 / 95 bp leave credit open. Big strategic and infrastructure-fund deals, such as Apollo and CPP for Capital Power, are getting done."
+  "text": "Equities fell hard but Treasury yields and, as of 9 Dec, credit spreads were steady, so financing stayed open. Risk is the AI data-center funding chain: a pause like Nscale's can slow power and equipment demand and chill the IPO and debt calendar."
  },
- "pitch": "The Fed raised rates a quarter point to 4.00 to 4.25 percent and its median projection shows two more hikes in 2027. Stocks sold off by about 1.4 percent at the low and then recovered, so the S&P 500 closed flat at about 7,258. The 10-year Treasury fell 9 basis points to 4.92 percent, and oil was little changed with WTI near 82 dollars. Chips led, with Micron up 11 percent. On M&A, financing is expensive but available: Apollo and CPP Investments agreed to buy Capital Power for about 14 Canadian billion in equity, and Verizon is paying about 6.5 billion dollars for Fidium.",
+ "pitch": "Stocks had their worst day in over a month: the S&P 500 fell 2.9 percent to about 7,050 and the Dow lost almost 1,600 points. November CPI came in at 3.7 percent, a day after the Fed hiked to 4 to 4.25 percent and signaled two more hikes in 2027. The 10-year barely moved at 4.93 percent. Chips led the drop on an AI financing scare, with Nvidia down over 5 percent. Oil was steady, with WTI near 82 dollars. On M&A, big deals are still getting signed: Apollo and CPP Investments are buying Capital Power for about 14 Canadian billion, and Verizon is paying about 6.5 billion dollars for Fidium.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury close on Wed 9 Dec?",
-   "a": "4.92%, down 9 bp.",
+   "q": "Where did the S&P 500 close on Thu 10 Dec?",
+   "a": "7,047, down 2.91%.",
    "options": [
-    "About 4.6%",
-    "About 4.7%",
-    "About 4.9%",
-    "About 5.3%"
+    "About 6,700",
+    "About 7,050",
+    "About 7,260",
+    "About 7,400"
    ],
-   "correct": 2
+   "correct": 1
   },
   {
-   "q": "Why did the S&P 500 finish flat after falling as much as 1.4% on Wed 9 Dec?",
-   "a": "Stocks sold off on the Fed hike and the two-more-hikes dot plot, then recovered as yields fell and chips rallied.",
+   "q": "Why did Caterpillar fall sharply on Thu 10 Dec?",
+   "a": "It was set to supply gas power to a West Virginia data center campus that Nscale paused while it secures funding.",
    "options": [
-    "Stocks sold off on the hike, then recovered as yields fell and chips rallied",
-    "The Fed cut rates at the last minute",
-    "Oil prices spiked above $100",
-    "The Fed announced a pause with no change in rates"
+    "It was set to supply gas power to a data center campus that Nscale paused",
+    "The Fed cut rates",
+    "WTI crude fell below $70",
+    "It lost a bid for Capital Power"
    ],
    "correct": 0
   },
   {
-   "q": "Who is buying Capital Power, and at what price per share?",
-   "a": "Apollo Funds and CPP Investments, at C$85 in cash.",
+   "q": "Who advised Verizon on its Fidium deal?",
+   "a": "Evercore advised Verizon; BofA Securities and Lazard advised Fidium.",
    "options": [
-    "Verizon, at C$85",
-    "Apollo Funds and CPP Investments, at C$85",
-    "Hershey, at C$28",
-    "Apollo Funds and CPP Investments, at C$140"
+    "Evercore",
+    "Morgan Stanley",
+    "Houlihan Lokey",
+    "J.P. Morgan"
    ],
-   "correct": 1
+   "correct": 0
   }
  ],
  "chat": [
   {
-   "q": "What's your read on rates after the Fed meeting?",
+   "q": "What's your read on markets after Thursday's sell-off?",
    "kind": "coffee",
-   "a": "The Fed raised 25 bp to 4.00–4.25% and the median dot shows two more hikes in 2027, yet the 10-year fell 9 bp to 4.92%. The curve steepened a little, with 2s10s at +14 bp. For M&A, funding stays costly, which favors well-capitalized strategics and infrastructure funds over highly levered sponsors.",
-   "tip": "Name the decision and the guidance, then the market reaction."
+   "a": "The S&P 500 fell 2.91% to 7,047 and the VIX rose to 26.23 after November CPI came in at 3.7% a day after the Fed hiked to 4.00–4.25%. The 10-year barely moved at 4.93%, so this looked like an equity and AI-sentiment move more than a rates shock. For M&A, volatility can delay pricing but strategic buyers with committed financing keep going.",
+   "tip": "Lead with the numbers, then say what you are watching next."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers the present value of cash flows, and long-duration cash flows suffer most. With the 10-year at 4.92%, a 50 bp rise would take it near 5.4%. Terminal value is the most exposed piece because it is discounted the longest."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers the present value of cash flows, and long-duration cash flows suffer most. With the 10-year at 4.93%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed because it is discounted the longest."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Apollo and CPP Investments are buying Capital Power for about C$14B of equity and C$21B of enterprise value, at C$85 per share. Verizon is paying about $6.5B for Fidium, and Hershey is buying BUILT Brands for $2.8B. Power and infrastructure assets are drawing large-scale private capital even with the Fed hiking.",
-   "tip": "Mention the advisers: Evercore for Capital Power, Evercore for Verizon."
+   "a": "Apollo and CPP Investments are buying Capital Power at C$85 per share, about C$14B of equity and C$21B of enterprise value. Verizon is paying about $6.5B for Fidium, and Hershey is buying BUILT Brands for $2.8B in cash. Large-scale private capital is still funding power and infrastructure assets despite the Fed hiking.",
+   "tip": "Mention advisers: Evercore and TD for Capital Power, Evercore for Verizon."
   },
   {
-   "q": "How should we read credit markets right now?",
+   "q": "How do you think about the AI data-center buildout after Nscale's pause?",
    "kind": "interview",
-   "a": "The latest FRED reading, from 8 Dec, shows high yield at 360 bp and investment grade at 95 bp, both modestly tighter on the day. That is tight by history even with the Fed hiking, so issuers still have access. The risk is a repricing if the 2027 hike path steepens."
+   "a": "Nscale paused a West Virginia campus while it secures funding, Caterpillar fell sharply as a planned gas power supplier, and Nvidia dropped more than 5%. It shows the buildout depends on debt and equity financing staying open. For power and equipment names, project delays hit near-term demand, but funding stress can also create M&A and financing opportunities."
   },
   {
    "q": "What is your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI settled at $82.01 and Brent at $89.70, both lower on the day, leaving a $8 spread. Energy prices are a reason the Fed is cautious on inflation. For energy M&A, steady prices support deal pricing and sponsor interest in power assets."
+   "a": "WTI settled at $81.91 and Brent at $90.18, little changed, with an $8 spread. November CPI fell 0.1% on the month as energy costs dipped. Steady prices support energy deal pricing, though I would not claim a specific driver for Thursday."
   },
   {
-   "q": "Why did chips outperform on Wednesday?",
+   "q": "How should we read credit markets right now?",
    "kind": "interview",
-   "a": "The Philadelphia semiconductor index rose 3.29% and Micron jumped 11.11%, while Microsoft fell 3.98% and Salesforce 4.70%. I would say money rotated toward AI hardware names. I do not have the cause confirmed, so I would frame it as what the tape showed, not why.",
-   "tip": "Be upfront about what you know versus what you are inferring."
+   "a": "The latest FRED reading, from 9 Dec, was 365 bp for high yield and 95 bp for investment grade, before Thursday's sell-off. That is still tight by history even with the Fed hiking. I would watch whether spreads widen when the 10 Dec data posts, since that would show equity stress reaching credit.",
+   "tip": "Say clearly that the spread data lags a day."
   }
  ],
  "sources": [
@@ -308,22 +306,22 @@
   },
   {
    "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
    "paywall": false
   },
   {
-   "t": "CNBC: Fed rate decision, December 2026 live updates",
-   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "t": "CBS News: Stocks tumble as investors fret over stubborn inflation and rising interest rates",
+   "u": "https://cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes",
    "paywall": false
   },
   {
-   "t": "CEOeconomy: NYSE market close, 9 Dec 2026",
-   "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-09",
+   "t": "CNBC: Dow drops 1,500 points, worst day since early November",
+   "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "paywall": false
   },
   {
-   "t": "The Closing Print: Post-market summary, 9 Dec 2026",
-   "u": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/",
+   "t": "La Nacion (AP): How major US stock indexes fared Thursday 12/10/2026",
+   "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/",
    "paywall": false
   },
   {
@@ -344,11 +342,6 @@
   {
    "t": "Yahoo Finance: Dollar index history",
    "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: EUR/USD history",
-   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
    "paywall": false
   },
   {
@@ -374,6 +367,21 @@
   {
    "t": "Hershey 8-K exhibit 99.1: BUILT Brands acquisition",
    "u": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
+   "paywall": false
+  },
+  {
+   "t": "Oracle: sets date for Q2 fiscal 2027 earnings",
+   "u": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+   "paywall": false
+  },
+  {
+   "t": "Micron: to report fiscal first quarter results on 17 Dec 2026",
+   "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+   "paywall": false
+  },
+  {
+   "t": "BLS: PPI release schedule",
+   "u": "https://www.bls.gov/schedule/news_release/ppi.htm",
    "paywall": false
   },
   {
