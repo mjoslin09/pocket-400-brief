@@ -1,14 +1,14 @@
 {
- "date": "2026-12-10",
- "asof": "Markets as of the Thu 10 Dec close",
- "refreshed": "Fri 11 Dec, 6:45am CT",
+ "date": "2026-12-11",
+ "asof": "Markets as of the Fri 11 Dec close",
+ "refreshed": "Sat 12 Dec, 6:50am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,047",
-   "change": "−2.91% on the day",
-   "dir": "down",
-   "note": "Nasdaq −3.03%, Dow −3.13%, VIX 26.23",
+   "value": "7,066",
+   "change": "+0.3% on the day",
+   "dir": "up",
+   "note": "Nasdaq +1.1%, Dow −0.3%, VIX 23.25",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.93%",
-   "change": "+1 bp",
-   "dir": "up",
-   "note": "2-yr 4.78%; 2s10s +15 bp",
+   "value": "4.88%",
+   "change": "−5 bp",
+   "dir": "down",
+   "note": "2-yr 4.74%; 2s10s 14 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,21 +30,21 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Raised 25 bp on 9 Dec",
+   "change": "Next FOMC 26–27 Jan",
    "dir": "up",
-   "note": "Signaled at least two more hikes in 2027; next FOMC 26–27 Jan",
+   "note": "Raised 25 bp at the 8–9 Dec meeting",
    "src": {
-    "t": "CBS News: Stocks tumble as investors fret over stubborn inflation and rising interest rates",
-    "u": "https://cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes",
+    "t": "Federal Reserve: Open market operations",
+    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
     "paywall": false
    }
   },
   {
    "label": "WTI crude",
-   "value": "$81.91",
-   "change": "−$0.10 (−0.1%)",
+   "value": "$77.20",
+   "change": "−$4.71 (−5.8%)",
    "dir": "down",
-   "note": "Jan futures; Yahoo history only",
+   "note": "Jan futures; Yahoo history, matches AP-style recap",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$90.18",
-   "change": "+$0.48 (+0.5%)",
-   "dir": "up",
-   "note": "WTI–Brent spread $8; Yahoo history only",
+   "value": "$84.77",
+   "change": "−$5.41 (−6.0%)",
+   "dir": "down",
+   "note": "WTI–Brent spread $8; four-month low",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -66,8 +66,8 @@
   {
    "label": "Henry Hub gas",
    "value": "$3.97/MMBtu",
-   "change": "+$0.33 (+8.9%)",
-   "dir": "up",
+   "change": "−$0.003 (−0.1%)",
+   "dir": "flat",
    "note": "Front-month futures; Yahoo history only, no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "105.7",
-   "change": "+1.0% on the day",
-   "dir": "up",
-   "note": "Yahoo history only",
+   "value": "105.5",
+   "change": "−0.2% on the day",
+   "dir": "down",
+   "note": "EUR/USD 1.076",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "365 / 95 bp",
-   "change": "+5 / 0 bp",
+   "value": "376 / 97 bp",
+   "change": "+11 / +2 bp",
    "dir": "up",
-   "asof": "2026-12-09",
-   "note": "Latest FRED reading is from 9 Dec, before the sell-off",
+   "asof": "2026-12-10",
+   "note": "Latest FRED reading is 10 Dec, the sell-off day",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,34 +103,53 @@
  ],
  "drivers": [
   {
-   "title": "Stocks sink 2.9% on sticky inflation",
-   "text": "The S&P 500 fell 2.91% and the Dow lost 1,587 points, its worst day since 5 Nov, after November CPI showed prices up 3.7% from a year earlier. A day after the Fed's hike and its signal of two more in 2027, investors worried about further tightening.",
+   "title": "Oil drops 6% to a four-month low",
+   "text": "Brent settled at $84.77, down 6.0%, and WTI at $77.20, down 5.8%. AP tied it partly to possible weaker demand per the IEA and to oil still flowing despite the Iran war; airlines jumped, with United up 10.8%.",
    "src": {
-    "t": "CNBC: Dow drops 1,500 points, worst day since early November",
-    "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
+    "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
     "paywall": false
    }
   },
   {
-   "title": "AI financing scare hits chips",
-   "text": "Nscale paused a data center campus in West Virginia linked to Anthropic while it secures funding, and Caterpillar, a planned gas power supplier to the site, fell sharply. Nvidia dropped more than 5%, AMD and Intel about 7% each, and CoreWeave 6%.",
+   "title": "AI stocks steady after Thursday rout",
+   "text": "The S&P 500 rose 0.3% and the Nasdaq 1.1% a day after a 2.9% S&P drop, helped by Broadcom up 8.7% and Nvidia up 1.4%. The Dow slipped 0.3% as energy stocks fell.",
    "src": {
-    "t": "CNBC: Dow drops 1,500 points, worst day since early November",
-    "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "t": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
+    "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
     "paywall": false
    }
   },
   {
-   "title": "Banks fall, yields little changed",
-   "text": "The KBW Bank ETF fell about 3% and the VIX closed at 26.23, while the 10-year Treasury barely moved at 4.93%. Equity stress did not spill into rates, which matters for how bankers read financing conditions.",
+   "title": "Yields ease, Fed stays hawkish",
+   "text": "The 10-year Treasury fell 5 bp to 4.88% after this week's Fed hike, with oil's drop cited as a help. Chicago Fed's Goolsbee said inflation progress has at best stalled, and markets expect more hikes in 2027.",
    "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "t": "Stock Titan: Stock Market Today Live, December 11, 2026",
+    "u": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026",
     "paywall": false
    }
   }
  ],
  "deals": [
+  {
+   "name": "Samsung to buy Modexus Solutions",
+   "parties": [
+    "Samsung Electronics",
+    "Modexus Solutions (formerly Modine)"
+   ],
+   "value": "~$14.5B equity; $267.35/share cash",
+   "status": "Signed; close expected by mid-2027",
+   "date": "8 Dec",
+   "banks": [
+    "J.P. Morgan (Samsung)",
+    "Barclays (Modexus)"
+   ],
+   "src": {
+    "t": "BizTimes: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
+    "u": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
+    "paywall": false
+   }
+  },
   {
    "name": "Apollo and CPP Investments to buy Capital Power",
    "parties": [
@@ -170,25 +189,6 @@
     "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
     "paywall": false
    }
-  },
-  {
-   "name": "Hershey to buy BUILT Brands",
-   "parties": [
-    "Hershey",
-    "BUILT Brands"
-   ],
-   "value": "$2.8B cash, plus up to $400M contingent",
-   "status": "Announced; close expected 1Q 2027",
-   "date": "3 Dec",
-   "banks": [
-    "Morgan Stanley (Hershey)",
-    "Houlihan Lokey (BUILT Brands)"
-   ],
-   "src": {
-    "t": "Hershey 8-K exhibit 99.1: BUILT Brands acquisition",
-    "u": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
-    "paywall": false
-   }
   }
  ],
  "calendar": [
@@ -205,82 +205,82 @@
    "e": "Micron fiscal Q1 earnings, call 2:30pm MT"
   },
   {
-   "d": "Tue 26 Jan",
-   "e": "FOMC meeting begins; decision Wed 27 Jan"
+   "d": "Wed 27 Jan",
+   "e": "FOMC decision (meeting 26–27 Jan)"
   }
  ],
  "sowhat": {
-  "text": "Equities fell hard but Treasury yields and, as of 9 Dec, credit spreads were steady, so financing stayed open. Risk is the AI data-center funding chain: a pause like Nscale's can slow power and equipment demand and chill the IPO and debt calendar."
+  "text": "Lower oil and a small drop in the 10-year eased pressure, but equities are still choppy and the Fed is hiking, so financing is open but priced with caution. Large strategic and sponsor deals in data center cooling, power and telecom infrastructure are still getting signed."
  },
- "pitch": "Stocks had their worst day in over a month: the S&P 500 fell 2.9 percent to about 7,050 and the Dow lost almost 1,600 points. November CPI came in at 3.7 percent, a day after the Fed hiked to 4 to 4.25 percent and signaled two more hikes in 2027. The 10-year barely moved at 4.93 percent. Chips led the drop on an AI financing scare, with Nvidia down over 5 percent. Oil was steady, with WTI near 82 dollars. On M&A, big deals are still getting signed: Apollo and CPP Investments are buying Capital Power for about 14 Canadian billion, and Verizon is paying about 6.5 billion dollars for Fidium.",
+ "pitch": "Stocks steadied Friday after Thursday's rout: the S&P 500 rose 0.3 percent to about 7,066 and the Nasdaq gained 1.1 percent, while the Dow slipped 0.3 percent. The big move was oil, with Brent down 6 percent to about 85 dollars, a four-month low, and WTI near 77. The 10-year eased to 4.88 percent after the Fed hiked to 4 to 4.25 percent this week. On M&A, Samsung agreed to buy Modexus, formerly Modine, for about 14.5 billion dollars, a data center cooling deal, and Apollo and CPP are buying Capital Power for about 14 Canadian billion.",
  "quiz": [
   {
-   "q": "Where did the S&P 500 close on Thu 10 Dec?",
-   "a": "7,047, down 2.91%.",
+   "q": "Where did Brent crude settle on Fri 11 Dec?",
+   "a": "$84.77, down 6.0%, a four-month low.",
    "options": [
-    "About 6,700",
-    "About 7,050",
-    "About 7,260",
-    "About 7,400"
+    "About $78",
+    "About $85",
+    "About $90",
+    "About $96"
    ],
    "correct": 1
   },
   {
-   "q": "Why did Caterpillar fall sharply on Thu 10 Dec?",
-   "a": "It was set to supply gas power to a West Virginia data center campus that Nscale paused while it secures funding.",
+   "q": "Why did airline stocks jump on Fri 11 Dec?",
+   "a": "Oil fell about 6%, raising hopes for lower fuel costs; United rose 10.8%.",
    "options": [
-    "It was set to supply gas power to a data center campus that Nscale paused",
     "The Fed cut rates",
-    "WTI crude fell below $70",
-    "It lost a bid for Capital Power"
+    "Oil fell about 6%, easing fuel costs",
+    "The 10-year rose above 5%",
+    "A big airline merger was announced"
    ],
-   "correct": 0
+   "correct": 1
   },
   {
-   "q": "Who advised Verizon on its Fidium deal?",
-   "a": "Evercore advised Verizon; BofA Securities and Lazard advised Fidium.",
+   "q": "Who advised Samsung on its Modexus deal?",
+   "a": "J.P. Morgan advised Samsung; Barclays advised Modexus.",
    "options": [
+    "J.P. Morgan",
     "Evercore",
-    "Morgan Stanley",
-    "Houlihan Lokey",
-    "J.P. Morgan"
+    "Lazard",
+    "BMO Capital Markets"
    ],
    "correct": 0
   }
  ],
  "chat": [
   {
-   "q": "What's your read on markets after Thursday's sell-off?",
+   "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "The S&P 500 fell 2.91% to 7,047 and the VIX rose to 26.23 after November CPI came in at 3.7% a day after the Fed hiked to 4.00–4.25%. The 10-year barely moved at 4.93%, so this looked like an equity and AI-sentiment move more than a rates shock. For M&A, volatility can delay pricing but strategic buyers with committed financing keep going.",
-   "tip": "Lead with the numbers, then say what you are watching next."
+   "a": "Brent settled at $84.77, down 6.0% to a four-month low, and WTI at $77.20, down 5.8%. AP pointed to possible weaker demand and oil still flowing despite the Iran war. Lower oil helps airlines and eases inflation worries, but it pressures energy valuations and E&P deal pricing.",
+   "tip": "Say you are watching whether the drop holds."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers the present value of cash flows, and long-duration cash flows suffer most. With the 10-year at 4.93%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed because it is discounted the longest."
+   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.88%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Apollo and CPP Investments are buying Capital Power at C$85 per share, about C$14B of equity and C$21B of enterprise value. Verizon is paying about $6.5B for Fidium, and Hershey is buying BUILT Brands for $2.8B in cash. Large-scale private capital is still funding power and infrastructure assets despite the Fed hiking.",
-   "tip": "Mention advisers: Evercore and TD for Capital Power, Evercore for Verizon."
+   "a": "Samsung agreed to buy Modexus, formerly Modine, for about $14.5B in cash at $267.35 a share, with J.P. Morgan and Barclays advising. Apollo and CPP Investments are buying Capital Power at C$85 a share, about C$21B of enterprise value. Verizon is paying about $6.5B for Fidium.",
+   "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "How do you think about the AI data-center buildout after Nscale's pause?",
-   "kind": "interview",
-   "a": "Nscale paused a West Virginia campus while it secures funding, Caterpillar fell sharply as a planned gas power supplier, and Nvidia dropped more than 5%. It shows the buildout depends on debt and equity financing staying open. For power and equipment names, project delays hit near-term demand, but funding stress can also create M&A and financing opportunities."
-  },
-  {
-   "q": "What is your read on oil this week?",
+   "q": "What's your read on markets after the Thursday sell-off?",
    "kind": "coffee",
-   "a": "WTI settled at $81.91 and Brent at $90.18, little changed, with an $8 spread. November CPI fell 0.1% on the month as energy costs dipped. Steady prices support energy deal pricing, though I would not claim a specific driver for Thursday."
+   "a": "The S&P 500 rose 0.3% to 7,066 and the Nasdaq 1.1% after a 2.9% S&P drop on Thursday, with VIX at 23.25. The 10-year eased to 4.88% after the Fed hiked to 4.00–4.25%. It looks like stabilization rather than an all-clear, and volatility can delay deal pricing."
   },
   {
-   "q": "How should we read credit markets right now?",
+   "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "The latest FRED reading, from 9 Dec, was 365 bp for high yield and 95 bp for investment grade, before Thursday's sell-off. That is still tight by history even with the Fed hiking. I would watch whether spreads widen when the 10 Dec data posts, since that would show equity stress reaching credit.",
-   "tip": "Say clearly that the spread data lags a day."
+   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.88% raise financing costs, so sponsors can pay less for the same returns or need more equity. Apollo's all-cash Capital Power deal at about C$21B EV shows large sponsors with long-term capital can still transact. Strategic buyers with cash have an edge in this environment."
+  },
+  {
+   "q": "Why does the Modexus deal matter for industrials?",
+   "kind": "interview",
+   "a": "Modexus, formerly Modine, makes data center cooling equipment, and Samsung's roughly $14.5B equity price shows how much value buyers place on AI infrastructure suppliers. It links industrials to the AI capex theme that drove Thursday's sell-off and Friday's rebound, so financing for that chain is worth watching.",
+   "tip": "Mention the Modine name change if asked."
   }
  ],
  "sources": [
@@ -310,18 +310,13 @@
    "paywall": false
   },
   {
-   "t": "CBS News: Stocks tumble as investors fret over stubborn inflation and rising interest rates",
-   "u": "https://cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes",
+   "t": "Federal Reserve: Open market operations",
+   "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
    "paywall": false
   },
   {
-   "t": "CNBC: Dow drops 1,500 points, worst day since early November",
-   "u": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "paywall": false
-  },
-  {
-   "t": "La Nacion (AP): How major US stock indexes fared Thursday 12/10/2026",
-   "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/",
+   "t": "Federal Reserve: FOMC calendars",
+   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "paywall": false
   },
   {
@@ -345,6 +340,11 @@
    "paywall": false
   },
   {
+   "t": "Yahoo Finance: EUR/USD history",
+   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
+   "paywall": false
+  },
+  {
    "t": "FRED: ICE BofA US High Yield OAS",
    "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "paywall": false
@@ -355,6 +355,31 @@
    "paywall": false
   },
   {
+   "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
+   "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+   "paywall": false
+  },
+  {
+   "t": "Stock Titan: Stock Market Today Live, December 11, 2026",
+   "u": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026",
+   "paywall": false
+  },
+  {
+   "t": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
+   "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+   "paywall": false
+  },
+  {
+   "t": "BizTimes: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
+   "u": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
+   "paywall": false
+  },
+  {
+   "t": "Gibson Dunn: advises Modexus Solutions on sale to Samsung",
+   "u": "https://www.gibsondunn.com/gibson-dunn-advises-modexus-solutions-on-sale-to-samsung-electronics-with-equity-value-of-14-5-billion/",
+   "paywall": false
+  },
+  {
    "t": "Capital Power: agreement to be acquired by Apollo Funds and CPP Investments",
    "u": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
    "paywall": false
@@ -362,11 +387,6 @@
   {
    "t": "Verizon: acquires Fidium and Array spectrum",
    "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
-   "paywall": false
-  },
-  {
-   "t": "Hershey 8-K exhibit 99.1: BUILT Brands acquisition",
-   "u": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
    "paywall": false
   },
   {
@@ -382,11 +402,6 @@
   {
    "t": "BLS: PPI release schedule",
    "u": "https://www.bls.gov/schedule/news_release/ppi.htm",
-   "paywall": false
-  },
-  {
-   "t": "Federal Reserve: FOMC calendars",
-   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "paywall": false
   }
  ]
