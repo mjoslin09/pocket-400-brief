@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "asof": "Markets as of the Fri 11 Dec close",
- "refreshed": "Sat 12 Dec, 6:50am CT",
+ "refreshed": "Mon 14 Dec, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
@@ -17,13 +17,13 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.88%",
-   "change": "−5 bp",
+   "value": "4.89%",
+   "change": "−4 bp",
    "dir": "down",
-   "note": "2-yr 4.74%; 2s10s 14 bp",
+   "note": "Thu 4.93%; 5.08% a week earlier",
    "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
+    "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
     "paywall": false
    }
   },
@@ -44,7 +44,7 @@
    "value": "$77.20",
    "change": "−$4.71 (−5.8%)",
    "dir": "down",
-   "note": "Jan futures; Yahoo history, matches AP-style recap",
+   "note": "Jan futures; Yahoo history, matches Stock Titan settle",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -122,7 +122,7 @@
   },
   {
    "title": "Yields ease, Fed stays hawkish",
-   "text": "The 10-year Treasury fell 5 bp to 4.88% after this week's Fed hike, with oil's drop cited as a help. Chicago Fed's Goolsbee said inflation progress has at best stalled, and markets expect more hikes in 2027.",
+   "text": "The 10-year Treasury fell to 4.89% from 4.93% after this week's Fed hike, with lower oil easing inflation worries. Chicago Fed's Goolsbee said inflation progress has effectively stalled, and investors expect more hikes next year.",
    "src": {
     "t": "Stock Titan: Stock Market Today Live, December 11, 2026",
     "u": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026",
@@ -138,7 +138,7 @@
     "Modexus Solutions (formerly Modine)"
    ],
    "value": "~$14.5B equity; $267.35/share cash",
-   "status": "Signed; close expected by mid-2027",
+   "status": "Signed; close expected mid-2027",
    "date": "8 Dec",
    "banks": [
     "J.P. Morgan (Samsung)",
@@ -210,9 +210,9 @@
   }
  ],
  "sowhat": {
-  "text": "Lower oil and a small drop in the 10-year eased pressure, but equities are still choppy and the Fed is hiking, so financing is open but priced with caution. Large strategic and sponsor deals in data center cooling, power and telecom infrastructure are still getting signed."
+  "text": "Lower oil and a small drop in the 10-year eased pressure, but equities are choppy and the Fed is hiking, so financing is open but priced with caution. Large strategic and sponsor deals in data center cooling, power and telecom infrastructure are still getting signed."
  },
- "pitch": "Stocks steadied Friday after Thursday's rout: the S&P 500 rose 0.3 percent to about 7,066 and the Nasdaq gained 1.1 percent, while the Dow slipped 0.3 percent. The big move was oil, with Brent down 6 percent to about 85 dollars, a four-month low, and WTI near 77. The 10-year eased to 4.88 percent after the Fed hiked to 4 to 4.25 percent this week. On M&A, Samsung agreed to buy Modexus, formerly Modine, for about 14.5 billion dollars, a data center cooling deal, and Apollo and CPP are buying Capital Power for about 14 Canadian billion.",
+ "pitch": "Stocks steadied Friday after Thursday's rout: the S&P 500 rose 0.3 percent to about 7,066 and the Nasdaq gained 1.1 percent, while the Dow slipped 0.3 percent. The big move was oil, with Brent down 6 percent to about 85 dollars, a four-month low, and WTI near 77. The 10-year eased to 4.89 percent after the Fed hiked to 4 to 4.25 percent this week. On M&A, Samsung agreed to buy Modexus, formerly Modine, for about 14.5 billion dollars, a data center cooling deal, and Apollo and CPP are buying Capital Power for about 14 Canadian billion.",
  "quiz": [
   {
    "q": "Where did Brent crude settle on Fri 11 Dec?",
@@ -258,7 +258,7 @@
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.88%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
+   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.89%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
   },
   {
    "q": "What deals are you following?",
@@ -269,12 +269,12 @@
   {
    "q": "What's your read on markets after the Thursday sell-off?",
    "kind": "coffee",
-   "a": "The S&P 500 rose 0.3% to 7,066 and the Nasdaq 1.1% after a 2.9% S&P drop on Thursday, with VIX at 23.25. The 10-year eased to 4.88% after the Fed hiked to 4.00–4.25%. It looks like stabilization rather than an all-clear, and volatility can delay deal pricing."
+   "a": "The S&P 500 rose 0.3% to 7,066 and the Nasdaq 1.1% after a 2.9% S&P drop on Thursday, with VIX at 23.25. The 10-year eased to 4.89% after the Fed hiked to 4.00–4.25%. It looks like stabilization rather than an all-clear, and volatility can delay deal pricing."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.88% raise financing costs, so sponsors can pay less for the same returns or need more equity. Apollo's all-cash Capital Power deal at about C$21B EV shows large sponsors with long-term capital can still transact. Strategic buyers with cash have an edge in this environment."
+   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.89% raise financing costs, so sponsors can pay less for the same returns or need more equity. Apollo's all-cash Capital Power deal at about C$21B EV shows large sponsors with long-term capital can still transact. Strategic buyers with cash have an edge in this environment."
   },
   {
    "q": "Why does the Modexus deal matter for industrials?",
@@ -305,8 +305,8 @@
    "paywall": false
   },
   {
-   "t": "U.S. Treasury: Daily Par Yield Curve Rates",
-   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+   "t": "FRED: 10-year Treasury yield (DGS10)",
+   "u": "https://fred.stlouisfed.org/series/DGS10",
    "paywall": false
   },
   {
@@ -372,11 +372,6 @@
   {
    "t": "BizTimes: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
    "u": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
-   "paywall": false
-  },
-  {
-   "t": "Gibson Dunn: advises Modexus Solutions on sale to Samsung",
-   "u": "https://www.gibsondunn.com/gibson-dunn-advises-modexus-solutions-on-sale-to-samsung-electronics-with-equity-value-of-14-5-billion/",
    "paywall": false
   },
   {
