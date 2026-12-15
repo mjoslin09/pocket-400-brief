@@ -1,14 +1,14 @@
 {
- "date": "2026-12-11",
- "asof": "Markets as of the Fri 11 Dec close",
- "refreshed": "Mon 14 Dec, 6:35am CT",
+ "date": "2026-12-14",
+ "asof": "Markets as of the Mon 14 Dec close",
+ "refreshed": "Tue 15 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,066",
-   "change": "+0.3% on the day",
-   "dir": "up",
-   "note": "Nasdaq +1.1%, Dow −0.3%, VIX 23.25",
+   "value": "6,985",
+   "change": "−1.15% on the day",
+   "dir": "down",
+   "note": "Nasdaq −1.2%, Dow −1.0%, VIX 24.61",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,13 +17,13 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.89%",
-   "change": "−4 bp",
+   "value": "4.86%",
+   "change": "−2 bp",
    "dir": "down",
-   "note": "Thu 4.93%; 5.08% a week earlier",
+   "note": "2-yr 4.72%; 2s10s +14 bp",
    "src": {
-    "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
-    "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
     "paywall": false
    }
   },
@@ -32,7 +32,7 @@
    "value": "4.00–4.25%",
    "change": "Next FOMC 26–27 Jan",
    "dir": "up",
-   "note": "Raised 25 bp at the 8–9 Dec meeting",
+   "note": "Raised 25 bp on 10 Dec",
    "src": {
     "t": "Federal Reserve: Open market operations",
     "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$77.20",
-   "change": "−$4.71 (−5.8%)",
-   "dir": "down",
-   "note": "Jan futures; Yahoo history, matches Stock Titan settle",
+   "value": "$77.52",
+   "change": "+$0.32 (+0.4%)",
+   "dir": "up",
+   "note": "Jan futures; Investing.com shows $76.88, within 1%",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$84.77",
-   "change": "−$5.41 (−6.0%)",
-   "dir": "down",
-   "note": "WTI–Brent spread $8; four-month low",
+   "value": "$84.78",
+   "change": "+$0.01 (flat)",
+   "dir": "flat",
+   "note": "WTI–Brent spread $7; near four-month lows",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.97/MMBtu",
-   "change": "−$0.003 (−0.1%)",
-   "dir": "flat",
-   "note": "Front-month futures; Yahoo history only, no driver confirmed",
+   "value": "$3.94/MMBtu",
+   "change": "−$0.03 (−0.8%)",
+   "dir": "down",
+   "note": "Jan futures; Yahoo history only, no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "105.5",
-   "change": "−0.2% on the day",
-   "dir": "down",
-   "note": "EUR/USD 1.076",
+   "value": "105.9",
+   "change": "+0.4% on the day",
+   "dir": "up",
+   "note": "EUR/USD 1.079",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "376 / 97 bp",
-   "change": "+11 / +2 bp",
+   "value": "380 / 99 bp",
+   "change": "+4 / +2 bp",
    "dir": "up",
-   "asof": "2026-12-10",
-   "note": "Latest FRED reading is 10 Dec, the sell-off day",
+   "asof": "2026-12-11",
+   "note": "Latest FRED reading is Fri 11 Dec; wider for a third day",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,42 +103,58 @@
  ],
  "drivers": [
   {
-   "title": "Oil drops 6% to a four-month low",
-   "text": "Brent settled at $84.77, down 6.0%, and WTI at $77.20, down 5.8%. AP tied it partly to possible weaker demand per the IEA and to oil still flowing despite the Iran war; airlines jumped, with United up 10.8%.",
+   "title": "Stocks reverse early gains, banks lag",
+   "text": "The S&P 500 fell 1.15% to 6,984.58 after an early rally faded, with JPMorgan down 2.9% and Bank of America down 2.4%. AP tied the bank weakness to worries that higher rates will slow the economy.",
    "src": {
-    "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
-    "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+    "t": "Stock Titan: Stock Market Today, December 14, 2026",
+    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
     "paywall": false
    }
   },
   {
-   "title": "AI stocks steady after Thursday rout",
-   "text": "The S&P 500 rose 0.3% and the Nasdaq 1.1% a day after a 2.9% S&P drop, helped by Broadcom up 8.7% and Nvidia up 1.4%. The Dow slipped 0.3% as energy stocks fell.",
+   "title": "Oil steady near four-month lows",
+   "text": "Brent settled at $84.78 and WTI at $77.52 after a weekly slide of more than 7%. Tanker attacks near the Strait of Hormuz offset the expected supply surplus, and the IEA now sees a 2027 surplus of 2.5 million barrels a day.",
    "src": {
-    "t": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
-    "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+    "t": "The Circuitry: Brent settles at $84.78 and WTI at $77.52 near four-month lows",
+    "u": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
     "paywall": false
    }
   },
   {
-   "title": "Yields ease, Fed stays hawkish",
-   "text": "The 10-year Treasury fell to 4.89% from 4.93% after this week's Fed hike, with lower oil easing inflation worries. Chicago Fed's Goolsbee said inflation progress has effectively stalled, and investors expect more hikes next year.",
+   "title": "Fed hike keeps pressure on AI financing",
+   "text": "Fed projections put the median funds rate at 4.6% at the end of 2027, up from 4.1% at the end of 2026. CNBC linked last week's 3.1% fall in the S&P 500 ETF to worries over financing the AI build-out and the prospect of more hikes.",
    "src": {
-    "t": "Stock Titan: Stock Market Today Live, December 11, 2026",
-    "u": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026",
+    "t": "Stock Titan: Stock Market Today, December 14, 2026",
+    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
     "paywall": false
    }
   }
  ],
  "deals": [
   {
+   "name": "Expro to buy Baker Hughes subsea businesses",
+   "parties": [
+    "Expro",
+    "Baker Hughes"
+   ],
+   "value": "~$3.5B (about 7x expected 2026 EBITDA)",
+   "status": "Announced; close expected 2H 2027",
+   "date": "14 Dec",
+   "banks": [],
+   "src": {
+    "t": "Finchannel: Expro agrees $3.5 billion Baker Hughes subsea deal",
+    "u": "https://finchannel.com/expros-3-5-billion-subsea-deal-gives-baker-hughes-a-major-stake/145075/american-business-trends/stock-prices/2026/12/",
+    "paywall": false
+   }
+  },
+  {
    "name": "Samsung to buy Modexus Solutions",
    "parties": [
     "Samsung Electronics",
-    "Modexus Solutions (formerly Modine)"
+    "Modexus Solutions"
    ],
-   "value": "~$14.5B equity; $267.35/share cash",
-   "status": "Signed; close expected mid-2027",
+   "value": "~$14.5B; $267.35/share cash",
+   "status": "Signed; close expected by mid-2027",
    "date": "8 Dec",
    "banks": [
     "J.P. Morgan (Samsung)",
@@ -151,33 +167,12 @@
    }
   },
   {
-   "name": "Apollo and CPP Investments to buy Capital Power",
-   "parties": [
-    "Capital Power",
-    "Apollo Funds",
-    "CPP Investments"
-   ],
-   "value": "C$14B equity, ~C$21B EV; C$85/share cash",
-   "status": "Announced; close expected 2H 2027",
-   "date": "3 Dec",
-   "banks": [
-    "Evercore and TD Securities (Capital Power)",
-    "BMO Capital Markets, RBC Capital Markets, SMBC (Apollo)",
-    "J.P. Morgan (CPP Investments)"
-   ],
-   "src": {
-    "t": "Capital Power: agreement to be acquired by Apollo Funds and CPP Investments",
-    "u": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
-    "paywall": false
-   }
-  },
-  {
    "name": "Verizon to buy Fidium",
    "parties": [
     "Verizon",
     "Fidium"
    ],
-   "value": "~$6.5B (~9.5x 2027E EBITDA, adjusted)",
+   "value": "~$6.5B",
    "status": "Signed; close expected early 2028",
    "date": "7 Dec",
    "banks": [
@@ -193,10 +188,6 @@
  ],
  "calendar": [
   {
-   "d": "Mon 14 Dec",
-   "e": "Oracle fiscal Q2 earnings after the close, call 4pm CT"
-  },
-  {
    "d": "Tue 15 Dec",
    "e": "November PPI, 8:30am ET"
   },
@@ -210,40 +201,40 @@
   }
  ],
  "sowhat": {
-  "text": "Lower oil and a small drop in the 10-year eased pressure, but equities are choppy and the Fed is hiking, so financing is open but priced with caution. Large strategic and sponsor deals in data center cooling, power and telecom infrastructure are still getting signed."
+  "text": "Falling oil is not enough to offset a hawkish Fed and a shaky AI trade, so equity volatility is elevated and spreads are drifting wider. Large strategic deals in energy services, data center equipment and telecom infrastructure are still getting signed."
  },
- "pitch": "Stocks steadied Friday after Thursday's rout: the S&P 500 rose 0.3 percent to about 7,066 and the Nasdaq gained 1.1 percent, while the Dow slipped 0.3 percent. The big move was oil, with Brent down 6 percent to about 85 dollars, a four-month low, and WTI near 77. The 10-year eased to 4.89 percent after the Fed hiked to 4 to 4.25 percent this week. On M&A, Samsung agreed to buy Modexus, formerly Modine, for about 14.5 billion dollars, a data center cooling deal, and Apollo and CPP are buying Capital Power for about 14 Canadian billion.",
+ "pitch": "Stocks gave back an early rally Monday: the S&P 500 fell 1.15 percent to about 6,985, with banks and tech leading the drop. The 10-year eased to 4.86 percent, but the Fed hiked to 4 to 4.25 percent last week and projects more. Oil is steady near four-month lows, Brent at about 85 and WTI at 77.50, after a weekly slide of more than 7 percent. On M&A, Expro agreed to buy Baker Hughes subsea businesses for about 3.5 billion dollars, and Samsung is buying Modexus for about 14.5 billion.",
  "quiz": [
   {
-   "q": "Where did Brent crude settle on Fri 11 Dec?",
-   "a": "$84.77, down 6.0%, a four-month low.",
+   "q": "Where did the 10-year Treasury yield close on Mon 14 Dec?",
+   "a": "4.86%, down 2 bp.",
    "options": [
-    "About $78",
-    "About $85",
-    "About $90",
-    "About $96"
+    "About 4.5%",
+    "About 4.7%",
+    "About 4.9%",
+    "About 5.3%"
+   ],
+   "correct": 2
+  },
+  {
+   "q": "Why did bank stocks drag the S&P 500 lower on Mon 14 Dec?",
+   "a": "Investors worried that higher interest rates will slow the economy; JPMorgan fell 2.9%.",
+   "options": [
+    "Oil prices spiked",
+    "Worries that higher rates will slow the economy",
+    "A big bank merger was announced",
+    "The 10-year yield jumped above 5%"
    ],
    "correct": 1
   },
   {
-   "q": "Why did airline stocks jump on Fri 11 Dec?",
-   "a": "Oil fell about 6%, raising hopes for lower fuel costs; United rose 10.8%.",
+   "q": "What is Expro buying from Baker Hughes, and for about how much?",
+   "a": "Baker Hughes' subsea businesses, for about $3.5B in cash, preferred and stock.",
    "options": [
-    "The Fed cut rates",
-    "Oil fell about 6%, easing fuel costs",
-    "The 10-year rose above 5%",
-    "A big airline merger was announced"
-   ],
-   "correct": 1
-  },
-  {
-   "q": "Who advised Samsung on its Modexus deal?",
-   "a": "J.P. Morgan advised Samsung; Barclays advised Modexus.",
-   "options": [
-    "J.P. Morgan",
-    "Evercore",
-    "Lazard",
-    "BMO Capital Markets"
+    "Its subsea businesses for about $3.5B",
+    "Its turbine unit for about $14.5B",
+    "Its drilling unit for about $6.5B",
+    "Its LNG unit for about $1.5B"
    ],
    "correct": 0
   }
@@ -252,35 +243,35 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "Brent settled at $84.77, down 6.0% to a four-month low, and WTI at $77.20, down 5.8%. AP pointed to possible weaker demand and oil still flowing despite the Iran war. Lower oil helps airlines and eases inflation worries, but it pressures energy valuations and E&P deal pricing.",
-   "tip": "Say you are watching whether the drop holds."
+   "a": "Brent settled at $84.78 and WTI at $77.52, roughly flat on Monday after a weekly slide of more than 7%. Tanker attacks near Hormuz support prices, but the IEA still sees a 2027 surplus of 2.5 million barrels a day. Lower oil helps cost-sensitive sectors but pressures E&P valuations and deal pricing.",
+   "tip": "Say you are watching whether the four-month lows hold."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.89%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
+   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.86%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Samsung agreed to buy Modexus, formerly Modine, for about $14.5B in cash at $267.35 a share, with J.P. Morgan and Barclays advising. Apollo and CPP Investments are buying Capital Power at C$85 a share, about C$21B of enterprise value. Verizon is paying about $6.5B for Fidium.",
+   "a": "Expro agreed to buy Baker Hughes' subsea businesses for about $3.5B, roughly 7x expected 2026 EBITDA. Samsung is paying about $14.5B for Modexus, with J.P. Morgan and Barclays advising. Verizon is paying about $6.5B for Fidium, with Evercore, BofA and Lazard involved.",
    "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "What's your read on markets after the Thursday sell-off?",
+   "q": "What's your read on markets after Monday's reversal?",
    "kind": "coffee",
-   "a": "The S&P 500 rose 0.3% to 7,066 and the Nasdaq 1.1% after a 2.9% S&P drop on Thursday, with VIX at 23.25. The 10-year eased to 4.89% after the Fed hiked to 4.00–4.25%. It looks like stabilization rather than an all-clear, and volatility can delay deal pricing."
+   "a": "The S&P 500 fell 1.15% to 6,984.58 after an early rally faded, with VIX at 24.61. Banks led the drop on worries that higher rates will slow the economy. Elevated volatility can delay deal pricing and IPOs."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.89% raise financing costs, so sponsors can pay less for the same returns or need more equity. Apollo's all-cash Capital Power deal at about C$21B EV shows large sponsors with long-term capital can still transact. Strategic buyers with cash have an edge in this environment."
+   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.86% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads at 380 bp show credit is open but a bit wider. Strategic buyers with cash have an edge in this environment."
   },
   {
-   "q": "Why does the Modexus deal matter for industrials?",
+   "q": "Why does the Expro deal matter for energy services?",
    "kind": "interview",
-   "a": "Modexus, formerly Modine, makes data center cooling equipment, and Samsung's roughly $14.5B equity price shows how much value buyers place on AI infrastructure suppliers. It links industrials to the AI capex theme that drove Thursday's sell-off and Friday's rebound, so financing for that chain is worth watching.",
-   "tip": "Mention the Modine name change if asked."
+   "a": "Expro is buying Baker Hughes' subsea businesses for about $3.5B, paid with about $1.9B of cash, preferred shares and 98.9M Expro shares. Baker Hughes would own about 47% of the combined company's ordinary shares. It shows a large oilfield services player carving out a segment while oil sits near four-month lows.",
+   "tip": "Mention the roughly 7x EBITDA multiple."
   }
  ],
  "sources": [
@@ -305,8 +296,8 @@
    "paywall": false
   },
   {
-   "t": "FRED: 10-year Treasury yield (DGS10)",
-   "u": "https://fred.stlouisfed.org/series/DGS10",
+   "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
+   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
    "paywall": false
   },
   {
@@ -355,18 +346,28 @@
    "paywall": false
   },
   {
-   "t": "AP via CP24: Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
-   "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+   "t": "Investing.com: WTI crude historical data",
+   "u": "https://www.investing.com/commodities/crude-oil-historical-data",
    "paywall": false
   },
   {
-   "t": "Stock Titan: Stock Market Today Live, December 11, 2026",
-   "u": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026",
+   "t": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
    "paywall": false
   },
   {
-   "t": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
-   "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+   "t": "Stock Titan: Stock Market Today, December 14, 2026",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+   "paywall": false
+  },
+  {
+   "t": "The Circuitry: Brent settles at $84.78 and WTI at $77.52 near four-month lows",
+   "u": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
+   "paywall": false
+  },
+  {
+   "t": "Finchannel: Expro agrees $3.5 billion Baker Hughes subsea deal",
+   "u": "https://finchannel.com/expros-3-5-billion-subsea-deal-gives-baker-hughes-a-major-stake/145075/american-business-trends/stock-prices/2026/12/",
    "paywall": false
   },
   {
@@ -375,18 +376,8 @@
    "paywall": false
   },
   {
-   "t": "Capital Power: agreement to be acquired by Apollo Funds and CPP Investments",
-   "u": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
-   "paywall": false
-  },
-  {
    "t": "Verizon: acquires Fidium and Array spectrum",
    "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
-   "paywall": false
-  },
-  {
-   "t": "Oracle: sets date for Q2 fiscal 2027 earnings",
-   "u": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
    "paywall": false
   },
   {
