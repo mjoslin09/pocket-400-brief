@@ -1,26 +1,26 @@
 {
- "date": "2026-12-14",
- "asof": "Markets as of the Mon 14 Dec close",
- "refreshed": "Tue 15 Dec, 6:45am CT",
+ "date": "2026-12-15",
+ "asof": "Markets as of the Tue 15 Dec close",
+ "refreshed": "Wed 16 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "6,985",
-   "change": "−1.15% on the day",
+   "value": "6,893",
+   "change": "−1.30% on the day",
    "dir": "down",
-   "note": "Nasdaq −1.2%, Dow −1.0%, VIX 24.61",
+   "note": "Nasdaq −0.9%, Dow −1.6%, VIX 25.40; lowest close since 13 Apr",
    "src": {
-    "t": "Yahoo Finance: S&P 500 history",
-    "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+    "t": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026",
+    "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
     "paywall": false
    }
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.86%",
+   "value": "4.84%",
    "change": "−2 bp",
    "dir": "down",
-   "note": "2-yr 4.72%; 2s10s +14 bp",
+   "note": "2-yr 4.67%; 2s10s +17 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,9 +30,9 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan",
-   "dir": "up",
-   "note": "Raised 25 bp on 10 Dec",
+   "change": "Next FOMC 26–27 Jan: hike ~80% priced",
+   "dir": "flat",
+   "note": "Raised 25 bp, effective 10 Dec",
    "src": {
     "t": "Federal Reserve: Open market operations",
     "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$77.52",
-   "change": "+$0.32 (+0.4%)",
-   "dir": "up",
-   "note": "Jan futures; Investing.com shows $76.88, within 1%",
+   "value": "$76.08",
+   "change": "−$1.44 (−1.9%)",
+   "dir": "down",
+   "note": "Jan futures; Stock Market Watch shows $76.05, within 1%",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$84.78",
-   "change": "+$0.01 (flat)",
-   "dir": "flat",
-   "note": "WTI–Brent spread $7; near four-month lows",
+   "value": "$83.17",
+   "change": "−$1.61 (−1.9%)",
+   "dir": "down",
+   "note": "WTI–Brent spread $7; near four-month low",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.94/MMBtu",
-   "change": "−$0.03 (−0.8%)",
+   "value": "$3.85/MMBtu",
+   "change": "−$0.09 (−2.2%)",
    "dir": "down",
-   "note": "Jan futures; Yahoo history only, no driver confirmed",
+   "note": "Front-month; Yahoo history only, no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -76,24 +76,12 @@
    }
   },
   {
-   "label": "Dollar index",
-   "value": "105.9",
-   "change": "+0.4% on the day",
-   "dir": "up",
-   "note": "EUR/USD 1.079",
-   "src": {
-    "t": "Yahoo Finance: Dollar index history",
-    "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-    "paywall": false
-   }
-  },
-  {
    "label": "HY / IG spreads",
-   "value": "380 / 99 bp",
-   "change": "+4 / +2 bp",
+   "value": "385 / 101 bp",
+   "change": "+5 / +2 bp",
    "dir": "up",
-   "asof": "2026-12-11",
-   "note": "Latest FRED reading is Fri 11 Dec; wider for a third day",
+   "asof": "2026-12-14",
+   "note": "Latest FRED reading is Mon 14 Dec; wider for a fourth day",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,34 +91,54 @@
  ],
  "drivers": [
   {
-   "title": "Stocks reverse early gains, banks lag",
-   "text": "The S&P 500 fell 1.15% to 6,984.58 after an early rally faded, with JPMorgan down 2.9% and Bank of America down 2.4%. AP tied the bank weakness to worries that higher rates will slow the economy.",
+   "title": "Hot core PPI sinks stocks again",
+   "text": "The S&P 500 fell 1.30% to 6,893.46, its lowest close since 13 Apr. Core PPI rose 0.4% against a 0.2% estimate, and Nvidia hit a 52-week low after pausing some China-bound chip shipments.",
    "src": {
-    "t": "Stock Titan: Stock Market Today, December 14, 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+    "t": "Closing Look: Tuesday, December 15, 2026",
+    "u": "https://closinglook.substack.com/p/tuesday-december-15-2026",
     "paywall": false
    }
   },
   {
-   "title": "Oil steady near four-month lows",
-   "text": "Brent settled at $84.78 and WTI at $77.52 after a weekly slide of more than 7%. Tanker attacks near the Strait of Hormuz offset the expected supply surplus, and the IEA now sees a 2027 surplus of 2.5 million barrels a day.",
+   "title": "Fed hike bets build for January",
+   "text": "New York Fed President Williams said more tightening will likely be needed next year. Investing.com shows roughly 80% odds of another 25 bp hike on 27 Jan, with the 10-year at 4.84%.",
    "src": {
-    "t": "The Circuitry: Brent settles at $84.78 and WTI at $77.52 near four-month lows",
-    "u": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
+    "t": "Investing.com: Fed rate monitor",
+    "u": "https://www.investing.com/central-banks/fed-rate-monitor",
     "paywall": false
    }
   },
   {
-   "title": "Fed hike keeps pressure on AI financing",
-   "text": "Fed projections put the median funds rate at 4.6% at the end of 2027, up from 4.1% at the end of 2026. CNBC linked last week's 3.1% fall in the S&P 500 ETF to worries over financing the AI build-out and the prospect of more hikes.",
+   "title": "Oil slides to near four-month lows",
+   "text": "Brent settled at $83.17 and WTI at $76.08, each down 1.9%. Energy was the worst S&P sector, down 2.26%, as the market focused on a 2027 oversupply.",
    "src": {
-    "t": "Stock Titan: Stock Market Today, December 14, 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+    "t": "Closing Look: Tuesday, December 15, 2026",
+    "u": "https://closinglook.substack.com/p/tuesday-december-15-2026",
     "paywall": false
    }
   }
  ],
  "deals": [
+  {
+   "name": "Nexans to buy Viakable",
+   "parties": [
+    "Nexans",
+    "Viakable (XIGNUX)"
+   ],
+   "value": "$4.4B EV (11.0x 2026E adj. EBITDA)",
+   "status": "Signed; close expected 2Q 2027",
+   "date": "9 Dec",
+   "banks": [
+    "PJT Partners (Nexans, lead)",
+    "Société Générale (Nexans)",
+    "Citi (Nexans board, fairness opinion)"
+   ],
+   "src": {
+    "t": "Yahoo Finance: Nexans to acquire Viakable",
+    "u": "https://finance.yahoo.com/energy/articles/nexans-acquire-viakable-powering-electrification-074000117.html",
+    "paywall": false
+   }
+  },
   {
    "name": "Expro to buy Baker Hughes subsea businesses",
    "parties": [
@@ -148,52 +156,42 @@
    }
   },
   {
-   "name": "Samsung to buy Modexus Solutions",
+   "name": "AstraZeneca to buy Rhythm Pharmaceuticals",
    "parties": [
-    "Samsung Electronics",
-    "Modexus Solutions"
+    "AstraZeneca",
+    "Rhythm Pharmaceuticals"
    ],
-   "value": "~$14.5B; $267.35/share cash",
-   "status": "Signed; close expected by mid-2027",
-   "date": "8 Dec",
-   "banks": [
-    "J.P. Morgan (Samsung)",
-    "Barclays (Modexus)"
-   ],
+   "value": "~$10.1B equity value; $128/share cash plus CVR up to $14",
+   "status": "Announced",
+   "date": "15 Dec",
+   "banks": [],
    "src": {
-    "t": "BizTimes: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
-    "u": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
-    "paywall": false
-   }
-  },
-  {
-   "name": "Verizon to buy Fidium",
-   "parties": [
-    "Verizon",
-    "Fidium"
-   ],
-   "value": "~$6.5B",
-   "status": "Signed; close expected early 2028",
-   "date": "7 Dec",
-   "banks": [
-    "Evercore (Verizon)",
-    "BofA Securities and Lazard (Fidium)"
-   ],
-   "src": {
-    "t": "Verizon: acquires Fidium and Array spectrum",
-    "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+    "t": "Stock Titan: Stock Market Today, December 15, 2026",
+    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026",
     "paywall": false
    }
   }
  ],
+ "capmarkets": {
+  "text": "A 12 Dec newsletter reported $6.25B of debt for the ADT take-private, including $2.5B of 7-year bonds at 8.25% and a $2.8B term loan, which banks cut by $850M and widened to S+3.50%. Nscale also pushed its IPO to 2027 citing market conditions.",
+  "src": {
+   "t": "Debt Serious: Weekender, 12 December 2026",
+   "u": "https://debtserious.substack.com/p/weekender-12-december-2026",
+   "paywall": false
+  }
+ },
  "calendar": [
   {
-   "d": "Tue 15 Dec",
-   "e": "November PPI, 8:30am ET"
+   "d": "Wed 16 Dec",
+   "e": "US retail sales, industrial production, flash PMIs; Lennar earnings after the close"
   },
   {
    "d": "Thu 17 Dec",
-   "e": "Micron fiscal Q1 earnings, call 2:30pm MT"
+   "e": "Micron, Nike and Accenture earnings"
+  },
+  {
+   "d": "Fri 18 Dec",
+   "e": "Quarterly options and futures expiration"
   },
   {
    "d": "Wed 27 Jan",
@@ -201,40 +199,40 @@
   }
  ],
  "sowhat": {
-  "text": "Falling oil is not enough to offset a hawkish Fed and a shaky AI trade, so equity volatility is elevated and spreads are drifting wider. Large strategic deals in energy services, data center equipment and telecom infrastructure are still getting signed."
+  "text": "Rising hike odds and a 4.84% 10-year keep financing costs high, and spreads are drifting wider while equity volatility sits near 25. Strategic buyers with cash and committed bridge financing, like Nexans, are the ones signing large deals."
  },
- "pitch": "Stocks gave back an early rally Monday: the S&P 500 fell 1.15 percent to about 6,985, with banks and tech leading the drop. The 10-year eased to 4.86 percent, but the Fed hiked to 4 to 4.25 percent last week and projects more. Oil is steady near four-month lows, Brent at about 85 and WTI at 77.50, after a weekly slide of more than 7 percent. On M&A, Expro agreed to buy Baker Hughes subsea businesses for about 3.5 billion dollars, and Samsung is buying Modexus for about 14.5 billion.",
+ "pitch": "Stocks fell again Tuesday: the S&P 500 lost 1.3 percent to about 6,893, its lowest close since April, after a hot core PPI print and more AI worries. The 10-year eased to 4.84 percent, but the Fed is at 4 to 4.25 percent after last week's hike and traders see roughly an 80 percent chance of another in January. Oil slid about 2 percent, with Brent near 83 and WTI near 76, close to four-month lows. On M&A, Nexans agreed to buy Viakable for 4.4 billion dollars, and Expro is buying Baker Hughes' subsea businesses for about 3.5 billion.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury yield close on Mon 14 Dec?",
-   "a": "4.86%, down 2 bp.",
+   "q": "Where did the S&P 500 close on Tue 15 Dec?",
+   "a": "6,893, down 1.30% and its lowest close since 13 Apr.",
    "options": [
-    "About 4.5%",
-    "About 4.7%",
-    "About 4.9%",
-    "About 5.3%"
-   ],
-   "correct": 2
-  },
-  {
-   "q": "Why did bank stocks drag the S&P 500 lower on Mon 14 Dec?",
-   "a": "Investors worried that higher interest rates will slow the economy; JPMorgan fell 2.9%.",
-   "options": [
-    "Oil prices spiked",
-    "Worries that higher rates will slow the economy",
-    "A big bank merger was announced",
-    "The 10-year yield jumped above 5%"
+    "About 6,500",
+    "About 6,900",
+    "About 7,100",
+    "About 7,300"
    ],
    "correct": 1
   },
   {
-   "q": "What is Expro buying from Baker Hughes, and for about how much?",
-   "a": "Baker Hughes' subsea businesses, for about $3.5B in cash, preferred and stock.",
+   "q": "Why did stocks fall on Tue 15 Dec?",
+   "a": "Core PPI rose 0.4% against a 0.2% estimate, reviving Fed hike fears, while AI profit worries weighed on big tech.",
    "options": [
-    "Its subsea businesses for about $3.5B",
-    "Its turbine unit for about $14.5B",
-    "Its drilling unit for about $6.5B",
-    "Its LNG unit for about $1.5B"
+    "Oil prices spiked",
+    "Core PPI came in hotter than expected",
+    "The 10-year yield jumped above 5%",
+    "A large bank reported a loss"
+   ],
+   "correct": 1
+  },
+  {
+   "q": "What is Nexans buying, and for how much?",
+   "a": "Viakable, from XIGNUX, for $4.4B enterprise value; PJT Partners is lead adviser to Nexans.",
+   "options": [
+    "Viakable for $4.4B",
+    "Rhythm Pharmaceuticals for $10.1B",
+    "Baker Hughes' subsea businesses for $3.5B",
+    "Fidium for $6.5B"
    ],
    "correct": 0
   }
@@ -243,56 +241,51 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "Brent settled at $84.78 and WTI at $77.52, roughly flat on Monday after a weekly slide of more than 7%. Tanker attacks near Hormuz support prices, but the IEA still sees a 2027 surplus of 2.5 million barrels a day. Lower oil helps cost-sensitive sectors but pressures E&P valuations and deal pricing.",
+   "a": "Brent settled at $83.17 and WTI at $76.08, each down 1.9% on Tuesday and near four-month lows. Energy was the worst S&P sector, down 2.26%, as the market focused on a 2027 oversupply. Lower oil pressures E&P valuations and deal pricing, but helps cost-sensitive industrials.",
    "tip": "Say you are watching whether the four-month lows hold."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate lifts the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.86%, a 50 bp rise would take it near 5.4%. Terminal value is most exposed."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.84%, a 50 bp rise would take it to about 5.3%. Terminal value is the most exposed."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Expro agreed to buy Baker Hughes' subsea businesses for about $3.5B, roughly 7x expected 2026 EBITDA. Samsung is paying about $14.5B for Modexus, with J.P. Morgan and Barclays advising. Verizon is paying about $6.5B for Fidium, with Evercore, BofA and Lazard involved.",
+   "a": "Nexans agreed to buy Viakable for $4.4B enterprise value, about 11.0x 2026E adjusted EBITDA, with PJT Partners and Société Générale advising Nexans. Expro is buying Baker Hughes' subsea businesses for about $3.5B, around 7x expected 2026 EBITDA. AstraZeneca is paying about $10.1B for Rhythm.",
    "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "What's your read on markets after Monday's reversal?",
+   "q": "What's your read on markets after Tuesday's drop?",
    "kind": "coffee",
-   "a": "The S&P 500 fell 1.15% to 6,984.58 after an early rally faded, with VIX at 24.61. Banks led the drop on worries that higher rates will slow the economy. Elevated volatility can delay deal pricing and IPOs."
+   "a": "The S&P 500 fell 1.30% to 6,893, its lowest close since 13 Apr, with VIX at 25.40. Core PPI rose 0.4% against a 0.2% estimate and AI profit worries weighed. Elevated volatility can delay deal pricing and IPOs, as Nscale's move to 2027 shows."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.86% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads at 380 bp show credit is open but a bit wider. Strategic buyers with cash have an edge in this environment."
+   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.84% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads were 385 bp on 14 Dec, wider for a fourth day, but credit is still open. Strategic buyers with cash have an edge."
   },
   {
-   "q": "Why does the Expro deal matter for energy services?",
+   "q": "How is Nexans paying for Viakable?",
    "kind": "interview",
-   "a": "Expro is buying Baker Hughes' subsea businesses for about $3.5B, paid with about $1.9B of cash, preferred shares and 98.9M Expro shares. Baker Hughes would own about 47% of the combined company's ordinary shares. It shows a large oilfield services player carving out a segment while oil sits near four-month lows.",
-   "tip": "Mention the roughly 7x EBITDA multiple."
+   "a": "Goldman Sachs, J.P. Morgan and Société Générale provided a $4.4B bridge facility. Nexans plans to refinance it with about €2.1B of equity through a rights issue and about €2.0B of bonds, subject to a 28 Jan shareholder meeting. It shows a strategic buyer using committed bridge financing for a large cross-border electrification deal.",
+   "tip": "Mention the roughly 11x EBITDA multiple."
   }
  ],
  "sources": [
   {
-   "t": "Yahoo Finance: S&P 500 history",
-   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "t": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: Nasdaq history",
-   "u": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+   "t": "Closing Look: Tuesday, December 15, 2026",
+   "u": "https://closinglook.substack.com/p/tuesday-december-15-2026",
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: Dow history",
-   "u": "https://finance.yahoo.com/quote/%5EDJI/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: VIX history",
-   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "t": "Stock Market Watch: Market Digest, 15 Dec 2026",
+   "u": "https://stockmarketwatch.com/digest/2026-12-15",
    "paywall": false
   },
   {
@@ -311,6 +304,11 @@
    "paywall": false
   },
   {
+   "t": "Investing.com: Fed rate monitor",
+   "u": "https://www.investing.com/central-banks/fed-rate-monitor",
+   "paywall": false
+  },
+  {
    "t": "Yahoo Finance: WTI crude history",
    "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
    "paywall": false
@@ -326,16 +324,6 @@
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: Dollar index history",
-   "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: EUR/USD history",
-   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
-   "paywall": false
-  },
-  {
    "t": "FRED: ICE BofA US High Yield OAS",
    "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "paywall": false
@@ -346,23 +334,8 @@
    "paywall": false
   },
   {
-   "t": "Investing.com: WTI crude historical data",
-   "u": "https://www.investing.com/commodities/crude-oil-historical-data",
-   "paywall": false
-  },
-  {
-   "t": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-   "paywall": false
-  },
-  {
-   "t": "Stock Titan: Stock Market Today, December 14, 2026",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
-   "paywall": false
-  },
-  {
-   "t": "The Circuitry: Brent settles at $84.78 and WTI at $77.52 near four-month lows",
-   "u": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a",
+   "t": "Yahoo Finance: Nexans to acquire Viakable",
+   "u": "https://finance.yahoo.com/energy/articles/nexans-acquire-viakable-powering-electrification-074000117.html",
    "paywall": false
   },
   {
@@ -371,23 +344,13 @@
    "paywall": false
   },
   {
-   "t": "BizTimes: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
-   "u": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
+   "t": "Stock Titan: Stock Market Today, December 15, 2026",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-15-2026",
    "paywall": false
   },
   {
-   "t": "Verizon: acquires Fidium and Array spectrum",
-   "u": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
-   "paywall": false
-  },
-  {
-   "t": "Micron: to report fiscal first quarter results on 17 Dec 2026",
-   "u": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
-   "paywall": false
-  },
-  {
-   "t": "BLS: PPI release schedule",
-   "u": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "t": "Debt Serious: Weekender, 12 December 2026",
+   "u": "https://debtserious.substack.com/p/weekender-12-december-2026",
    "paywall": false
   }
  ]
