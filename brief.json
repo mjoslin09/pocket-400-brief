@@ -1,14 +1,14 @@
 {
- "date": "2026-12-17",
- "asof": "Markets as of the Thu 17 Dec close",
- "refreshed": "Fri 18 Dec, 6:45am CT",
+ "date": "2026-12-18",
+ "asof": "Markets as of the Fri 18 Dec close",
+ "refreshed": "Sat 19 Dec, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,197",
-   "change": "+3.19% on the day",
+   "value": "7,301",
+   "change": "+1.46% on the day",
    "dir": "up",
-   "note": "Nasdaq +4.14%, Dow +2.21%, VIX 20.38",
+   "note": "Nasdaq +1.92%, Dow +1.23%, VIX 17.39",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.99%",
-   "change": "+9 bp",
-   "dir": "up",
-   "note": "2-yr 4.81%; 2s10s +18 bp",
+   "value": "4.98%",
+   "change": "−1 bp",
+   "dir": "down",
+   "note": "2-yr 4.81%; 2s10s +17 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan",
+   "change": "Next FOMC 26–27 Jan: ~83% hike",
    "dir": "flat",
    "note": "Raised 25 bp on 10 Dec",
    "src": {
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$81.51",
-   "change": "+$3.17 (+4.0%)",
-   "dir": "up",
-   "note": "Jan futures",
+   "value": "$81.25",
+   "change": "−$0.26 (−0.3%)",
+   "dir": "down",
+   "note": "Jan futures (expire Mon); Feb settled $80.69",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$89.66",
-   "change": "+$3.48 (+4.0%)",
+   "value": "$90.02",
+   "change": "+$0.36 (+0.4%)",
    "dir": "up",
-   "note": "WTI–Brent spread $8",
+   "note": "WTI–Brent spread $8.77",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.61/MMBtu",
-   "change": "−$0.29 (−7.4%)",
+   "value": "$3.57/MMBtu",
+   "change": "−$0.04 (−1.0%)",
    "dir": "down",
-   "note": "Jan futures; Yahoo history only, no driver confirmed",
+   "note": "Jan futures; no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "106.1",
-   "change": "−0.5% on the day",
-   "dir": "down",
-   "note": "EUR/USD 1.067",
+   "value": "106.3",
+   "change": "+0.2% on the day",
+   "dir": "up",
+   "note": "EUR/USD 1.073; sources put DXY at 106.0 to 106.5",
    "src": {
     "t": "Yahoo Finance: US dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "389 / 103 bp",
-   "change": "−2 / 0 bp",
+   "value": "371 / 99 bp",
+   "change": "−18 / −4 bp",
    "dir": "down",
-   "asof": "2026-12-16",
-   "note": "Latest FRED reading is Wed 16 Dec; still wide after a week of widening",
+   "asof": "2026-12-17",
+   "note": "Latest FRED reading is Thu 17 Dec; tighter after a rally",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,34 +103,50 @@
  ],
  "drivers": [
   {
-   "title": "Chip rally lifts S&P 3.2%",
-   "text": "The S&P 500 jumped 3.19% to 7,196.60, its second-best day of 2026, with the semiconductor index up 8.65% and Nvidia up 11.75% on a report about revenue-sharing terms with cloud providers. All three major US averages are now positive for the year.",
+   "title": "Rally extends: S&P up 1.5% to 7,301",
+   "text": "The S&P 500 gained 1.46% to 7,301.33 on quad witching, capping its strongest three-day run since April 2025, with 80% of members and all 11 sectors higher. The VIX fell to 17.39.",
    "src": {
-    "t": "Closing Look: Thursday, December 17, 2026",
-    "u": "https://closinglook.substack.com/p/thursday-december-17-2026",
+    "t": "Closing Look: Friday, December 18, 2026",
+    "u": "https://closinglook.substack.com/p/friday-december-18-2026",
     "paywall": false
    }
   },
   {
-   "title": "Oil climbs on Hormuz tanker risk",
-   "text": "WTI settled at $81.51 and Brent at $89.66, each up about 4%, as Iran's Revolutionary Guards said two more tankers hit mines east of the Strait of Hormuz. Oil has now risen two days in a row.",
+   "title": "Oil up 6% on week; tankers hit",
+   "text": "Brent settled at $90.02 and WTI at $81.25, up about 6% and 5% on the week, after attacks hit at least eight tankers in 24 hours. Supply surplus forecasts for 2027 are still capping gains.",
    "src": {
-    "t": "Closing Look: Thursday, December 17, 2026",
-    "u": "https://closinglook.substack.com/p/thursday-december-17-2026",
+    "t": "The Circuitry: Brent settles at $90.02 and WTI at $81.25",
+    "u": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6",
     "paywall": false
    }
   },
   {
-   "title": "10-year nears 5% despite rally",
-   "text": "The 10-year Treasury yield rose 9 bp to 4.99% and the 2-year rose 10 bp to 4.81%, even as stocks surged. The ECB raised rates while the Bank of England held.",
+   "title": "10-year holds near 5% as BoJ hikes",
+   "text": "The 10-year Treasury yield slipped 1 bp to 4.98% while the Bank of Japan raised its rate to 1.5%, a 31-year high. Futures price about an 83% chance of a Fed hike on 27 Jan.",
    "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "t": "Closing Look: Friday, December 18, 2026",
+    "u": "https://closinglook.substack.com/p/friday-december-18-2026",
     "paywall": false
    }
   }
  ],
  "deals": [
+  {
+   "name": "ICE closes MarketAxess",
+   "parties": [
+    "Intercontinental Exchange",
+    "MarketAxess"
+   ],
+   "value": "$167 per share, cash",
+   "status": "Closed",
+   "date": "18 Dec",
+   "banks": [],
+   "src": {
+    "t": "ICE 8-K: completion of MarketAxess acquisition (press release)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm",
+    "paywall": false
+   }
+  },
   {
    "name": "Trimble sells Transportation & Logistics",
    "parties": [
@@ -191,39 +207,47 @@
   }
  ],
  "capmarkets": {
-  "text": "No major US IPO debuted on Thursday, but follow-on equity stayed open: Kodiak Sciences priced an upsized $438.3M stock offering and GRAIL an upsized $350M offering, with GRAIL shares falling 8.5%.",
+  "text": "Friday was quiet for new issues: Laris Growth Acquisition priced a $150M SPAC IPO and held flat at $10.00, while Eledon Pharmaceuticals fell 15.06% after pricing a $110M offering.",
   "src": {
-   "t": "Closing Look: Thursday, December 17, 2026",
-   "u": "https://closinglook.substack.com/p/thursday-december-17-2026",
+   "t": "Closing Look: Friday, December 18, 2026",
+   "u": "https://closinglook.substack.com/p/friday-december-18-2026",
    "paywall": false
   }
  },
  "calendar": [
   {
-   "d": "Fri 18 Dec",
-   "e": "Bank of Japan rate decision; quad witching options expiration"
+   "d": "Mon 21 Dec",
+   "e": "Anthropic joins the Nasdaq-100; January WTI contract expires"
+  },
+  {
+   "d": "Tue 22 Dec",
+   "e": "US consumer confidence, 10am ET; Paychex and KB Home earnings"
   },
   {
    "d": "Wed 23 Dec",
-   "e": "US PCE inflation and Q3 GDP (provisional date per calendar preview)"
+   "e": "November core PCE and third estimate of Q3 GDP, 8:30am ET"
+  },
+  {
+   "d": "Thu 24 Dec",
+   "e": "US stocks close early, 1pm ET"
   },
   {
    "d": "Fri 25 Dec",
    "e": "Christmas Day, US markets closed"
   },
   {
-   "d": "Tue 27 Jan",
+   "d": "Wed 27 Jan",
    "e": "FOMC decision (meeting 26–27 Jan)"
   }
  ],
  "sowhat": {
-  "text": "A 4.99% 10-year and a Fed that just hiked keep financing costs high, but a 3.2% equity rally and slightly tighter spreads help deal windows. Strategic buyers with committed bridge financing, such as Nexans, and sponsors buying carve-outs, such as Advent in Trimble's unit, are still getting deals done."
+  "text": "A 4.98% 10-year and a Fed funds range of 4.00–4.25% with another hike priced for January keep financing costs high, but a three-day equity rally and a VIX of 17.39 help deal windows. Strategic buyers such as ICE and Nexans, and sponsors buying carve-outs such as Advent in Trimble's unit, are still getting deals done."
  },
- "pitch": "Stocks ripped higher Thursday: the S&P 500 gained about 3.2 percent to roughly 7,197, its second-best day this year, led by chips with Nvidia up almost 12 percent. Rates did not follow: the 10-year rose 9 basis points to 4.99 percent, with the Fed at 4 to 4.25 percent after its hike on December 10. Oil rose about 4 percent, with Brent near 90 and WTI near 82, as more tankers were hit near the Strait of Hormuz. On M&A, Trimble agreed to sell its transportation and logistics unit for 2.2 billion dollars, Expro is buying Baker Hughes' subsea businesses for about 3.5 billion, and Nexans is buying Viakable for 4.4 billion.",
+ "pitch": "Stocks extended their rally Friday: the S&P 500 gained about 1.5 percent to roughly 7,300, its best three-day run since last April, and volatility dropped to about 17. Rates are the catch: the 10-year sits at 4.98 percent, the Fed raised to 4 to 4.25 percent on December 10, and futures price roughly an 83 percent chance of another hike in January. Oil is up about 6 percent on the week, with Brent at 90 and WTI at 81, as tankers keep getting hit near Hormuz. On M&A, ICE closed its MarketAxess purchase at 167 dollars a share, Trimble agreed to sell its transportation and logistics unit for 2.2 billion, and Nexans is buying Viakable for 4.4 billion.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury close on Thu 17 Dec?",
-   "a": "4.99%, up 9 bp.",
+   "q": "Where did the 10-year Treasury close on Fri 18 Dec?",
+   "a": "4.98%, down 1 bp.",
    "options": [
     "About 4.5%",
     "About 4.7%",
@@ -233,10 +257,10 @@
    "correct": 2
   },
   {
-   "q": "Why did oil rise about 4% on Thu 17 Dec?",
-   "a": "Iran's Revolutionary Guards said two more tankers hit mines east of the Strait of Hormuz, lifting Brent to $89.66.",
+   "q": "Why did Brent rise to $90.02 and gain about 6% on the week?",
+   "a": "Attacks hit at least eight tankers in 24 hours, adding to the risk premium, though 2027 surplus forecasts capped the move.",
    "options": [
-    "Tankers hit mines near the Strait of Hormuz",
+    "Tanker attacks in the Middle East",
     "An OPEC+ production cut",
     "A weaker dollar",
     "A Fed rate cut"
@@ -244,44 +268,44 @@
    "correct": 0
   },
   {
-   "q": "Who is selling its Transportation & Logistics segment for $2.2B, and who advised it?",
-   "a": "Trimble, with Goldman Sachs as exclusive financial adviser.",
+   "q": "Which company closed its acquisition of MarketAxess on 18 Dec, at $167 per share in cash?",
+   "a": "Intercontinental Exchange (ICE).",
    "options": [
-    "Nexans, advised by PJT Partners",
-    "Trimble, advised by Goldman Sachs",
-    "Expro, advised by Citi",
-    "Baker Hughes, advised by PJT Partners"
+    "Nexans",
+    "Trimble",
+    "Intercontinental Exchange",
+    "Expro"
    ],
-   "correct": 1
+   "correct": 2
   }
  ],
  "chat": [
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "Brent settled at $89.66 and WTI at $81.51, each up about 4% on Thursday, after Iran's Revolutionary Guards said two more tankers hit mines east of the Strait of Hormuz. Supply risk is back in the price after oil rose on Wednesday too. For M&A, firmer oil supports E&P and oilfield services valuations, which matters for deals like Expro buying Baker Hughes' subsea businesses.",
-   "tip": "Say you are watching whether supply risk keeps outweighing demand worries."
+   "a": "Brent settled at $90.02 and WTI at $81.25, up about 6% and 5% on the week after attacks hit at least eight tankers in 24 hours. Forecasts of a 2027 supply surplus are still capping the move. For M&A, firmer oil supports oilfield services and E&P valuations, which matters for Expro buying Baker Hughes' subsea businesses.",
+   "tip": "Say you are watching whether supply risk keeps outweighing surplus forecasts."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.99%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.98%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Trimble agreed to sell its Transportation & Logistics segment for $2.2B in cash, with Goldman Sachs advising Trimble. Expro is buying Baker Hughes' subsea businesses for about $3.5B, around 7x expected 2026 EBITDA. Nexans is paying $4.4B for Viakable, with PJT Partners leading for Nexans.",
+   "a": "ICE closed its MarketAxess acquisition on 18 Dec at $167 per share in cash. Trimble agreed to sell its Transportation & Logistics segment for $2.2B, with Goldman Sachs advising Trimble. Nexans is paying $4.4B for Viakable, with PJT Partners leading for Nexans.",
    "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "What's your read on Thursday's equity rally?",
+   "q": "What's your read on the equity rally?",
    "kind": "coffee",
-   "a": "The S&P 500 gained 3.19% to 7,197 and VIX fell to 20.38, but the 10-year still rose 9 bp to 4.99%. The move was narrow in theme, led by chips, with the semiconductor index up 8.65%. Calmer volatility helps deal pricing and IPO windows, but high rates still limit leverage."
+   "a": "The S&P 500 gained 1.46% to 7,301 and the VIX fell to 17.39, but the 10-year still sits at 4.98%. All 11 sectors rose, and it was the strongest three-day run since April 2025. Calmer volatility helps deal pricing and IPO windows, but high rates still limit leverage."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.99% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads were 389 bp on 16 Dec, wide after a week of widening, but credit is still open. Strategic buyers with cash have an edge."
+   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.98% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads were 371 bp on 17 Dec, tighter than the prior day, so credit is open. Strategic buyers with cash have an edge."
   },
   {
    "q": "How is Nexans paying for Viakable?",
@@ -290,9 +314,9 @@
    "tip": "Mention the roughly 11x EBITDA multiple."
   },
   {
-   "q": "Why does the dollar matter for deals?",
+   "q": "Why does the Bank of Japan hike matter for markets?",
    "kind": "interview",
-   "a": "The dollar index fell 0.5% to 106.1 and EUR/USD is near 1.067. A stronger dollar makes US assets pricier for foreign buyers and cuts the dollar value of overseas earnings. It also shapes the price of cross-border deals like Nexans buying Viakable, which is priced in dollars."
+   "a": "The Bank of Japan raised its rate to 1.5%, a 31-year high, on the same day the US 10-year held at 4.98%. Higher yields abroad can pull global bond yields up and reduce the appeal of US duration. That keeps financing costs high for leveraged deals even as equities rally."
   }
  ],
  "sources": [
@@ -302,8 +326,23 @@
    "paywall": false
   },
   {
-   "t": "Closing Look: Thursday, December 17, 2026",
-   "u": "https://closinglook.substack.com/p/thursday-december-17-2026",
+   "t": "Yahoo Finance: Nasdaq Composite history",
+   "u": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Dow Jones history",
+   "u": "https://finance.yahoo.com/quote/%5EDJI/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: VIX history",
+   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "paywall": false
+  },
+  {
+   "t": "Closing Look: Friday, December 18, 2026",
+   "u": "https://closinglook.substack.com/p/friday-december-18-2026",
    "paywall": false
   },
   {
@@ -357,6 +396,21 @@
    "paywall": false
   },
   {
+   "t": "The Circuitry: Brent settles at $90.02 and WTI at $81.25",
+   "u": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6",
+   "paywall": false
+  },
+  {
+   "t": "Investing.com: Brent oil historical data",
+   "u": "https://www.investing.com/commodities/brent-oil-historical-data",
+   "paywall": false
+  },
+  {
+   "t": "ICE 8-K: completion of MarketAxess acquisition (press release)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm",
+   "paywall": false
+  },
+  {
    "t": "Trimble 8-K: sale of Transportation & Logistics (press release)",
    "u": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
    "paywall": false
@@ -369,16 +423,6 @@
   {
    "t": "Yahoo Finance: Nexans to acquire Viakable",
    "u": "https://finance.yahoo.com/energy/articles/nexans-acquire-viakable-powering-electrification-074000117.html",
-   "paywall": false
-  },
-  {
-   "t": "Newsquawk: Weekly Economic Release 13-18 December 2026",
-   "u": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026",
-   "paywall": false
-  },
-  {
-   "t": "Finviz: The week ahead, final triple witching of 2026",
-   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
    "paywall": false
   },
   {
