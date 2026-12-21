@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "asof": "Markets as of the Fri 18 Dec close",
- "refreshed": "Sat 19 Dec, 6:35am CT",
+ "refreshed": "Mon 21 Dec, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
@@ -30,9 +30,9 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan: ~83% hike",
+   "change": "Next FOMC 27 Jan: ~84% hike",
    "dir": "flat",
-   "note": "Raised 25 bp on 10 Dec",
+   "note": "Raised 25 bp, effective 10 Dec",
    "src": {
     "t": "Federal Reserve: Open market operations",
     "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
@@ -80,7 +80,7 @@
    "value": "106.3",
    "change": "+0.2% on the day",
    "dir": "up",
-   "note": "EUR/USD 1.073; sources put DXY at 106.0 to 106.5",
+   "note": "EUR/USD 1.073",
    "src": {
     "t": "Yahoo Finance: US dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -122,7 +122,7 @@
   },
   {
    "title": "10-year holds near 5% as BoJ hikes",
-   "text": "The 10-year Treasury yield slipped 1 bp to 4.98% while the Bank of Japan raised its rate to 1.5%, a 31-year high. Futures price about an 83% chance of a Fed hike on 27 Jan.",
+   "text": "The 10-year Treasury yield slipped 1 bp to 4.98% while the Bank of Japan raised its rate to 1.5%, a 31-year high. Futures price about an 84% chance of a Fed hike on 27 Jan.",
    "src": {
     "t": "Closing Look: Friday, December 18, 2026",
     "u": "https://closinglook.substack.com/p/friday-december-18-2026",
@@ -216,10 +216,6 @@
  },
  "calendar": [
   {
-   "d": "Mon 21 Dec",
-   "e": "Anthropic joins the Nasdaq-100; January WTI contract expires"
-  },
-  {
    "d": "Tue 22 Dec",
    "e": "US consumer confidence, 10am ET; Paychex and KB Home earnings"
   },
@@ -236,6 +232,10 @@
    "e": "Christmas Day, US markets closed"
   },
   {
+   "d": "Wed 30 Dec",
+   "e": "FOMC minutes from the 8–9 Dec meeting, 2pm ET"
+  },
+  {
    "d": "Wed 27 Jan",
    "e": "FOMC decision (meeting 26–27 Jan)"
   }
@@ -243,7 +243,7 @@
  "sowhat": {
   "text": "A 4.98% 10-year and a Fed funds range of 4.00–4.25% with another hike priced for January keep financing costs high, but a three-day equity rally and a VIX of 17.39 help deal windows. Strategic buyers such as ICE and Nexans, and sponsors buying carve-outs such as Advent in Trimble's unit, are still getting deals done."
  },
- "pitch": "Stocks extended their rally Friday: the S&P 500 gained about 1.5 percent to roughly 7,300, its best three-day run since last April, and volatility dropped to about 17. Rates are the catch: the 10-year sits at 4.98 percent, the Fed raised to 4 to 4.25 percent on December 10, and futures price roughly an 83 percent chance of another hike in January. Oil is up about 6 percent on the week, with Brent at 90 and WTI at 81, as tankers keep getting hit near Hormuz. On M&A, ICE closed its MarketAxess purchase at 167 dollars a share, Trimble agreed to sell its transportation and logistics unit for 2.2 billion, and Nexans is buying Viakable for 4.4 billion.",
+ "pitch": "Stocks extended their rally Friday: the S&P 500 gained about 1.5 percent to roughly 7,300, its best three-day run since last April, and volatility dropped to about 17. Rates are the catch: the 10-year sits at 4.98 percent, the Fed raised to 4 to 4.25 percent on December 10, and futures price roughly an 84 percent chance of another hike in January. Oil is up about 6 percent on the week, with Brent at 90 and WTI at 81, as tankers keep getting hit near Hormuz. On M&A, ICE closed its MarketAxess purchase at 167 dollars a share, Trimble agreed to sell its transportation and logistics unit for 2.2 billion, and Nexans is buying Viakable for 4.4 billion.",
  "quiz": [
   {
    "q": "Where did the 10-year Treasury close on Fri 18 Dec?",
