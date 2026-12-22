@@ -1,14 +1,14 @@
 {
- "date": "2026-12-18",
- "asof": "Markets as of the Fri 18 Dec close",
- "refreshed": "Mon 21 Dec, 6:35am CT",
+ "date": "2026-12-21",
+ "asof": "Markets as of the Mon 21 Dec close",
+ "refreshed": "Tue 22 Dec, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,301",
-   "change": "+1.46% on the day",
+   "value": "7,349",
+   "change": "+0.66% on the day",
    "dir": "up",
-   "note": "Nasdaq +1.92%, Dow +1.23%, VIX 17.39",
+   "note": "Nasdaq +0.52%, Dow +0.45%, VIX 17.00",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "4.98%",
-   "change": "−1 bp",
-   "dir": "down",
-   "note": "2-yr 4.81%; 2s10s +17 bp",
+   "value": "5.02%",
+   "change": "+4 bp",
+   "dir": "up",
+   "note": "2-yr 4.86%; 2s10s +16 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 27 Jan: ~84% hike",
+   "change": "Next FOMC 27 Jan: hike ~83% priced (Saxo)",
    "dir": "flat",
    "note": "Raised 25 bp, effective 10 Dec",
    "src": {
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$81.25",
-   "change": "−$0.26 (−0.3%)",
-   "dir": "down",
-   "note": "Jan futures (expire Mon); Feb settled $80.69",
+   "value": "$81.94",
+   "change": "+$0.69 (+0.8%)",
+   "dir": "up",
+   "note": "Jan futures (expired Mon); Feb settled $81.64",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$90.02",
-   "change": "+$0.36 (+0.4%)",
+   "value": "$90.61",
+   "change": "+$0.59 (+0.7%)",
    "dir": "up",
-   "note": "WTI–Brent spread $8.77",
+   "note": "WTI–Brent spread $8.67",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,8 +65,8 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.57/MMBtu",
-   "change": "−$0.04 (−1.0%)",
+   "value": "$3.50/MMBtu",
+   "change": "−$0.07 (−2.0%)",
    "dir": "down",
    "note": "Jan futures; no driver confirmed",
    "src": {
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "106.3",
-   "change": "+0.2% on the day",
-   "dir": "up",
-   "note": "EUR/USD 1.073",
+   "value": "106.2",
+   "change": "−0.1% on the day",
+   "dir": "down",
+   "note": "EUR/USD 1.068",
    "src": {
     "t": "Yahoo Finance: US dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "371 / 99 bp",
-   "change": "−18 / −4 bp",
+   "value": "365 / 97 bp",
+   "change": "−6 / −2 bp",
    "dir": "down",
-   "asof": "2026-12-17",
-   "note": "Latest FRED reading is Thu 17 Dec; tighter after a rally",
+   "asof": "2026-12-18",
+   "note": "Latest FRED reading is Fri 18 Dec; still tight after the rally",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,117 +103,96 @@
  ],
  "drivers": [
   {
-   "title": "Rally extends: S&P up 1.5% to 7,301",
-   "text": "The S&P 500 gained 1.46% to 7,301.33 on quad witching, capping its strongest three-day run since April 2025, with 80% of members and all 11 sectors higher. The VIX fell to 17.39.",
+   "title": "S&P 500 gains a 4th straight day",
+   "text": "The S&P 500 rose 0.66% to 7,349.16, led by communication services and megacaps such as Alphabet and Meta. The Philadelphia semiconductor index fell 0.7% after the Senate passed AI chip export legislation.",
    "src": {
-    "t": "Closing Look: Friday, December 18, 2026",
-    "u": "https://closinglook.substack.com/p/friday-december-18-2026",
+    "t": "The Star: Wall St gains for fourth day on tech boost",
+    "u": "https://thestar.com.my/business/2026/12/22/wall-st-gains-for-fourth-day-on-tech-boost",
     "paywall": false
    }
   },
   {
-   "title": "Oil up 6% on week; tankers hit",
-   "text": "Brent settled at $90.02 and WTI at $81.25, up about 6% and 5% on the week, after attacks hit at least eight tankers in 24 hours. Supply surplus forecasts for 2027 are still capping gains.",
+   "title": "Brent up to $90.61 on tanker attacks",
+   "text": "Brent settled up 0.7% at $90.61 and expiring Jan WTI at $81.94, both about 6% higher on the week. Tanker attacks and Houthi strikes on Saudi sites outweighed 2027 glut forecasts.",
    "src": {
-    "t": "The Circuitry: Brent settles at $90.02 and WTI at $81.25",
-    "u": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6",
+    "t": "The Circuitry: Brent settles at $90.61 and WTI at $81.94",
+    "u": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9",
     "paywall": false
    }
   },
   {
-   "title": "10-year holds near 5% as BoJ hikes",
-   "text": "The 10-year Treasury yield slipped 1 bp to 4.98% while the Bank of Japan raised its rate to 1.5%, a 31-year high. Futures price about an 84% chance of a Fed hike on 27 Jan.",
+   "title": "10-year Treasury back above 5%",
+   "text": "The 10-year par yield rose 4 bp to 5.02% and the 2-year rose 5 bp to 4.86%. That leaves the 2s10s curve at +16 bp.",
    "src": {
-    "t": "Closing Look: Friday, December 18, 2026",
-    "u": "https://closinglook.substack.com/p/friday-december-18-2026",
+    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
     "paywall": false
    }
   }
  ],
  "deals": [
   {
-   "name": "ICE closes MarketAxess",
+   "name": "Trane to buy Baltimore Aircoil",
    "parties": [
-    "Intercontinental Exchange",
-    "MarketAxess"
+    "Trane Technologies",
+    "Amsted Industries",
+    "Baltimore Aircoil Company"
    ],
-   "value": "$167 per share, cash",
-   "status": "Closed",
-   "date": "18 Dec",
-   "banks": [],
-   "src": {
-    "t": "ICE 8-K: completion of MarketAxess acquisition (press release)",
-    "u": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm",
-    "paywall": false
-   }
-  },
-  {
-   "name": "Trimble sells Transportation & Logistics",
-   "parties": [
-    "Trimble",
-    "Advent International",
-    "Generation Investment Management",
-    "Welsh, Carson, Anderson & Stowe"
-   ],
-   "value": "$2.2B cash",
-   "status": "Signed; close expected 1H 2027",
-   "date": "15 Dec",
+   "value": "$6.75B ($6.23B net of tax benefits; 16.3x 2027E adj. EBITDA)",
+   "status": "Signed; close expected late 2Q 2027",
+   "date": "21 Dec",
    "banks": [
-    "Goldman Sachs (Trimble, exclusive financial adviser)",
-    "Skadden (Trimble, legal)",
-    "Consello (Trimble, strategic adviser)"
+    "Morgan Stanley (Trane, exclusive financial)",
+    "Latham & Watkins (Trane, legal)",
+    "J.P. Morgan (Amsted and BAC, exclusive financial)",
+    "Raymond James (Amsted, ESOP matters)",
+    "Ropes & Gray (Amsted and BAC, legal)"
    ],
    "src": {
-    "t": "Trimble 8-K: sale of Transportation & Logistics (press release)",
-    "u": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+    "t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
     "paywall": false
    }
   },
   {
-   "name": "Expro to buy Baker Hughes subsea businesses",
+   "name": "Capital One to buy Cars.com",
    "parties": [
-    "Expro",
-    "Baker Hughes"
+    "Capital One",
+    "Cars.com"
    ],
-   "value": "~$3.5B (about 7x expected 2026 EBITDA)",
+   "value": "$17 per share cash, ~$993M equity value",
+   "status": "Signed; tender offer, close expected 1Q 2027",
+   "date": "21 Dec",
+   "banks": [
+    "Morgan Stanley (Capital One)",
+    "Wachtell Lipton (Capital One, legal)",
+    "Evercore (Cars.com)",
+    "Latham & Watkins (Cars.com, legal)"
+   ],
+   "src": {
+    "t": "Capital One 8-K: acquisition of Cars.com (press release)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+    "paywall": false
+   }
+  },
+  {
+   "name": "DuPont to buy Nelipak",
+   "parties": [
+    "DuPont",
+    "Nelipak",
+    "Kohlberg"
+   ],
+   "value": "$1.625B cash",
    "status": "Announced; close expected 2H 2027",
-   "date": "14 Dec",
+   "date": "21 Dec",
    "banks": [],
    "src": {
-    "t": "Finchannel: Expro agrees $3.5 billion Baker Hughes subsea deal",
-    "u": "https://finchannel.com/expros-3-5-billion-subsea-deal-gives-baker-hughes-a-major-stake/145075/american-business-trends/stock-prices/2026/12/",
-    "paywall": false
-   }
-  },
-  {
-   "name": "Nexans to buy Viakable",
-   "parties": [
-    "Nexans",
-    "Viakable (Xignux)"
-   ],
-   "value": "$4.4B EV (11.0x 2026E adj. EBITDA)",
-   "status": "Signed; close expected 2Q 2027",
-   "date": "9 Dec",
-   "banks": [
-    "PJT Partners (Nexans, lead)",
-    "Société Générale (Nexans)",
-    "Citi (Nexans, fairness opinion)"
-   ],
-   "src": {
-    "t": "Yahoo Finance: Nexans to acquire Viakable",
-    "u": "https://finance.yahoo.com/energy/articles/nexans-acquire-viakable-powering-electrification-074000117.html",
+    "t": "HDFC Sky: US stocks, Dec 21 deals (Trane, DuPont, Capital One)",
+    "u": "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026",
     "paywall": false
    }
   }
  ],
- "capmarkets": {
-  "text": "Friday was quiet for new issues: Laris Growth Acquisition priced a $150M SPAC IPO and held flat at $10.00, while Eledon Pharmaceuticals fell 15.06% after pricing a $110M offering.",
-  "src": {
-   "t": "Closing Look: Friday, December 18, 2026",
-   "u": "https://closinglook.substack.com/p/friday-december-18-2026",
-   "paywall": false
-  }
- },
  "calendar": [
   {
    "d": "Tue 22 Dec",
@@ -221,7 +200,7 @@
   },
   {
    "d": "Wed 23 Dec",
-   "e": "November core PCE and third estimate of Q3 GDP, 8:30am ET"
+   "e": "November core PCE, third estimate of Q3 GDP and durable goods, 8:30am ET"
   },
   {
    "d": "Thu 24 Dec",
@@ -241,26 +220,26 @@
   }
  ],
  "sowhat": {
-  "text": "A 4.98% 10-year and a Fed funds range of 4.00–4.25% with another hike priced for January keep financing costs high, but a three-day equity rally and a VIX of 17.39 help deal windows. Strategic buyers such as ICE and Nexans, and sponsors buying carve-outs such as Advent in Trimble's unit, are still getting deals done."
+  "text": "A 5.02% 10-year and a January hike widely priced keep financing costs high, but a four-day equity rally, a VIX of 17.00 and tight credit spreads keep the window open. Strategics are doing the large deals, with Trane paying $6.75B for Baltimore Aircoil and Capital One buying Cars.com."
  },
- "pitch": "Stocks extended their rally Friday: the S&P 500 gained about 1.5 percent to roughly 7,300, its best three-day run since last April, and volatility dropped to about 17. Rates are the catch: the 10-year sits at 4.98 percent, the Fed raised to 4 to 4.25 percent on December 10, and futures price roughly an 84 percent chance of another hike in January. Oil is up about 6 percent on the week, with Brent at 90 and WTI at 81, as tankers keep getting hit near Hormuz. On M&A, ICE closed its MarketAxess purchase at 167 dollars a share, Trimble agreed to sell its transportation and logistics unit for 2.2 billion, and Nexans is buying Viakable for 4.4 billion.",
+ "pitch": "The S&P 500 gained a fourth straight day on Monday, up about 0.7 percent to roughly 7,350, with the VIX at 17. The catch is rates: the 10-year is back above 5 percent at 5.02, and markets widely price another Fed hike in January, with the funds rate at 4 to 4.25 percent. Oil is firm, with Brent at about 90 and WTI at 82, as tanker attacks outweigh 2027 surplus forecasts. On M&A, Trane agreed to buy Baltimore Aircoil from Amsted for 6.75 billion, with Morgan Stanley advising Trane, and Capital One is buying Cars.com for about a billion dollars.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury close on Fri 18 Dec?",
-   "a": "4.98%, down 1 bp.",
+   "q": "Where did the 10-year Treasury yield end on Mon 21 Dec?",
+   "a": "5.02%, up 4 bp.",
    "options": [
-    "About 4.5%",
-    "About 4.7%",
+    "About 4.6%",
+    "About 4.8%",
     "About 5.0%",
     "About 5.3%"
    ],
    "correct": 2
   },
   {
-   "q": "Why did Brent rise to $90.02 and gain about 6% on the week?",
-   "a": "Attacks hit at least eight tankers in 24 hours, adding to the risk premium, though 2027 surplus forecasts capped the move.",
+   "q": "Why did Brent settle up at $90.61 on Monday?",
+   "a": "Tanker attacks and Houthi strikes on Saudi energy sites added supply risk, though 2027 glut forecasts limited the gain.",
    "options": [
-    "Tanker attacks in the Middle East",
+    "Tanker attacks and Houthi strikes on Saudi sites",
     "An OPEC+ production cut",
     "A weaker dollar",
     "A Fed rate cut"
@@ -268,13 +247,13 @@
    "correct": 0
   },
   {
-   "q": "Which company closed its acquisition of MarketAxess on 18 Dec, at $167 per share in cash?",
-   "a": "Intercontinental Exchange (ICE).",
+   "q": "Which company agreed on 21 Dec to buy Baltimore Aircoil from Amsted Industries for $6.75B?",
+   "a": "Trane Technologies, advised by Morgan Stanley.",
    "options": [
-    "Nexans",
-    "Trimble",
-    "Intercontinental Exchange",
-    "Expro"
+    "Capital One",
+    "DuPont",
+    "Trane Technologies",
+    "Nexans"
    ],
    "correct": 2
   }
@@ -283,40 +262,40 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "Brent settled at $90.02 and WTI at $81.25, up about 6% and 5% on the week after attacks hit at least eight tankers in 24 hours. Forecasts of a 2027 supply surplus are still capping the move. For M&A, firmer oil supports oilfield services and E&P valuations, which matters for Expro buying Baker Hughes' subsea businesses.",
-   "tip": "Say you are watching whether supply risk keeps outweighing surplus forecasts."
+   "a": "Brent settled at $90.61 and expiring Jan WTI at $81.94, both about 6% higher on the week, as tanker attacks and Houthi strikes on Saudi sites added supply risk. Forecasts of a 2027 glut are still capping the move. For M&A, steadier oil supports energy valuations and sentiment in energy deals.",
+   "tip": "Say you are watching whether supply risk keeps outweighing the surplus forecasts."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 4.98%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.02%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "ICE closed its MarketAxess acquisition on 18 Dec at $167 per share in cash. Trimble agreed to sell its Transportation & Logistics segment for $2.2B, with Goldman Sachs advising Trimble. Nexans is paying $4.4B for Viakable, with PJT Partners leading for Nexans.",
+   "a": "Trane agreed to buy Baltimore Aircoil from Amsted for $6.75B, about 16.3x 2027 EBITDA, with Morgan Stanley advising Trane and J.P. Morgan advising Amsted. Capital One is buying Cars.com for $17 a share, about $993M, with Morgan Stanley and Evercore on the two sides. DuPont is reported to be buying Nelipak for $1.625B.",
    "tip": "Name the advisers to show you read the releases."
   },
   {
    "q": "What's your read on the equity rally?",
    "kind": "coffee",
-   "a": "The S&P 500 gained 1.46% to 7,301 and the VIX fell to 17.39, but the 10-year still sits at 4.98%. All 11 sectors rose, and it was the strongest three-day run since April 2025. Calmer volatility helps deal pricing and IPO windows, but high rates still limit leverage."
+   "a": "The S&P 500 gained 0.66% to 7,349 for a fourth straight gain, and the VIX is at 17.00. Gains were led by communication services while semiconductors slipped, and investors still worry about debt-funded AI spending. Calmer volatility helps deal pricing, but a 5.02% 10-year still limits leverage."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "Fed funds at 4.00–4.25% and a 10-year at 4.98% raise financing costs, so sponsors can pay less for the same returns or need more equity. High yield spreads were 371 bp on 17 Dec, tighter than the prior day, so credit is open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25% and a 10-year at 5.02%, financing costs rise, so sponsors can pay less for the same returns or need more equity. High yield spreads were 365 bp on 18 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
-   "q": "How is Nexans paying for Viakable?",
+   "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
    "kind": "interview",
-   "a": "Goldman Sachs, J.P. Morgan and Société Générale provided a $4.4B bridge facility. Nexans plans to refinance it with about €2.1B of equity through a rights issue and about €2.0B of bonds. It shows a strategic buyer using committed bridge financing for a large cross-border electrification deal.",
-   "tip": "Mention the roughly 11x EBITDA multiple."
+   "a": "Trane is paying $6.23B net of tax benefits, or 16.3x 2027 estimated adjusted EBITDA, for a heat rejection business aimed at data centers and commercial and industrial customers. It plans to fund it with cash and debt, and says the deal should add to adjusted EPS in the first full year. A strategic buyer can justify a high multiple with synergies and growth in cooling demand.",
+   "tip": "Mention the data center angle."
   },
   {
-   "q": "Why does the Bank of Japan hike matter for markets?",
+   "q": "How is Capital One structuring the Cars.com deal?",
    "kind": "interview",
-   "a": "The Bank of Japan raised its rate to 1.5%, a 31-year high, on the same day the US 10-year held at 4.98%. Higher yields abroad can pull global bond yields up and reduce the appeal of US duration. That keeps financing costs high for leveraged deals even as equities rally."
+   "a": "It is an all-cash deal at $17 per share, about $993M of equity value, done through a tender offer followed by a second-step merger. It needs a majority of shares tendered plus regulatory clearances, and is expected to close in the first quarter of 2027."
   }
  ],
  "sources": [
@@ -341,11 +320,6 @@
    "paywall": false
   },
   {
-   "t": "Closing Look: Friday, December 18, 2026",
-   "u": "https://closinglook.substack.com/p/friday-december-18-2026",
-   "paywall": false
-  },
-  {
    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
    "paywall": false
@@ -353,11 +327,6 @@
   {
    "t": "Federal Reserve: Open market operations",
    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
-   "paywall": false
-  },
-  {
-   "t": "Federal Reserve: FOMC calendars",
-   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "paywall": false
   },
   {
@@ -396,33 +365,38 @@
    "paywall": false
   },
   {
-   "t": "The Circuitry: Brent settles at $90.02 and WTI at $81.25",
-   "u": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6",
+   "t": "The Circuitry: Brent settles at $90.61 and WTI at $81.94",
+   "u": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9",
    "paywall": false
   },
   {
-   "t": "Investing.com: Brent oil historical data",
-   "u": "https://www.investing.com/commodities/brent-oil-historical-data",
+   "t": "The Star: Wall St gains for fourth day on tech boost",
+   "u": "https://thestar.com.my/business/2026/12/22/wall-st-gains-for-fourth-day-on-tech-boost",
    "paywall": false
   },
   {
-   "t": "ICE 8-K: completion of MarketAxess acquisition (press release)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm",
+   "t": "AP via NY1: Wall Street rises toward a 4th straight gain",
+   "u": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/21/wall-street-rises-toward-a-4th-straight-gain",
    "paywall": false
   },
   {
-   "t": "Trimble 8-K: sale of Transportation & Logistics (press release)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+   "t": "QUE.com: Santa rally or rate trap?",
+   "u": "https://que.com/santa-rally-or-rate-trap-wall-street-enters-christmas-week-with-an-ai-rebound-and-a-january-fed-hike-in-view/",
    "paywall": false
   },
   {
-   "t": "Finchannel: Expro agrees $3.5 billion Baker Hughes subsea deal",
-   "u": "https://finchannel.com/expros-3-5-billion-subsea-deal-gives-baker-hughes-a-major-stake/145075/american-business-trends/stock-prices/2026/12/",
+   "t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: Nexans to acquire Viakable",
-   "u": "https://finance.yahoo.com/energy/articles/nexans-acquire-viakable-powering-electrification-074000117.html",
+   "t": "Capital One 8-K: acquisition of Cars.com (press release)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+   "paywall": false
+  },
+  {
+   "t": "HDFC Sky: US stocks, Dec 21 deals (Trane, DuPont, Capital One)",
+   "u": "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026",
    "paywall": false
   },
   {
