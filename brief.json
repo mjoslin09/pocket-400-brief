@@ -1,26 +1,26 @@
 {
- "date": "2026-12-22",
- "asof": "Markets as of the Tue 22 Dec close",
- "refreshed": "Wed 23 Dec, 6:45am CT",
+ "date": "2026-12-23",
+ "asof": "Markets as of the Wed 23 Dec close",
+ "refreshed": "Thu 24 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,318",
-   "change": "−0.42% on the day",
-   "dir": "down",
-   "note": "Nasdaq −1.1%, Dow −0.04%, VIX 17.35",
+   "value": "7,378",
+   "change": "+0.82% on the day",
+   "dir": "up",
+   "note": "Nasdaq +1.1%, Dow +0.7% (above 50,000), VIX 15.68",
    "src": {
-    "t": "WTOP/AP: How major US stock indexes fared Tuesday 12/22/2026",
-    "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/",
+    "t": "WTOP/AP: How major US stock indexes fared Wednesday 12/23/2026",
+    "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
     "paywall": false
    }
   },
   {
    "label": "10-yr Treasury",
-   "value": "5.02%",
-   "change": "0 bp",
-   "dir": "flat",
-   "note": "2-yr 4.85%; 2s10s +17 bp",
+   "value": "5.03%",
+   "change": "+1 bp",
+   "dir": "up",
+   "note": "2-yr 4.86%; 2s10s +17 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "January hike ~83% priced (CME, as of 21 Dec)",
+   "change": "January hike ~85% priced",
    "dir": "flat",
    "note": "Raised 25 bp on 10 Dec",
    "src": {
@@ -41,9 +41,9 @@
   },
   {
    "label": "WTI crude",
-   "value": "$84.34",
-   "change": "+$2.86 (+3.5%)",
-   "dir": "up",
+   "value": "$81.29",
+   "change": "−$3.05 (−3.6%)",
+   "dir": "down",
    "note": "Feb futures",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$93.90",
-   "change": "+$3.29 (+3.6%)",
-   "dir": "up",
-   "note": "WTI–Brent spread $9.56",
+   "value": "$90.65",
+   "change": "−$3.25 (−3.5%)",
+   "dir": "down",
+   "note": "WTI–Brent spread $9.36",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.58/MMBtu",
-   "change": "+$0.08 (+2.3%)",
-   "dir": "up",
-   "note": "Jan futures; no driver confirmed",
+   "value": "$3.54/MMBtu",
+   "change": "−$0.04 (−1.0%)",
+   "dir": "down",
+   "note": "Front-month futures; no driver confirmed",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -76,12 +76,24 @@
    }
   },
   {
+   "label": "Dollar index",
+   "value": "106.4",
+   "change": "+0.2% on the day",
+   "dir": "up",
+   "note": "EUR/USD 1.070",
+   "src": {
+    "t": "Yahoo Finance: Dollar index history",
+    "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+    "paywall": false
+   }
+  },
+  {
    "label": "HY / IG spreads",
-   "value": "357 / 96 bp",
-   "change": "−8 / −1 bp",
-   "dir": "down",
-   "asof": "2026-12-21",
-   "note": "Latest FRED reading is Mon 21 Dec; change is vs Fri 18 Dec; still tight",
+   "value": "358 / 97 bp",
+   "change": "+1 / +1 bp",
+   "dir": "up",
+   "asof": "2026-12-22",
+   "note": "Latest FRED reading is Tue 22 Dec; change is vs Mon 21 Dec; still tight",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -91,26 +103,26 @@
  ],
  "drivers": [
   {
-   "title": "Chip selloff ends 4-day S&P rally",
-   "text": "The S&P 500 fell 0.42% to 7,318.07 as the Philadelphia semiconductor index dropped about 4.6% and Nvidia fell 4.6%. Congress sent the president a bill tightening AI chip exports to China, and S&P Global Ratings cut Nvidia to AA- with a negative outlook.",
+   "title": "Hot PCE, yet stocks rally",
+   "text": "November PCE ran 3.8% year over year and core 3.4%, roughly in line with forecasts, and markets still price about an 85% chance of a January hike. The S&P 500 rose 0.82% to 7,378 and the Dow closed above 50,000 as Nvidia rebounded about 4.4%.",
    "src": {
-    "t": "The Company Chronicle: Chip selloff snaps the four-day S&P 500 rally",
-    "u": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+    "t": "investingLive: Americas FX news wrap 23 Dec",
+    "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
     "paywall": false
    }
   },
   {
-   "title": "Oil jumps on tanker strikes",
-   "text": "Brent settled up 3.6% at $93.90 and WTI at $84.34 after a strike on a tanker at Iraq's Basra port. The US Strategic Petroleum Reserve fell to 259.4 million barrels, its lowest since weekly records began in 1982.",
+   "title": "Oil falls on easing Iran risk",
+   "text": "February WTI settled down 3.6% at $81.29 and Brent fell about 3.5% to $90.65. Trump said there was no imminent plan for wider action against Iran, and the EIA reported a surprise crude build.",
    "src": {
-    "t": "DTN: WTI, Brent rally over 3% on Basra tanker strike",
-    "u": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/22/wti-brent-rally-3-basra-tanker",
+    "t": "Strategitz: Global Markets Close 12/23/26",
+    "u": "https://strategitz.substack.com/p/global-markets-close-122326-chips",
     "paywall": false
    }
   },
   {
-   "title": "10-year holds at 5.02% before PCE",
-   "text": "The 10-year par yield was unchanged at 5.02% and the 2-year edged down 1 bp to 4.85%. Financing stays expensive going into Wednesday's November PCE report.",
+   "title": "10-year edges up to 5.03%",
+   "text": "The 10-year par yield rose 1 bp to 5.03% and the 2-year to 4.86%. Financing stays expensive with a hike priced for January.",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -191,12 +203,8 @@
  },
  "calendar": [
   {
-   "d": "Wed 23 Dec",
-   "e": "November PCE, Q3 GDP (third estimate) and durable goods, 8:30am ET; new home sales, 10am ET"
-  },
-  {
    "d": "Thu 24 Dec",
-   "e": "US stocks close early, 1pm ET"
+   "e": "US stocks close early, 1pm ET; bond market closes early"
   },
   {
    "d": "Fri 25 Dec",
@@ -204,35 +212,43 @@
   },
   {
    "d": "Wed 30 Dec",
-   "e": "FOMC minutes from the 8–9 Dec meeting, 2pm ET"
+   "e": "FOMC minutes from the December meeting, 2pm ET"
+  },
+  {
+   "d": "Thu 31 Dec",
+   "e": "US initial jobless claims, 8:30am ET"
+  },
+  {
+   "d": "Fri 1 Jan",
+   "e": "New Year's Day, US stock markets closed"
   }
  ],
  "sowhat": {
-  "text": "A 5.02% 10-year and a January hike widely priced keep financing costs high, though HY spreads near 357 bp show credit is still open. The AI chip selloff is a reminder that tech valuations are sensitive, while strategics such as Trane and DuPont keep buying industrial assets."
+  "text": "A 5.03% 10-year and a January hike about 85% priced keep financing costs high, though HY spreads near 358 bp show credit is still open. Strategic buyers such as Trane and DuPont keep paying full multiples for industrial assets while sponsors face dearer debt."
  },
- "pitch": "The S&P 500 fell about 0.4 percent on Tuesday to roughly 7,318, ending a four-day rally, as chip stocks sold off after Congress passed an AI chip export bill; Nvidia fell about 4.6 percent. Oil jumped about 3.5 percent, with Brent at about 94 and WTI at 84, on tanker strikes. The 10-year held at 5.02 percent, and markets price about an 83 percent chance of another Fed hike in January. On M&A, Trane agreed to buy Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
+ "pitch": "The S&P 500 rose about 0.8 percent on Wednesday to roughly 7,378, and the Dow closed above 50,000, as chip stocks rebounded even with inflation still hot: PCE was 3.8 percent and core 3.4 percent. Oil fell about 3.6 percent, with WTI at 81 and Brent at 91, as Iran tensions eased. The 10-year is at 5.03 percent and markets price about an 85 percent chance of a Fed hike in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury yield end on Tue 22 Dec?",
-   "a": "5.02%, unchanged on the day.",
+   "q": "Where did February WTI settle on Wed 23 Dec?",
+   "a": "$81.29, down $3.05 or 3.6%.",
    "options": [
-    "About 4.6%",
-    "About 4.8%",
-    "About 5.0%",
-    "About 5.3%"
+    "$77.50",
+    "$81.29",
+    "$84.34",
+    "$90.65"
    ],
-   "correct": 2
+   "correct": 1
   },
   {
-   "q": "Why did the S&P 500 fall 0.42% on Tuesday?",
-   "a": "A chip selloff after Congress sent the president an AI chip export bill; the semiconductor index fell about 4.6% and Nvidia 4.6%.",
+   "q": "Why did oil fall about 3.6% on Wednesday?",
+   "a": "Trump said there was no imminent plan for wider action against Iran, easing the risk premium, and the EIA reported a surprise crude build.",
    "options": [
-    "A chip selloff after the AI chip export bill passed",
     "A surprise Fed rate cut",
-    "A drop in oil prices",
+    "Easing Iran risk and a surprise crude build",
+    "A stronger Henry Hub gas price",
     "A jump in HY spreads"
    ],
-   "correct": 0
+   "correct": 1
   },
   {
    "q": "Who is paying $6.75B for Baltimore Aircoil, and who advised the buyer?",
@@ -250,13 +266,13 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "Brent settled up 3.6% at $93.90 and WTI at $84.34 after a tanker strike at Iraq's Basra port. The US Strategic Petroleum Reserve is at its lowest since 1982, which leaves less cushion. Higher prices help energy cash flows and sentiment in energy deals, but they also feed inflation worries.",
-   "tip": "Say you are watching whether shipping attacks keep escalating."
+   "a": "WTI fell 3.6% to $81.29 and Brent 3.5% to $90.65 on Wednesday as Iran risk eased and the EIA showed a crude build. That reverses most of Tuesday's tanker-strike jump, so the market is trading headlines. Lower prices ease inflation worries but trim energy cash flow assumptions in deal models.",
+   "tip": "Say you are watching whether Gulf shipping attacks resume."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.02%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.03%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
   },
   {
    "q": "What deals are you following?",
@@ -265,19 +281,19 @@
    "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "What happened in equities on Tuesday?",
+   "q": "What happened in equities on Wednesday?",
    "kind": "coffee",
-   "a": "The S&P 500 fell 0.42% to 7,318 and the Nasdaq 1.1%, ending a four-day rally, as the chip index dropped about 4.6% after the AI chip export bill passed. The Dow was nearly flat, so the damage was concentrated. The VIX at 17.35 says investors are not panicking, but tech valuations look sensitive to policy."
+   "a": "The S&P 500 rose 0.82% to 7,378 and the Nasdaq 1.1%, while the Dow closed above 50,000. Chips rebounded after Tuesday's selloff even though PCE was 3.8%. The VIX at 15.68 says investors are calm."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.02%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 357 bp on 21 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.03%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 358 bp on 22 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
    "kind": "interview",
-   "a": "Trane is paying $6.23B net of tax benefits, or 16.3x 2027 estimated adjusted EBITDA, funded with cash and debt. A strategic buyer can justify a high multiple with synergies and growth in its cooling and heat rejection business. It would compare that to what a sponsor could pay with financing at these rates.",
+   "a": "Trane is paying $6.23B net of tax benefits, or 16.3x 2027 estimated adjusted EBITDA. A strategic buyer can justify a high multiple with synergies and growth in its cooling and heat rejection business. It would compare that to what a sponsor could pay with financing at these rates.",
    "tip": "Mention that strategics can pay more than sponsors at today's rates."
   },
   {
@@ -288,8 +304,8 @@
  ],
  "sources": [
   {
-   "t": "WTOP/AP: How major US stock indexes fared Tuesday 12/22/2026",
-   "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/",
+   "t": "WTOP/AP: How major US stock indexes fared Wednesday 12/23/2026",
+   "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
    "paywall": false
   },
   {
@@ -308,6 +324,11 @@
    "paywall": false
   },
   {
+   "t": "Yahoo Finance: VIX history",
+   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "paywall": false
+  },
+  {
    "t": "Yahoo Finance: WTI crude history",
    "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
    "paywall": false
@@ -323,6 +344,16 @@
    "paywall": false
   },
   {
+   "t": "Yahoo Finance: Dollar index history",
+   "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: EUR/USD history",
+   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
+   "paywall": false
+  },
+  {
    "t": "FRED: ICE BofA US High Yield OAS",
    "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "paywall": false
@@ -333,28 +364,13 @@
    "paywall": false
   },
   {
-   "t": "The Company Chronicle: Chip selloff snaps the four-day S&P 500 rally",
-   "u": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+   "t": "investingLive: Americas FX news wrap 23 Dec",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
    "paywall": false
   },
   {
-   "t": "Avalon Capital Research: Closing Bell, 22 Dec 2026",
-   "u": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-22-2026",
-   "paywall": false
-  },
-  {
-   "t": "DTN: WTI, Brent rally over 3% on Basra tanker strike",
-   "u": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/22/wti-brent-rally-3-basra-tanker",
-   "paywall": false
-  },
-  {
-   "t": "Reuters via NewsBreak: Oil settles higher as Middle East attacks outweigh oversupply (21 Dec)",
-   "u": "https://www.newsbreak.com/reuters-555486/5082154171707-oil-settles-higher-as-middle-east-attacks-outweigh-concerns-about-oversupply",
-   "paywall": false
-  },
-  {
-   "t": "Briefs: 10-year Treasury yield retakes 5% ahead of Wednesday's PCE",
-   "u": "https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/",
+   "t": "Strategitz: Global Markets Close 12/23/26",
+   "u": "https://strategitz.substack.com/p/global-markets-close-122326-chips",
    "paywall": false
   },
   {
