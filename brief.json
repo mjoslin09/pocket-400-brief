@@ -1,26 +1,26 @@
 {
- "date": "2026-12-23",
- "asof": "Markets as of the Wed 23 Dec close",
- "refreshed": "Thu 24 Dec, 6:45am CT",
+ "date": "2026-12-24",
+ "asof": "Markets as of the Thu 24 Dec close (early 1pm ET close; US markets shut Fri 25 Dec)",
+ "refreshed": "Fri 25 Dec, 6:40am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,378",
-   "change": "+0.82% on the day",
+   "value": "7,431",
+   "change": "+0.71% on the day",
    "dir": "up",
-   "note": "Nasdaq +1.1%, Dow +0.7% (above 50,000), VIX 15.68",
+   "note": "Nasdaq +0.6%, Dow +0.9% (50,539); early 1pm ET close",
    "src": {
-    "t": "WTOP/AP: How major US stock indexes fared Wednesday 12/23/2026",
-    "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
+    "t": "Yahoo Finance: S&P 500 history",
+    "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
     "paywall": false
    }
   },
   {
    "label": "10-yr Treasury",
-   "value": "5.03%",
+   "value": "5.04%",
    "change": "+1 bp",
    "dir": "up",
-   "note": "2-yr 4.86%; 2s10s +17 bp",
+   "note": "2-yr 4.85%; 2s10s +19 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "January hike ~85% priced",
+   "change": "January hike bets firm",
    "dir": "flat",
    "note": "Raised 25 bp on 10 Dec",
    "src": {
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$81.29",
-   "change": "−$3.05 (−3.6%)",
+   "value": "$80.93",
+   "change": "−$0.36 (−0.4%)",
    "dir": "down",
-   "note": "Feb futures",
+   "note": "Feb futures; thin holiday trade",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$90.65",
-   "change": "−$3.25 (−3.5%)",
-   "dir": "down",
-   "note": "WTI–Brent spread $9.36",
+   "value": "$90.80",
+   "change": "+$0.15 (+0.2%)",
+   "dir": "up",
+   "note": "WTI–Brent spread $9.87",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.54/MMBtu",
-   "change": "−$0.04 (−1.0%)",
+   "value": "$3.44/MMBtu",
+   "change": "−$0.10 (−2.8%)",
    "dir": "down",
-   "note": "Front-month futures; no driver confirmed",
+   "note": "Mild weather forecasts and record output",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "106.4",
-   "change": "+0.2% on the day",
-   "dir": "up",
-   "note": "EUR/USD 1.070",
+   "value": "106.1",
+   "change": "−0.3% on the day",
+   "dir": "down",
+   "note": "EUR/USD 1.068",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "358 / 97 bp",
-   "change": "+1 / +1 bp",
-   "dir": "up",
-   "asof": "2026-12-22",
-   "note": "Latest FRED reading is Tue 22 Dec; change is vs Mon 21 Dec; still tight",
+   "value": "355 / 96 bp",
+   "change": "−3 / −1 bp",
+   "dir": "down",
+   "asof": "2026-12-23",
+   "note": "Latest FRED reading is Wed 23 Dec; change is vs Tue 22 Dec; tight by history",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,29 +103,29 @@
  ],
  "drivers": [
   {
-   "title": "Hot PCE, yet stocks rally",
-   "text": "November PCE ran 3.8% year over year and core 3.4%, roughly in line with forecasts, and markets still price about an 85% chance of a January hike. The S&P 500 rose 0.82% to 7,378 and the Dow closed above 50,000 as Nvidia rebounded about 4.4%.",
+   "title": "Christmas Eve rally on China truce",
+   "text": "The S&P 500 rose 0.71% to 7,431 and the Dow closed at 50,539 in a shortened session, with all 11 sectors higher. The US-China trade truce was extended six months, through 10 July 2027.",
    "src": {
-    "t": "investingLive: Americas FX news wrap 23 Dec",
-    "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
+    "t": "investingLive: US stocks close higher as the Santa Claus rally starts",
+    "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
     "paywall": false
    }
   },
   {
-   "title": "Oil falls on easing Iran risk",
-   "text": "February WTI settled down 3.6% at $81.29 and Brent fell about 3.5% to $90.65. Trump said there was no imminent plan for wider action against Iran, and the EIA reported a surprise crude build.",
+   "title": "Oil flat in thin holiday trade",
+   "text": "WTI settled at $80.93 and Brent at $90.80. Easing US-Iran military risk and a 0.8M barrel EIA crude build weighed, while drone attacks on tankers near Basra kept supply worries alive.",
    "src": {
-    "t": "Strategitz: Global Markets Close 12/23/26",
-    "u": "https://strategitz.substack.com/p/global-markets-close-122326-chips",
+    "t": "Trading Economics: WTI crude oil",
+    "u": "https://tradingeconomics.com/commodity/crude-oil",
     "paywall": false
    }
   },
   {
-   "title": "10-year edges up to 5.03%",
-   "text": "The 10-year par yield rose 1 bp to 5.03% and the 2-year to 4.86%. Financing stays expensive with a hike priced for January.",
+   "title": "10-year at 5.04%, hike bets stay",
+   "text": "The 10-year par yield rose 1 bp to 5.04% and the 2-year slipped to 4.85%. Reuters reported on 23 Dec that traders added slightly to bets on Fed hikes in January and March.",
    "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "t": "Kitco/Reuters: Traders bet on further Fed rate hikes in 2027 (23 Dec)",
+    "u": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
     "paywall": false
    }
   }
@@ -194,7 +194,7 @@
   }
  ],
  "capmarkets": {
-  "text": "The IPO market is in its holiday lull, with no IPOs scheduled for Christmas week and a quiet run expected through year-end. Large 2027 candidates on file include SB Energy, a power generation developer that Renaissance Capital estimates could raise about $5B.",
+  "text": "No IPOs were scheduled for Christmas week and Renaissance Capital expects a quiet run through year-end. Large 2027 candidates on file include SB Energy, a power generation developer that could raise about $5B, and American Barrick Gold, a gold mining carve-out that could raise about $6B.",
   "src": {
    "t": "Renaissance Capital: US IPO week ahead, holiday lull sets in",
    "u": "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up",
@@ -202,14 +202,6 @@
   }
  },
  "calendar": [
-  {
-   "d": "Thu 24 Dec",
-   "e": "US stocks close early, 1pm ET; bond market closes early"
-  },
-  {
-   "d": "Fri 25 Dec",
-   "e": "Christmas Day, US markets closed"
-  },
   {
    "d": "Wed 30 Dec",
    "e": "FOMC minutes from the December meeting, 2pm ET"
@@ -219,34 +211,38 @@
    "e": "US initial jobless claims, 8:30am ET"
   },
   {
+   "d": "Thu 31 Dec",
+   "e": "China official manufacturing PMI for December"
+  },
+  {
    "d": "Fri 1 Jan",
    "e": "New Year's Day, US stock markets closed"
   }
  ],
  "sowhat": {
-  "text": "A 5.03% 10-year and a January hike about 85% priced keep financing costs high, though HY spreads near 358 bp show credit is still open. Strategic buyers such as Trane and DuPont keep paying full multiples for industrial assets while sponsors face dearer debt."
+  "text": "A 5.04% 10-year and January hike bets keep financing costs high, though HY spreads near 355 bp show credit is still open. Strategic buyers such as Trane and DuPont keep paying full multiples for industrial assets while sponsors face dearer debt."
  },
- "pitch": "The S&P 500 rose about 0.8 percent on Wednesday to roughly 7,378, and the Dow closed above 50,000, as chip stocks rebounded even with inflation still hot: PCE was 3.8 percent and core 3.4 percent. Oil fell about 3.6 percent, with WTI at 81 and Brent at 91, as Iran tensions eased. The 10-year is at 5.03 percent and markets price about an 85 percent chance of a Fed hike in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
+ "pitch": "The S&P 500 rose about 0.7 percent on Christmas Eve to roughly 7,431 and the Dow closed at 50,539, helped by a six-month extension of the US-China trade truce. Oil was little changed, with WTI at 81 and Brent at 91, as Iran risk eased. The 10-year is at 5.04 percent and traders are still betting on Fed hikes in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
  "quiz": [
   {
-   "q": "Where did February WTI settle on Wed 23 Dec?",
-   "a": "$81.29, down $3.05 or 3.6%.",
+   "q": "Where did the 10-year Treasury yield end on Thu 24 Dec?",
+   "a": "5.04%, up 1 bp.",
    "options": [
-    "$77.50",
-    "$81.29",
-    "$84.34",
-    "$90.65"
+    "About 4.85%",
+    "About 4.95%",
+    "About 5.04%",
+    "About 5.25%"
    ],
-   "correct": 1
+   "correct": 2
   },
   {
-   "q": "Why did oil fall about 3.6% on Wednesday?",
-   "a": "Trump said there was no imminent plan for wider action against Iran, easing the risk premium, and the EIA reported a surprise crude build.",
+   "q": "Why did the US-China trade truce matter for stocks on Christmas Eve?",
+   "a": "It was extended six months, through 10 July 2027, which eased geopolitical worries and helped lift all 11 S&P 500 sectors.",
    "options": [
-    "A surprise Fed rate cut",
-    "Easing Iran risk and a surprise crude build",
-    "A stronger Henry Hub gas price",
-    "A jump in HY spreads"
+    "It was cancelled, hitting chip stocks",
+    "It was extended six months, easing worries",
+    "It cut tariffs to zero",
+    "It raised the Fed funds rate"
    ],
    "correct": 1
   },
@@ -266,13 +262,13 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI fell 3.6% to $81.29 and Brent 3.5% to $90.65 on Wednesday as Iran risk eased and the EIA showed a crude build. That reverses most of Tuesday's tanker-strike jump, so the market is trading headlines. Lower prices ease inflation worries but trim energy cash flow assumptions in deal models.",
-   "tip": "Say you are watching whether Gulf shipping attacks resume."
+   "a": "WTI settled at $80.93 and Brent at $90.80 on Thursday, little changed in thin holiday trading. Easing US-Iran military risk and an EIA crude build weighed, while tanker attacks near Basra kept a floor under prices. Oil in the $80s keeps energy cash flow assumptions in deal models steady.",
+   "tip": "Say you are watching whether Gulf shipping attacks continue."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.03%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.04%, a 50 bp rise would take it to about 5.5%. Terminal value is the most exposed."
   },
   {
    "q": "What deals are you following?",
@@ -281,14 +277,14 @@
    "tip": "Name the advisers to show you read the releases."
   },
   {
-   "q": "What happened in equities on Wednesday?",
+   "q": "What happened in equities on Christmas Eve?",
    "kind": "coffee",
-   "a": "The S&P 500 rose 0.82% to 7,378 and the Nasdaq 1.1%, while the Dow closed above 50,000. Chips rebounded after Tuesday's selloff even though PCE was 3.8%. The VIX at 15.68 says investors are calm."
+   "a": "The S&P 500 rose 0.71% to 7,431 and the Dow closed at 50,539 in an early close, with all 11 sectors up. The six-month extension of the US-China trade truce was the main lift. Tighter chip export controls are a risk to watch for AI names."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.03%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 358 bp on 22 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.04%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 355 bp on 23 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -299,13 +295,28 @@
   {
    "q": "How is Capital One structuring the Cars.com deal?",
    "kind": "interview",
-   "a": "It is an all-cash deal at $17 per share, about $993M of equity value, done through a tender offer followed by a second-step merger. It needs a majority of shares tendered plus regulatory clearances, and is expected to close in the first quarter of 2027."
+   "a": "It is an all-cash deal at $17 per share, about $993M of equity value, done through a tender offer followed by a second-step merger. It needs a majority of shares tendered plus HSR and Canadian competition clearance, and is expected to close in the first quarter of 2027."
   }
  ],
  "sources": [
   {
-   "t": "WTOP/AP: How major US stock indexes fared Wednesday 12/23/2026",
-   "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/",
+   "t": "Yahoo Finance: S&P 500 history",
+   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Nasdaq history",
+   "u": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: Dow history",
+   "u": "https://finance.yahoo.com/quote/%5EDJI/history/",
+   "paywall": false
+  },
+  {
+   "t": "investingLive: US stocks close higher as the Santa Claus rally starts",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
    "paywall": false
   },
   {
@@ -319,13 +330,8 @@
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: S&P 500 history",
-   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: VIX history",
-   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "t": "Kitco/Reuters: Traders bet on further Fed rate hikes in 2027 (23 Dec)",
+   "u": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
    "paywall": false
   },
   {
@@ -364,13 +370,13 @@
    "paywall": false
   },
   {
-   "t": "investingLive: Americas FX news wrap 23 Dec",
-   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
+   "t": "Trading Economics: WTI crude oil",
+   "u": "https://tradingeconomics.com/commodity/crude-oil",
    "paywall": false
   },
   {
-   "t": "Strategitz: Global Markets Close 12/23/26",
-   "u": "https://strategitz.substack.com/p/global-markets-close-122326-chips",
+   "t": "Trading Economics: US natural gas",
+   "u": "https://tradingeconomics.com/commodity/natural-gas",
    "paywall": false
   },
   {
