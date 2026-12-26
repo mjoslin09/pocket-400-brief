@@ -1,14 +1,14 @@
 {
  "date": "2026-12-24",
  "asof": "Markets as of the Thu 24 Dec close (early 1pm ET close; US markets shut Fri 25 Dec)",
- "refreshed": "Fri 25 Dec, 6:40am CT",
+ "refreshed": "Sat 26 Dec, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
    "value": "7,431",
    "change": "+0.71% on the day",
    "dir": "up",
-   "note": "Nasdaq +0.6%, Dow +0.9% (50,539); early 1pm ET close",
+   "note": "Nasdaq +0.6%, Dow +0.9% (50,539), VIX 14.8; early 1pm ET close",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -30,9 +30,9 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "January hike bets firm",
+   "change": "Hike bets for Jan and Mar edged up",
    "dir": "flat",
-   "note": "Raised 25 bp on 10 Dec",
+   "note": "Raised 25 bp in December",
    "src": {
     "t": "Federal Reserve: Open market operations",
     "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
@@ -80,7 +80,7 @@
    "value": "106.1",
    "change": "−0.3% on the day",
    "dir": "down",
-   "note": "EUR/USD 1.068",
+   "note": "EUR/USD 1.067",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -193,18 +193,10 @@
    }
   }
  ],
- "capmarkets": {
-  "text": "No IPOs were scheduled for Christmas week and Renaissance Capital expects a quiet run through year-end. Large 2027 candidates on file include SB Energy, a power generation developer that could raise about $5B, and American Barrick Gold, a gold mining carve-out that could raise about $6B.",
-  "src": {
-   "t": "Renaissance Capital: US IPO week ahead, holiday lull sets in",
-   "u": "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up",
-   "paywall": false
-  }
- },
  "calendar": [
   {
    "d": "Wed 30 Dec",
-   "e": "FOMC minutes from the December meeting, 2pm ET"
+   "e": "FOMC minutes from the December meeting (due three weeks after the decision), 2pm ET"
   },
   {
    "d": "Thu 31 Dec",
@@ -375,11 +367,6 @@
    "paywall": false
   },
   {
-   "t": "Trading Economics: US natural gas",
-   "u": "https://tradingeconomics.com/commodity/natural-gas",
-   "paywall": false
-  },
-  {
    "t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)",
    "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
    "paywall": false
@@ -395,13 +382,8 @@
    "paywall": false
   },
   {
-   "t": "Renaissance Capital: US IPO week ahead, holiday lull sets in",
-   "u": "https://www.renaissancecapital.com/IPO-Center/News/123197/US-IPO-Week-Ahead-Holiday-lull-sets-in-as-2026-wraps-up",
-   "paywall": false
-  },
-  {
-   "t": "Thrive in Markets: calendar, week of 21 Dec 2026",
-   "u": "https://thriveinmarkets.com/calendar/2026-12-21/",
+   "t": "Federal Reserve: FOMC meeting calendars",
+   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "paywall": false
   }
  ]
