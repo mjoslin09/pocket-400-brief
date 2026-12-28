@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "asof": "Markets as of the Thu 24 Dec close (early 1pm ET close; US markets shut Fri 25 Dec)",
- "refreshed": "Sat 26 Dec, 6:35am CT",
+ "asof": "Markets as of the Thu 24 Dec close (early 1pm ET close; US markets were shut Fri 25 Dec)",
+ "refreshed": "Mon 28 Dec, 6:40am CT",
  "numbers": [
   {
    "label": "S&P 500",
@@ -22,15 +22,15 @@
    "dir": "up",
    "note": "2-yr 4.85%; 2s10s +19 bp",
    "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
+    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
     "paywall": false
    }
   },
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Hike bets for Jan and Mar edged up",
+   "change": "Next FOMC 26–27 Jan; hike bets for Jan and Mar edged up",
    "dir": "flat",
    "note": "Raised 25 bp in December",
    "src": {
@@ -68,7 +68,7 @@
    "value": "$3.44/MMBtu",
    "change": "−$0.10 (−2.8%)",
    "dir": "down",
-   "note": "Mild weather forecasts and record output",
+   "note": "Feb futures",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -112,8 +112,8 @@
    }
   },
   {
-   "title": "Oil flat in thin holiday trade",
-   "text": "WTI settled at $80.93 and Brent at $90.80. Easing US-Iran military risk and a 0.8M barrel EIA crude build weighed, while drone attacks on tankers near Basra kept supply worries alive.",
+   "title": "Oil flat, Hormuz attacks over weekend",
+   "text": "WTI settled at $80.93 and Brent at $90.80 on Thu 24 Dec. UK maritime authorities confirmed tanker strikes in the Strait of Hormuz on 25 and 27 Dec, yet crude held near $81 on Monday as Gulf flows continued, and a 0.8M barrel US crude build weighed.",
    "src": {
     "t": "Trading Economics: WTI crude oil",
     "u": "https://tradingeconomics.com/commodity/crude-oil",
@@ -196,25 +196,21 @@
  "calendar": [
   {
    "d": "Wed 30 Dec",
-   "e": "FOMC minutes from the December meeting (due three weeks after the decision), 2pm ET"
-  },
-  {
-   "d": "Thu 31 Dec",
-   "e": "US initial jobless claims, 8:30am ET"
-  },
-  {
-   "d": "Thu 31 Dec",
-   "e": "China official manufacturing PMI for December"
+   "e": "FOMC minutes from the 8-9 Dec meeting (released about three weeks after the decision), 2pm ET"
   },
   {
    "d": "Fri 1 Jan",
-   "e": "New Year's Day, US stock markets closed"
+   "e": "New Year's Day, NYSE and US stock markets closed"
+  },
+  {
+   "d": "Tue 26 Jan",
+   "e": "FOMC meeting begins; decision Wed 27 Jan (tentative dates)"
   }
  ],
  "sowhat": {
   "text": "A 5.04% 10-year and January hike bets keep financing costs high, though HY spreads near 355 bp show credit is still open. Strategic buyers such as Trane and DuPont keep paying full multiples for industrial assets while sponsors face dearer debt."
  },
- "pitch": "The S&P 500 rose about 0.7 percent on Christmas Eve to roughly 7,431 and the Dow closed at 50,539, helped by a six-month extension of the US-China trade truce. Oil was little changed, with WTI at 81 and Brent at 91, as Iran risk eased. The 10-year is at 5.04 percent and traders are still betting on Fed hikes in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
+ "pitch": "Markets were shut Friday, so the last session was Christmas Eve, when the S&P 500 rose about 0.7 percent to roughly 7,431 and the Dow closed at 50,539, helped by a six-month extension of the US-China trade truce. Oil was little changed at Thursday's close, with WTI at 81 and Brent at 91, and it held near 81 this morning despite weekend tanker attacks in Hormuz. The 10-year is at 5.04 percent and traders are still betting on Fed hikes in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
  "quiz": [
   {
    "q": "Where did the 10-year Treasury yield end on Thu 24 Dec?",
@@ -254,8 +250,8 @@
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI settled at $80.93 and Brent at $90.80 on Thursday, little changed in thin holiday trading. Easing US-Iran military risk and an EIA crude build weighed, while tanker attacks near Basra kept a floor under prices. Oil in the $80s keeps energy cash flow assumptions in deal models steady.",
-   "tip": "Say you are watching whether Gulf shipping attacks continue."
+   "a": "WTI settled at $80.93 and Brent at $90.80 on Thursday, little changed in thin holiday trading. Tanker strikes in the Strait of Hormuz over the weekend kept a floor under prices, while a 0.8M barrel US crude build weighed. Oil in the $80s keeps energy cash flow assumptions in deal models steady.",
+   "tip": "Say you are watching whether Hormuz shipping attacks continue."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
@@ -276,7 +272,7 @@
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.04%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 355 bp on 23 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.04%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 355 bp on 23 Dec, so credit is still open, though traders have been adding to bets on hikes in January and March. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -312,8 +308,8 @@
    "paywall": false
   },
   {
-   "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, 2026)",
-   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+   "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
+   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
    "paywall": false
   },
   {
@@ -384,6 +380,16 @@
   {
    "t": "Federal Reserve: FOMC meeting calendars",
    "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "paywall": false
+  },
+  {
+   "t": "Yahoo Finance: VIX history",
+   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
+   "paywall": false
+  },
+  {
+   "t": "NYSE: Holidays and trading hours",
+   "u": "https://www.nyse.com/trade/hours-calendars",
    "paywall": false
   }
  ]
