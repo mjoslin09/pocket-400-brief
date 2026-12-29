@@ -1,257 +1,169 @@
 {
- "date": "2026-12-24",
- "asof": "Markets as of the Thu 24 Dec close (early 1pm ET close; US markets were shut Fri 25 Dec)",
- "refreshed": "Mon 28 Dec, 6:40am CT",
+ "date": "2026-12-28",
+ "asof": "Markets as of the Mon 28 Dec close",
+ "refreshed": "Tue 29 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,431",
-   "change": "+0.71% on the day",
-   "dir": "up",
-   "note": "Nasdaq +0.6%, Dow +0.9% (50,539), VIX 14.8; early 1pm ET close",
-   "src": {
-    "t": "Yahoo Finance: S&P 500 history",
-    "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-    "paywall": false
-   }
+   "value": "7,419",
+   "change": "−0.2% on the day",
+   "dir": "down",
+   "note": "Nasdaq −0.4%, Dow −0.1% (50,482), VIX 15.4",
+   "src": {"t": "Yahoo Finance: S&P 500 history", "u": "https://finance.yahoo.com/quote/%5EGSPC/history/", "paywall": false}
   },
   {
    "label": "10-yr Treasury",
    "value": "5.04%",
-   "change": "+1 bp",
-   "dir": "up",
+   "change": "Unchanged",
+   "dir": "flat",
    "note": "2-yr 4.85%; 2s10s +19 bp",
-   "src": {
-    "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
-    "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
-    "paywall": false
-   }
+   "src": {"t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)", "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv", "paywall": false}
   },
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan; hike bets for Jan and Mar edged up",
+   "change": "Next FOMC 26–27 Jan; traders leaning to hikes",
    "dir": "flat",
    "note": "Raised 25 bp in December",
-   "src": {
-    "t": "Federal Reserve: Open market operations",
-    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
-    "paywall": false
-   }
+   "src": {"t": "Federal Reserve: Open market operations", "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm", "paywall": false}
   },
   {
    "label": "WTI crude",
-   "value": "$80.93",
-   "change": "−$0.36 (−0.4%)",
+   "value": "$79.89",
+   "change": "−$1.04 (−1.3%)",
    "dir": "down",
-   "note": "Feb futures; thin holiday trade",
-   "src": {
-    "t": "Yahoo Finance: WTI crude history",
-    "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
-    "paywall": false
-   }
+   "note": "Feb futures; Hormuz tanker attacks, stalled US-Iran talks",
+   "src": {"t": "Yahoo Finance: WTI crude history", "u": "https://finance.yahoo.com/quote/CL%3DF/history/", "paywall": false}
   },
   {
    "label": "Brent crude",
-   "value": "$90.80",
-   "change": "+$0.15 (+0.2%)",
-   "dir": "up",
-   "note": "WTI–Brent spread $9.87",
-   "src": {
-    "t": "Yahoo Finance: Brent crude history",
-    "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
-    "paywall": false
-   }
+   "value": "$90.15",
+   "change": "−$0.65 (−0.7%)",
+   "dir": "down",
+   "note": "WTI–Brent spread $10",
+   "src": {"t": "Yahoo Finance: Brent crude history", "u": "https://finance.yahoo.com/quote/BZ%3DF/history/", "paywall": false}
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.44/MMBtu",
-   "change": "−$0.10 (−2.8%)",
+   "value": "$2.99/MMBtu",
+   "change": "−$0.46 (−13.3%)",
    "dir": "down",
-   "note": "Feb futures",
-   "src": {
-    "t": "Yahoo Finance: Henry Hub gas history",
-    "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
-    "paywall": false
-   }
+   "note": "Feb futures; warm forecasts and record output",
+   "src": {"t": "Yahoo Finance: Henry Hub gas history", "u": "https://finance.yahoo.com/quote/NG%3DF/history/", "paywall": false}
   },
   {
    "label": "Dollar index",
-   "value": "106.1",
-   "change": "−0.3% on the day",
-   "dir": "down",
-   "note": "EUR/USD 1.067",
-   "src": {
-    "t": "Yahoo Finance: Dollar index history",
-    "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-    "paywall": false
-   }
+   "value": "106.4",
+   "change": "+0.3% on the day",
+   "dir": "up",
+   "note": "EUR/USD 1.070",
+   "src": {"t": "Yahoo Finance: Dollar index history", "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/", "paywall": false}
   },
   {
    "label": "HY / IG spreads",
-   "value": "355 / 96 bp",
-   "change": "−3 / −1 bp",
+   "value": "353 / 96 bp",
+   "change": "−2 / 0 bp",
    "dir": "down",
-   "asof": "2026-12-23",
-   "note": "Latest FRED reading is Wed 23 Dec; change is vs Tue 22 Dec; tight by history",
-   "src": {
-    "t": "FRED: ICE BofA US High Yield OAS",
-    "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "paywall": false
-   }
+   "asof": "2026-12-24",
+   "note": "Latest FRED reading is Thu 24 Dec; change is vs Wed 23 Dec; tight by history",
+   "src": {"t": "FRED: ICE BofA US High Yield OAS", "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "paywall": false}
   }
  ],
  "drivers": [
   {
-   "title": "Christmas Eve rally on China truce",
-   "text": "The S&P 500 rose 0.71% to 7,431 and the Dow closed at 50,539 in a shortened session, with all 11 sectors higher. The US-China trade truce was extended six months, through 10 July 2027.",
-   "src": {
-    "t": "investingLive: US stocks close higher as the Santa Claus rally starts",
-    "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
-    "paywall": false
-   }
+   "title": "Chip curbs and Cuba strike hit stocks",
+   "text": "The S&P 500 slipped 0.16% to 7,419 and the Nasdaq fell 0.4% in thin holiday trade. Chip stocks fell after Trump said he would not sign the AI chip export control bill, which becomes law anyway, and the US struck targets in Cuba.",
+   "src": {"t": "Yahoo Finance: Stock market today, Mon 28 Dec", "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html", "paywall": false}
   },
   {
-   "title": "Oil flat, Hormuz attacks over weekend",
-   "text": "WTI settled at $80.93 and Brent at $90.80 on Thu 24 Dec. UK maritime authorities confirmed tanker strikes in the Strait of Hormuz on 25 and 27 Dec, yet crude held near $81 on Monday as Gulf flows continued, and a 0.8M barrel US crude build weighed.",
-   "src": {
-    "t": "Trading Economics: WTI crude oil",
-    "u": "https://tradingeconomics.com/commodity/crude-oil",
-    "paywall": false
-   }
+   "title": "Gas drops 13% on warm weather, output",
+   "text": "Henry Hub futures settled at $2.99, the lowest since early November, on warmer forecasts through mid-January and record Lower 48 output. Storage is 6.6% above the five-year average.",
+   "src": {"t": "Trading Economics: US natural gas", "u": "https://tradingeconomics.com/commodity/natural-gas", "paywall": false}
   },
   {
-   "title": "10-year at 5.04%, hike bets stay",
-   "text": "The 10-year par yield rose 1 bp to 5.04% and the 2-year slipped to 4.85%. Reuters reported on 23 Dec that traders added slightly to bets on Fed hikes in January and March.",
-   "src": {
-    "t": "Kitco/Reuters: Traders bet on further Fed rate hikes in 2027 (23 Dec)",
-    "u": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
-    "paywall": false
-   }
+   "title": "Oil near $80 as Hormuz risk lingers",
+   "text": "WTI settled at $79.89 and Brent at $90.15. Tanker attacks near the Strait of Hormuz and stalled US-Iran talks keep a risk premium in prices, but Gulf exports have held up.",
+   "src": {"t": "Trading Economics: WTI crude oil", "u": "https://tradingeconomics.com/commodity/crude-oil", "paywall": false}
   }
  ],
  "deals": [
   {
+   "name": "Ares to take XPLR Infrastructure private",
+   "parties": ["Ares", "XPLR Infrastructure", "NextEra Energy"],
+   "value": "$11.00 per unit cash, about 100% premium; ~$1.5B Ares equity, ~$1.9B new term loan",
+   "status": "Signed; 45-day go-shop; close expected 2Q 2027",
+   "date": "24 Dec",
+   "banks": ["Citi (XPLR)", "Evercore (XPLR conflicts committee)", "Moelis (XPLR OpCo)", "Barclays (Ares)", "Lazard (NextEra)"],
+   "src": {"t": "SEC 8-K exhibit: XPLR Infrastructure to be acquired by Ares", "u": "https://www.sec.gov/Archives/edgar/data/0001603145/000110465926140786/tm2632419d1_ex99-3.htm", "paywall": false}
+  },
+  {
    "name": "Trane to buy Baltimore Aircoil",
-   "parties": [
-    "Trane Technologies",
-    "Amsted Industries",
-    "Baltimore Aircoil Company"
-   ],
+   "parties": ["Trane Technologies", "Amsted Industries", "Baltimore Aircoil Company"],
    "value": "$6.75B ($6.23B net of tax benefits; 16.3x 2027E adj. EBITDA)",
    "status": "Signed; close expected late 2Q 2027",
    "date": "21 Dec",
-   "banks": [
-    "Morgan Stanley (Trane, exclusive financial)",
-    "Latham & Watkins (Trane, legal)",
-    "J.P. Morgan (Amsted and BAC, exclusive financial)",
-    "Raymond James (Amsted, ESOP matters)",
-    "Ropes & Gray (Amsted and BAC, legal)"
-   ],
-   "src": {
-    "t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)",
-    "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
-    "paywall": false
-   }
-  },
-  {
-   "name": "Capital One to buy Cars.com",
-   "parties": [
-    "Capital One",
-    "Cars.com"
-   ],
-   "value": "$17 per share cash, ~$993M equity value",
-   "status": "Signed; tender offer, close expected 1Q 2027",
-   "date": "21 Dec",
-   "banks": [
-    "Morgan Stanley (Capital One)",
-    "Wachtell Lipton (Capital One, legal)",
-    "Evercore (Cars.com)",
-    "Latham & Watkins (Cars.com, legal)"
-   ],
-   "src": {
-    "t": "Capital One 8-K: acquisition of Cars.com (press release)",
-    "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
-    "paywall": false
-   }
+   "banks": ["Morgan Stanley (Trane)", "J.P. Morgan (Amsted and BAC)", "Raymond James (Amsted, ESOP matters)"],
+   "src": {"t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)", "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm", "paywall": false}
   },
   {
    "name": "DuPont to buy Nelipak",
-   "parties": [
-    "DuPont",
-    "Nelipak",
-    "Kohlberg"
-   ],
+   "parties": ["DuPont", "Nelipak", "Kohlberg"],
    "value": "$1.625B cash (~15x 2026E adj. EBITDA)",
    "status": "Announced; close expected 2H 2027",
    "date": "21 Dec",
    "banks": [],
-   "src": {
-    "t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion",
-    "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
-    "paywall": false
-   }
+   "src": {"t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion", "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384", "paywall": false}
+  },
+  {
+   "name": "Capital One to buy Cars.com",
+   "parties": ["Capital One", "Cars.com"],
+   "value": "$17 per share cash, ~$993M equity value",
+   "status": "Signed; tender offer, close expected 1Q 2027",
+   "date": "21 Dec",
+   "banks": ["Morgan Stanley (Capital One)", "Evercore (Cars.com)"],
+   "src": {"t": "Capital One 8-K: acquisition of Cars.com (press release)", "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm", "paywall": false}
   }
  ],
  "calendar": [
-  {
-   "d": "Wed 30 Dec",
-   "e": "FOMC minutes from the 8-9 Dec meeting (released about three weeks after the decision), 2pm ET"
-  },
-  {
-   "d": "Fri 1 Jan",
-   "e": "New Year's Day, NYSE and US stock markets closed"
-  },
-  {
-   "d": "Tue 26 Jan",
-   "e": "FOMC meeting begins; decision Wed 27 Jan (tentative dates)"
-  }
+  {"d": "Wed 30 Dec", "e": "FOMC minutes from the 8-9 Dec meeting"},
+  {"d": "Fri 1 Jan", "e": "New Year's Day, NYSE and US stock markets closed"},
+  {"d": "Tue 26 Jan", "e": "FOMC meeting begins; decision Wed 27 Jan (tentative dates)"}
  ],
  "sowhat": {
-  "text": "A 5.04% 10-year and January hike bets keep financing costs high, though HY spreads near 355 bp show credit is still open. Strategic buyers such as Trane and DuPont keep paying full multiples for industrial assets while sponsors face dearer debt."
+  "text": "A 5.04% 10-year and hike bets keep financing costs high, though HY spreads near 353 bp show credit is still open. Infrastructure and power capital is active, with Ares paying a 100% premium for XPLR while strategics such as Trane and DuPont keep paying full multiples for industrial assets."
  },
- "pitch": "Markets were shut Friday, so the last session was Christmas Eve, when the S&P 500 rose about 0.7 percent to roughly 7,431 and the Dow closed at 50,539, helped by a six-month extension of the US-China trade truce. Oil was little changed at Thursday's close, with WTI at 81 and Brent at 91, and it held near 81 this morning despite weekend tanker attacks in Hormuz. The 10-year is at 5.04 percent and traders are still betting on Fed hikes in January. On M&A, Trane is buying Baltimore Aircoil for 6.75 billion with Morgan Stanley advising, and DuPont is buying Nelipak from Kohlberg for 1.6 billion.",
+ "pitch": "Stocks slipped on Monday, with the S&P 500 down about 0.2 percent to 7,419, as chip stocks fell on the AI export bill and the US struck Cuba. Natural gas was the big mover, down 13 percent to about 3 dollars on warm weather and record output. Oil is steady near 80 for WTI with Hormuz tanker attacks keeping a risk premium. The 10-year is at 5.04 percent and traders lean toward Fed hikes, with minutes out Wednesday. On M&A, Ares agreed to take XPLR Infrastructure private at 11 dollars a unit, and Trane is buying Baltimore Aircoil for 6.75 billion.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury yield end on Thu 24 Dec?",
-   "a": "5.04%, up 1 bp.",
-   "options": [
-    "About 4.85%",
-    "About 4.95%",
-    "About 5.04%",
-    "About 5.25%"
-   ],
-   "correct": 2
-  },
-  {
-   "q": "Why did the US-China trade truce matter for stocks on Christmas Eve?",
-   "a": "It was extended six months, through 10 July 2027, which eased geopolitical worries and helped lift all 11 S&P 500 sectors.",
-   "options": [
-    "It was cancelled, hitting chip stocks",
-    "It was extended six months, easing worries",
-    "It cut tariffs to zero",
-    "It raised the Fed funds rate"
-   ],
+   "q": "Where did Henry Hub natural gas futures settle on Mon 28 Dec?",
+   "a": "$2.99/MMBtu, down 13.3%.",
+   "options": ["About $2.50", "About $2.99", "About $3.44", "About $3.90"],
    "correct": 1
   },
   {
-   "q": "Who is paying $6.75B for Baltimore Aircoil, and who advised the buyer?",
-   "a": "Trane Technologies, advised by Morgan Stanley (Latham & Watkins legal).",
-   "options": [
-    "Capital One, advised by Evercore",
-    "DuPont, advised by Kohlberg",
-    "Trane Technologies, advised by Morgan Stanley",
-    "Amsted, advised by J.P. Morgan"
-   ],
-   "correct": 2
+   "q": "Why did natural gas futures fall sharply on Mon 28 Dec?",
+   "a": "Warmer weather forecasts cut heating demand while Lower 48 output hit a record.",
+   "options": ["A surprise Fed hike", "Warm forecasts and record output", "Tanker attacks in Hormuz", "A new LNG export ban"],
+   "correct": 1
+  },
+  {
+   "q": "Who agreed to take XPLR Infrastructure private, and who is Barclays advising?",
+   "a": "Ares, with Barclays as its exclusive financial adviser, at $11.00 per unit in cash.",
+   "options": ["Trane, advised by Morgan Stanley", "Ares, advised by Barclays", "Capital One, advised by Evercore", "DuPont, advised by Citi"],
+   "correct": 1
   }
  ],
  "chat": [
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI settled at $80.93 and Brent at $90.80 on Thursday, little changed in thin holiday trading. Tanker strikes in the Strait of Hormuz over the weekend kept a floor under prices, while a 0.8M barrel US crude build weighed. Oil in the $80s keeps energy cash flow assumptions in deal models steady.",
-   "tip": "Say you are watching whether Hormuz shipping attacks continue."
+   "a": "WTI settled at $79.89 and Brent at $90.15 on Monday, each down about 1% or less. Tanker attacks near Hormuz and stalled US-Iran talks hold up a risk premium, but Gulf exports have continued. Oil near $80 keeps energy cash flow assumptions in deal models steady.",
+   "tip": "Say you are watching whether Hormuz shipping attacks escalate."
+  },
+  {
+   "q": "Natural gas fell 13% in a day. What happened?",
+   "kind": "coffee",
+   "a": "Henry Hub settled at $2.99 on warmer forecasts through mid-January and record Lower 48 output. Storage is 6.6% above the five-year average, so the market has plenty of supply. Lower gas hurts producer cash flow but helps power and industrial users, and it matters for LNG and gas-fired power economics."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
@@ -261,18 +173,13 @@
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Trane agreed to buy Baltimore Aircoil from Amsted for $6.75B, about 16.3x 2027 EBITDA, with Morgan Stanley advising Trane and J.P. Morgan advising Amsted. Capital One is buying Cars.com for $17 a share, about $993M. DuPont is buying Nelipak from Kohlberg for $1.625B, a sponsor exit.",
+   "a": "Ares agreed to take XPLR Infrastructure private at $11.00 a unit, with Barclays advising Ares and Citi advising XPLR. Trane is buying Baltimore Aircoil for $6.75B, about 16.3x 2027 EBITDA, with Morgan Stanley advising Trane. DuPont is buying Nelipak from Kohlberg for $1.625B, a sponsor exit.",
    "tip": "Name the advisers to show you read the releases."
-  },
-  {
-   "q": "What happened in equities on Christmas Eve?",
-   "kind": "coffee",
-   "a": "The S&P 500 rose 0.71% to 7,431 and the Dow closed at 50,539 in an early close, with all 11 sectors up. The six-month extension of the US-China trade truce was the main lift. Tighter chip export controls are a risk to watch for AI names."
   },
   {
    "q": "How does a Fed hiking cycle affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.04%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 355 bp on 23 Dec, so credit is still open, though traders have been adding to bets on hikes in January and March. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25% and the 10-year at 5.04%, financing costs rise, so sponsors can pay less for the same returns or need more equity. HY spreads were 353 bp on 24 Dec, so credit is still open, though traders have been adding to bets on hikes in January and March. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -281,116 +188,35 @@
    "tip": "Mention that strategics can pay more than sponsors at today's rates."
   },
   {
-   "q": "How is Capital One structuring the Cars.com deal?",
-   "kind": "interview",
-   "a": "It is an all-cash deal at $17 per share, about $993M of equity value, done through a tender offer followed by a second-step merger. It needs a majority of shares tendered plus HSR and Canadian competition clearance, and is expected to close in the first quarter of 2027."
+   "q": "Why did chip stocks fall on Monday?",
+   "kind": "coffee",
+   "a": "Trump said he would not sign the AI chip export control bill, which becomes law without his signature, and investors worried China could retaliate. The S&P 500 fell 0.2% to 7,419 and the Nasdaq fell 0.4%. For deals, it adds uncertainty for tech and AI supply chain names."
   }
  ],
  "sources": [
-  {
-   "t": "Yahoo Finance: S&P 500 history",
-   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Nasdaq history",
-   "u": "https://finance.yahoo.com/quote/%5EIXIC/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Dow history",
-   "u": "https://finance.yahoo.com/quote/%5EDJI/history/",
-   "paywall": false
-  },
-  {
-   "t": "investingLive: US stocks close higher as the Santa Claus rally starts",
-   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
-   "paywall": false
-  },
-  {
-   "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
-   "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
-   "paywall": false
-  },
-  {
-   "t": "Federal Reserve: Open market operations",
-   "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
-   "paywall": false
-  },
-  {
-   "t": "Kitco/Reuters: Traders bet on further Fed rate hikes in 2027 (23 Dec)",
-   "u": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: WTI crude history",
-   "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Brent crude history",
-   "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Henry Hub gas history",
-   "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Dollar index history",
-   "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: EUR/USD history",
-   "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/",
-   "paywall": false
-  },
-  {
-   "t": "FRED: ICE BofA US High Yield OAS",
-   "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "paywall": false
-  },
-  {
-   "t": "FRED: ICE BofA US Corporate OAS",
-   "u": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-   "paywall": false
-  },
-  {
-   "t": "Trading Economics: WTI crude oil",
-   "u": "https://tradingeconomics.com/commodity/crude-oil",
-   "paywall": false
-  },
-  {
-   "t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
-   "paywall": false
-  },
-  {
-   "t": "Capital One 8-K: acquisition of Cars.com (press release)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
-   "paywall": false
-  },
-  {
-   "t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion",
-   "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
-   "paywall": false
-  },
-  {
-   "t": "Federal Reserve: FOMC meeting calendars",
-   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: VIX history",
-   "u": "https://finance.yahoo.com/quote/%5EVIX/history/",
-   "paywall": false
-  },
-  {
-   "t": "NYSE: Holidays and trading hours",
-   "u": "https://www.nyse.com/trade/hours-calendars",
-   "paywall": false
-  }
+  {"t": "Yahoo Finance: S&P 500 history", "u": "https://finance.yahoo.com/quote/%5EGSPC/history/", "paywall": false},
+  {"t": "Yahoo Finance: Nasdaq history", "u": "https://finance.yahoo.com/quote/%5EIXIC/history/", "paywall": false},
+  {"t": "Yahoo Finance: Dow history", "u": "https://finance.yahoo.com/quote/%5EDJI/history/", "paywall": false},
+  {"t": "Yahoo Finance: VIX history", "u": "https://finance.yahoo.com/quote/%5EVIX/history/", "paywall": false},
+  {"t": "Yahoo Finance: Stock market today, Mon 28 Dec", "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html", "paywall": false},
+  {"t": "AP via KRMG: How major US stock indexes fared Monday 12/28/2026", "u": "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/", "paywall": false},
+  {"t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)", "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv", "paywall": false},
+  {"t": "Federal Reserve: Open market operations", "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm", "paywall": false},
+  {"t": "Federal Reserve: FOMC meeting calendars", "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "paywall": false},
+  {"t": "Kitco/Reuters: Traders bet on further Fed rate hikes in 2027 (23 Dec)", "u": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027", "paywall": false},
+  {"t": "Yahoo Finance: WTI crude history", "u": "https://finance.yahoo.com/quote/CL%3DF/history/", "paywall": false},
+  {"t": "Yahoo Finance: Brent crude history", "u": "https://finance.yahoo.com/quote/BZ%3DF/history/", "paywall": false},
+  {"t": "Yahoo Finance: Henry Hub gas history", "u": "https://finance.yahoo.com/quote/NG%3DF/history/", "paywall": false},
+  {"t": "Yahoo Finance: Dollar index history", "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/", "paywall": false},
+  {"t": "Yahoo Finance: EUR/USD history", "u": "https://finance.yahoo.com/quote/EURUSD%3DX/history/", "paywall": false},
+  {"t": "FRED: ICE BofA US High Yield OAS", "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "paywall": false},
+  {"t": "FRED: ICE BofA US Corporate OAS", "u": "https://fred.stlouisfed.org/series/BAMLC0A0CM", "paywall": false},
+  {"t": "Trading Economics: US natural gas", "u": "https://tradingeconomics.com/commodity/natural-gas", "paywall": false},
+  {"t": "Trading Economics: WTI crude oil", "u": "https://tradingeconomics.com/commodity/crude-oil", "paywall": false},
+  {"t": "NYSE: Holidays and trading hours", "u": "https://www.nyse.com/trade/hours-calendars", "paywall": false},
+  {"t": "SEC 8-K exhibit: XPLR Infrastructure to be acquired by Ares", "u": "https://www.sec.gov/Archives/edgar/data/0001603145/000110465926140786/tm2632419d1_ex99-3.htm", "paywall": false},
+  {"t": "Trane Technologies 8-K: acquisition of Baltimore Aircoil (press release)", "u": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm", "paywall": false},
+  {"t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion", "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384", "paywall": false},
+  {"t": "Capital One 8-K: acquisition of Cars.com (press release)", "u": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm", "paywall": false}
  ]
 }
