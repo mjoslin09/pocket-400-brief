@@ -1,14 +1,14 @@
 {
- "date": "2026-12-29",
- "asof": "Markets as of the Tue 29 Dec close",
- "refreshed": "Wed 30 Dec, 6:45am CT",
+ "date": "2026-12-30",
+ "asof": "Markets as of the Wed 30 Dec close",
+ "refreshed": "Thu 31 Dec, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,393",
-   "change": "−0.3% on the day",
+   "value": "7,331",
+   "change": "−0.8% on the day",
    "dir": "down",
-   "note": "Nasdaq −0.6%, Dow −0.1% (50,456), VIX 15.6",
+   "note": "Nasdaq −0.8%, Dow −1.0% (49,963), VIX 16.8",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "5.07%",
-   "change": "+3 bp",
-   "dir": "up",
-   "note": "2-yr 4.85%; 2s10s +22 bp",
+   "value": "5.06%",
+   "change": "−1 bp",
+   "dir": "down",
+   "note": "2-yr 4.83%; 2s10s +23 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan: ~82% odds of a hike",
+   "change": "Next FOMC 26–27 Jan: ~85% odds of a hike",
    "dir": "flat",
    "note": "Raised 25 bp on 10 Dec",
    "src": {
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$78.93",
-   "change": "−$0.96 (−1.2%)",
+   "value": "$76.36",
+   "change": "−$2.57 (−3.3%)",
    "dir": "down",
-   "note": "Feb futures; Hormuz tanker attacks keep a risk premium",
+   "note": "Feb futures; big US crude stock build, fifth straight drop",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$89.37",
-   "change": "−$0.78 (−0.9%)",
+   "value": "$87.03",
+   "change": "−$2.34 (−2.6%)",
    "dir": "down",
-   "note": "Feb futures; WTI–Brent spread $10",
+   "note": "Feb futures; WTI–Brent spread $11",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$3.08/MMBtu",
-   "change": "+$0.09 (+3.1%)",
-   "dir": "up",
-   "note": "Feb futures; small bounce after a 13% drop, warm forecasts and record output cap it",
+   "value": "$2.75/MMBtu",
+   "change": "−$0.33 (−10.8%)",
+   "dir": "down",
+   "note": "Feb futures; extends slide on warm January forecasts and high output",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "106.8",
-   "change": "+0.4% on the day",
+   "value": "107.0",
+   "change": "+0.2% on the day",
    "dir": "up",
-   "note": "EUR/USD 1.068",
+   "note": "EUR/USD 1.063",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "352 / 96 bp",
+   "value": "351 / 96 bp",
    "change": "−1 / 0 bp",
    "dir": "down",
-   "asof": "2026-12-28",
-   "note": "Latest FRED reading is Mon 28 Dec; change is vs Thu 24 Dec; tight by history",
+   "asof": "2026-12-29",
+   "note": "Latest FRED reading is Tue 29 Dec; change vs Mon 28 Dec; tight by history",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,53 +103,34 @@
  ],
  "drivers": [
   {
-   "title": "Big tech and chips drag stocks lower",
-   "text": "The S&P 500 fell 0.3% to 7,393 and the Nasdaq fell 0.6%, with memory chip names hit by worries about Chinese competition and US export limits. The S&P 500's 50-day average also dropped below its 200-day average for the first time since April 2025.",
+   "title": "Hawkish Fed minutes hit stocks",
+   "text": "Minutes of the 8-9 Dec meeting showed almost all officials expect more hikes, and a couple saw merit in 50 bp. The S&P 500 fell 0.8% to 7,331, its third straight decline, and the Dow lost 0.98%.",
    "src": {
-    "t": "StockTitan: Stock market today, 29 Dec 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "t": "Yahoo Finance: Fed minutes showed continued hawkishness",
+    "u": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html",
     "paywall": false
    }
   },
   {
-   "title": "Weak 7-yr auction lifts 10-yr to 5.07%",
-   "text": "A $44B seven-year sale at 4.985% drew the weakest demand for that maturity since December 2021, and the 10-year touched 5.10% during the day. Futures price about an 82% chance of another Fed hike in January, with the December FOMC minutes due Wednesday.",
+   "title": "Oil slides on a US inventory build",
+   "text": "WTI settled at $76.36 and Brent at $87.03 after the EIA reported a 5 million barrel jump in US crude stocks, the largest in months. Hormuz and Iran risks are still in the background but did not offset the supply signal.",
    "src": {
-    "t": "StockTitan: Stock market today, 29 Dec 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "t": "Investing.com: Oil falls as US stockpile build offsets Hormuz risks",
+    "u": "https://investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
     "paywall": false
    }
   },
   {
-   "title": "Oil slips as Hormuz risk stays in focus",
-   "text": "WTI settled at $78.93 and Brent at $89.37, with oil giving back an overnight gain even after attacks on two tankers near Oman. Supply risk is holding prices up while flows through the strait continue.",
+   "title": "Rates stay high as AI trade wobbles",
+   "text": "The 10-year closed at 5.06% after touching 5.08%, and the dollar hit a 22-month high in the morning. Nvidia and Meta fell about 2% midday while cybersecurity names rallied on AI hacking fears, and the S&P 500 flashed a death cross.",
    "src": {
-    "t": "StockTitan: Stock market today, 29 Dec 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+    "t": "Yahoo Finance: Stock market today, Wed 30 Dec 2026",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
     "paywall": false
    }
   }
  ],
  "deals": [
-  {
-   "name": "NGL exits crude logistics",
-   "parties": [
-    "NGL Energy Partners"
-   ],
-   "value": "About $500M combined proceeds from four sales, incl. Grand Mesa Pipeline",
-   "status": "Signed; Grand Mesa sale expected to close on announcement",
-   "date": "29 Dec",
-   "banks": [
-    "Wells Fargo (lead financial adviser)",
-    "Intrepid Partners",
-    "Baymont Advisors"
-   ],
-   "src": {
-    "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
-    "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
-    "paywall": false
-   }
-  },
   {
    "name": "Ares to take XPLR Infrastructure private",
    "parties": [
@@ -210,12 +191,31 @@
     "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
     "paywall": false
    }
+  },
+  {
+   "name": "NGL exits crude logistics",
+   "parties": [
+    "NGL Energy Partners"
+   ],
+   "value": "About $500M combined proceeds from four sales, incl. Grand Mesa Pipeline",
+   "status": "Signed; Grand Mesa sale expected to close on announcement",
+   "date": "Late Dec",
+   "banks": [
+    "Wells Fargo (NGL, lead financial adviser)",
+    "Intrepid Partners (NGL)",
+    "Baymont Advisors (NGL)"
+   ],
+   "src": {
+    "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
+    "paywall": false
+   }
   }
  ],
  "calendar": [
   {
-   "d": "Wed 30 Dec",
-   "e": "FOMC minutes from the 8-9 Dec meeting, 2pm ET"
+   "d": "Thu 31 Dec",
+   "e": "Last trading day of 2026; US stock markets open"
   },
   {
    "d": "Fri 1 Jan",
@@ -227,7 +227,7 @@
   },
   {
    "d": "Mon 4 Jan",
-   "e": "US stock markets reopen"
+   "e": "US stock markets reopen; IonQ joins S&P MidCap 400"
   },
   {
    "d": "Tue 26 Jan",
@@ -235,72 +235,72 @@
   }
  ],
  "sowhat": {
-  "text": "A 5.07% 10-year, a soft Treasury auction and hike odds near 82% keep financing costs high, though HY spreads near 352 bp show credit is still open. Strategics and infrastructure investors keep writing big checks, such as Ares for XPLR and Trane for Baltimore Aircoil, while NGL's asset sales show energy companies pruning to pay down debt."
+  "text": "A 5.06% 10-year, a Fed that looks set to keep hiking and ~85% January hike odds keep financing costs high, though HY spreads near 351 bp show credit is still open. Strategics and infrastructure investors are still writing large checks, such as Ares for XPLR and Trane for Baltimore Aircoil."
  },
- "pitch": "Stocks slipped again on Tuesday, with the S&P 500 down about 0.3 percent to 7,393 as big tech and chip names fell. The bigger story for deals is rates: a weak seven-year auction pushed the 10-year to 5.07 percent, and futures show roughly an 82 percent chance the Fed hikes again in January, with minutes out Wednesday. Oil eased, with WTI near 79 and Brent near 89, and Hormuz tanker attacks keep a risk premium. On M&A, Ares agreed to take XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and NGL sold about 500 million of crude logistics assets to focus on water.",
+ "pitch": "Stocks fell for a third day on Wednesday, with the S&P 500 down about 0.8 percent to 7,331, after Fed minutes showed almost every official expects more rate hikes. The 10-year sits at 5.06 percent and futures price roughly an 85 percent chance of a January hike. Oil dropped about 3 percent, with WTI near 76 and Brent near 87, after a big jump in US crude inventories. On M&A, Ares agreed to take XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and DuPont is buying Nelipak for 1.6 billion. High rates favor cash-rich strategics over leveraged buyers.",
  "quiz": [
   {
-   "q": "Where did the 10-year Treasury yield close on Tue 29 Dec?",
-   "a": "5.07%, up 3 bp.",
+   "q": "Where did the S&P 500 close on Wed 30 Dec?",
+   "a": "7,331, down 0.8%.",
    "options": [
-    "About 4.85%",
-    "About 4.95%",
-    "About 5.07%",
-    "About 5.25%"
+    "About 7,230",
+    "About 7,331",
+    "About 7,393",
+    "About 7,450"
    ],
-   "correct": 2
+   "correct": 1
   },
   {
-   "q": "Why did Treasury yields rise on Tue 29 Dec?",
-   "a": "A weak $44B seven-year auction and about 82% odds of a January Fed hike pushed yields up.",
+   "q": "Why did oil fall on Wed 30 Dec?",
+   "a": "The EIA reported a 5 million barrel build in US crude stocks, far above expectations, adding to supply surplus worries.",
    "options": [
-    "A weak seven-year note auction and hike expectations",
-    "Attacks on tankers near Hormuz",
+    "A large US crude inventory build",
     "A Fed rate cut",
-    "A surge in natural gas prices"
+    "A Hormuz reopening deal",
+    "A weaker dollar"
    ],
    "correct": 0
   },
   {
-   "q": "Who is Trane's exclusive financial adviser on the Baltimore Aircoil deal?",
-   "a": "Morgan Stanley advises Trane; J.P. Morgan advises Amsted and BAC.",
+   "q": "Who is Barclays advising in the XPLR deal?",
+   "a": "Barclays is exclusive financial adviser to Ares, the buyer.",
    "options": [
-    "Barclays",
-    "Morgan Stanley",
-    "Evercore",
-    "Citi"
+    "XPLR Infrastructure",
+    "NextEra Energy",
+    "Ares",
+    "XPLR conflicts committee"
    ],
-   "correct": 1
+   "correct": 2
   }
  ],
  "chat": [
   {
    "q": "What's your read on rates right now?",
    "kind": "coffee",
-   "a": "The 10-year closed at 5.07%, up 3 bp, after a weak $44B seven-year auction with the weakest demand since December 2021. Futures show about an 82% chance of a January hike, and the Fed funds range is 4.00–4.25%. Higher financing costs favor cash-rich strategics over leveraged buyers.",
-   "tip": "Mention the December FOMC minutes on Wednesday as the next catalyst."
+   "a": "The 10-year closed at 5.06% and the Fed funds range is 4.00–4.25% after a 25 bp hike on 10 Dec. The minutes showed almost all officials expect more hikes, and futures show about 85% odds of one in January. Higher financing costs favor cash-rich strategics over leveraged buyers.",
+   "tip": "Mention the 26–27 Jan FOMC as the next catalyst."
   },
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI settled at $78.93 and Brent at $89.37, each down about 1%. Tanker attacks near Hormuz keep a risk premium while flows continue. Oil near $80 keeps cash flow assumptions in energy deal models steady."
+   "a": "WTI settled at $76.36 and Brent at $87.03, down about 3% each on a 5 million barrel US crude build. Hormuz risk is still there, but supply signals won the day. Lower prices ease cost pressure for refiners and industrials but squeeze upstream cash flows in energy deal models."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.07%, a 50 bp rise would take it to about 5.6%. Terminal value is the most exposed.",
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.06%, a 50 bp rise would take it to about 5.6%. Terminal value is the most exposed.",
    "tip": "Walk through WACC first, then terminal value."
   },
   {
    "q": "What deals are you following?",
    "kind": "coffee",
-   "a": "Ares agreed to take XPLR Infrastructure private at $11.00 a unit, with Barclays advising Ares and Citi advising XPLR. Trane is buying Baltimore Aircoil for $6.75B, about 16.3x 2027 EBITDA, with Morgan Stanley advising Trane. NGL sold about $500M of crude logistics assets to become a pure-play water business.",
+   "a": "Ares agreed to take XPLR Infrastructure private at $11.00 a unit, with Barclays advising Ares and Citi advising XPLR. Trane is buying Baltimore Aircoil for $6.75B, about 16.3x 2027 EBITDA, with Morgan Stanley advising Trane. DuPont is buying Nelipak for $1.625B in cash.",
    "tip": "Name the advisers to show you read the releases."
   },
   {
    "q": "How do hike odds affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.07% and about 82% odds of a January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 352 bp on 28 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.06% and about 85% odds of a January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 351 bp on 29 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -309,9 +309,9 @@
    "tip": "Say strategics can pay more than sponsors at today's rates."
   },
   {
-   "q": "Why did chip stocks fall on Tuesday?",
+   "q": "What did the Fed minutes say?",
    "kind": "coffee",
-   "a": "Memory chip names fell on worries about competition from China's CXMT and US limits on chip exports to China. The S&P 500 fell 0.3% to 7,393 and the Nasdaq fell 0.6%. For deals, it adds uncertainty for tech and AI supply chain names."
+   "a": "All participants backed the 25 bp hike on 10 Dec, a couple saw merit in 50 bp, and almost all expect further increases. The S&P 500 fell 0.8% to 7,331 and the 10-year closed at 5.06%. For deals, it points to higher financing costs persisting into 2027."
   }
  ],
  "sources": [
@@ -336,13 +336,13 @@
    "paywall": false
   },
   {
-   "t": "AP via KRMG: How major US stock indexes fared Tuesday 12/29/2026",
-   "u": "https://krmg.com/2026/12/29/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
+   "t": "Yahoo Finance: Stock market today, Wed 30 Dec 2026",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
    "paywall": false
   },
   {
-   "t": "StockTitan: Stock market today, 29 Dec 2026",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "t": "Yahoo Finance: Fed minutes showed continued hawkishness",
+   "u": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html",
    "paywall": false
   },
   {
@@ -376,8 +376,18 @@
    "paywall": false
   },
   {
+   "t": "Investing.com: Oil falls as US stockpile build offsets Hormuz risks",
+   "u": "https://investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
+   "paywall": false
+  },
+  {
    "t": "Yahoo Finance: Henry Hub gas history",
    "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
+   "paywall": false
+  },
+  {
+   "t": "StockAnalysis: Warmer January forecasts send US natural gas futures down 13%",
+   "u": "https://stockanalysis.com/news/natural-gas-futures-plunge-warm-january-forecasts/",
    "paywall": false
   },
   {
@@ -401,26 +411,6 @@
    "paywall": false
   },
   {
-   "t": "Trading Economics: WTI crude oil",
-   "u": "https://tradingeconomics.com/commodity/crude-oil",
-   "paywall": false
-  },
-  {
-   "t": "Trading Economics: Brent crude oil",
-   "u": "https://tradingeconomics.com/commodity/brent-crude-oil",
-   "paywall": false
-  },
-  {
-   "t": "Trading Economics: US natural gas",
-   "u": "https://tradingeconomics.com/commodity/natural-gas",
-   "paywall": false
-  },
-  {
-   "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
-   "paywall": false
-  },
-  {
    "t": "SEC 8-K exhibit: XPLR Infrastructure to be acquired by Ares",
    "u": "https://www.sec.gov/Archives/edgar/data/0001603145/000110465926140786/tm2632419d1_ex99-3.htm",
    "paywall": false
@@ -433,6 +423,11 @@
   {
    "t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion",
    "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
+   "paywall": false
+  },
+  {
+   "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
    "paywall": false
   }
  ]
