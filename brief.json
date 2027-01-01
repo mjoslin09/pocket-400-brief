@@ -1,14 +1,14 @@
 {
- "date": "2026-12-30",
- "asof": "Markets as of the Wed 30 Dec close",
- "refreshed": "Thu 31 Dec, 6:45am CT",
+ "date": "2026-12-31",
+ "asof": "Markets as of the Thu 31 Dec close",
+ "refreshed": "Fri 1 Jan, 6:45am CT",
  "numbers": [
   {
    "label": "S&P 500",
-   "value": "7,331",
-   "change": "−0.8% on the day",
+   "value": "7,266",
+   "change": "−0.9% on the day",
    "dir": "down",
-   "note": "Nasdaq −0.8%, Dow −1.0% (49,963), VIX 16.8",
+   "note": "Nasdaq −1.0%, Dow −0.9% (49,521), VIX 17.7; fourth straight decline",
    "src": {
     "t": "Yahoo Finance: S&P 500 history",
     "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
@@ -17,10 +17,10 @@
   },
   {
    "label": "10-yr Treasury",
-   "value": "5.06%",
-   "change": "−1 bp",
-   "dir": "down",
-   "note": "2-yr 4.83%; 2s10s +23 bp",
+   "value": "5.21%",
+   "change": "+15 bp",
+   "dir": "up",
+   "note": "2-yr 4.98%; 2s10s +23 bp",
    "src": {
     "t": "U.S. Treasury: Daily Par Yield Curve Rates (CSV, Dec 2026)",
     "u": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
@@ -30,7 +30,7 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 26–27 Jan: ~85% odds of a hike",
+   "change": "Next FOMC 27 Jan: ~90% odds of a hike",
    "dir": "flat",
    "note": "Raised 25 bp on 10 Dec",
    "src": {
@@ -41,10 +41,10 @@
   },
   {
    "label": "WTI crude",
-   "value": "$76.36",
-   "change": "−$2.57 (−3.3%)",
-   "dir": "down",
-   "note": "Feb futures; big US crude stock build, fifth straight drop",
+   "value": "$80.87",
+   "change": "+$4.51 (+5.9%)",
+   "dir": "up",
+   "note": "Feb futures; jumps on report US weighs new Iran strikes",
    "src": {
     "t": "Yahoo Finance: WTI crude history",
     "u": "https://finance.yahoo.com/quote/CL%3DF/history/",
@@ -53,10 +53,10 @@
   },
   {
    "label": "Brent crude",
-   "value": "$87.03",
-   "change": "−$2.34 (−2.6%)",
-   "dir": "down",
-   "note": "Feb futures; WTI–Brent spread $11",
+   "value": "$90.33",
+   "change": "+~7% (CNBC)",
+   "dir": "up",
+   "note": "WTI–Brent spread $9; contract rolled at year-end",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -65,10 +65,10 @@
   },
   {
    "label": "Henry Hub gas",
-   "value": "$2.75/MMBtu",
-   "change": "−$0.33 (−10.8%)",
+   "value": "$2.69/MMBtu",
+   "change": "−$0.06 (−2.2%)",
    "dir": "down",
-   "note": "Feb futures; extends slide on warm January forecasts and high output",
+   "note": "Feb futures; extends slide from the $3.44 of 24 Dec",
    "src": {
     "t": "Yahoo Finance: Henry Hub gas history",
     "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
@@ -77,10 +77,10 @@
   },
   {
    "label": "Dollar index",
-   "value": "107.0",
-   "change": "+0.2% on the day",
+   "value": "107.4",
+   "change": "+0.4% on the day",
    "dir": "up",
-   "note": "EUR/USD 1.063",
+   "note": "EUR/USD 1.060",
    "src": {
     "t": "Yahoo Finance: Dollar index history",
     "u": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
@@ -89,11 +89,11 @@
   },
   {
    "label": "HY / IG spreads",
-   "value": "351 / 96 bp",
-   "change": "−1 / 0 bp",
-   "dir": "down",
-   "asof": "2026-12-29",
-   "note": "Latest FRED reading is Tue 29 Dec; change vs Mon 28 Dec; tight by history",
+   "value": "356 / 96 bp",
+   "change": "+5 / 0 bp",
+   "dir": "up",
+   "asof": "2026-12-30",
+   "note": "Latest FRED reading is Wed 30 Dec; change vs Tue 29 Dec; tight by history",
    "src": {
     "t": "FRED: ICE BofA US High Yield OAS",
     "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -103,29 +103,29 @@
  ],
  "drivers": [
   {
-   "title": "Hawkish Fed minutes hit stocks",
-   "text": "Minutes of the 8-9 Dec meeting showed almost all officials expect more hikes, and a couple saw merit in 50 bp. The S&P 500 fell 0.8% to 7,331, its third straight decline, and the Dow lost 0.98%.",
+   "title": "Oil jumps on Iran strike report",
+   "text": "WTI settled at $80.87, up 5.9%, and Brent at $90.33 after the New York Times reported the administration is weighing a return to major strikes on Iran. CNBC could not confirm the report, and thin holiday trading amplified the move.",
    "src": {
-    "t": "Yahoo Finance: Fed minutes showed continued hawkishness",
-    "u": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html",
+    "t": "CNBC: 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
     "paywall": false
    }
   },
   {
-   "title": "Oil slides on a US inventory build",
-   "text": "WTI settled at $76.36 and Brent at $87.03 after the EIA reported a 5 million barrel jump in US crude stocks, the largest in months. Hormuz and Iran risks are still in the background but did not offset the supply signal.",
+   "title": "10-year ends 2026 at 5.21%",
+   "text": "The 10-year rose 15 bp to 5.21% and the 2-year to 4.98%, the first year-end close above 5% for the 10-year since 2001. Inflation, heavy government borrowing and AI infrastructure demand for capital are cited as long-end pressures.",
    "src": {
-    "t": "Investing.com: Oil falls as US stockpile build offsets Hormuz risks",
-    "u": "https://investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
+    "t": "CNBC: 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
     "paywall": false
    }
   },
   {
-   "title": "Rates stay high as AI trade wobbles",
-   "text": "The 10-year closed at 5.06% after touching 5.08%, and the dollar hit a 22-month high in the morning. Nvidia and Meta fell about 2% midday while cybersecurity names rallied on AI hacking fears, and the S&P 500 flashed a death cross.",
+   "title": "Stocks slide into year-end",
+   "text": "The S&P 500 fell 0.9% to 7,266, its fourth straight daily decline, and the Nasdaq lost 1.0%. Higher yields and an oil spike weighed on equities in a thin session.",
    "src": {
-    "t": "Yahoo Finance: Stock market today, Wed 30 Dec 2026",
-    "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+    "t": "Yahoo Finance: S&P 500 history",
+    "u": "https://finance.yahoo.com/quote/%5EGSPC/history/",
     "paywall": false
    }
   }
@@ -214,52 +214,48 @@
  ],
  "calendar": [
   {
-   "d": "Thu 31 Dec",
-   "e": "Last trading day of 2026; US stock markets open"
-  },
-  {
    "d": "Fri 1 Jan",
-   "e": "New Year's Day, NYSE and US stock markets closed"
-  },
-  {
-   "d": "Fri 1 Jan",
-   "e": "US bill limiting AI chip sales to China due to become law"
+   "e": "New Year's Day, US stock markets closed"
   },
   {
    "d": "Mon 4 Jan",
-   "e": "US stock markets reopen; IonQ joins S&P MidCap 400"
+   "e": "US stock markets reopen; oil and Iran headlines in focus"
   },
   {
-   "d": "Tue 26 Jan",
-   "e": "FOMC meeting begins; decision Wed 27 Jan (tentative dates)"
+   "d": "Fri 8 Jan",
+   "e": "December jobs report, 8:30am ET"
+  },
+  {
+   "d": "Wed 27 Jan",
+   "e": "FOMC decision (meeting 26–27 Jan); futures price a hike"
   }
  ],
  "sowhat": {
-  "text": "A 5.06% 10-year, a Fed that looks set to keep hiking and ~85% January hike odds keep financing costs high, though HY spreads near 351 bp show credit is still open. Strategics and infrastructure investors are still writing large checks, such as Ares for XPLR and Trane for Baltimore Aircoil."
+  "text": "A 5.21% 10-year and roughly 90% odds of a January hike keep financing costs high, though HY spreads near 356 bp show credit is still open. Strategics and infrastructure investors are still writing large checks, such as Ares for XPLR and Trane for Baltimore Aircoil, while an oil spike adds uncertainty to energy valuations."
  },
- "pitch": "Stocks fell for a third day on Wednesday, with the S&P 500 down about 0.8 percent to 7,331, after Fed minutes showed almost every official expects more rate hikes. The 10-year sits at 5.06 percent and futures price roughly an 85 percent chance of a January hike. Oil dropped about 3 percent, with WTI near 76 and Brent near 87, after a big jump in US crude inventories. On M&A, Ares agreed to take XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and DuPont is buying Nelipak for 1.6 billion. High rates favor cash-rich strategics over leveraged buyers.",
+ "pitch": "Stocks ended 2026 on a down note. The S&P 500 fell about 0.9 percent to 7,266, its fourth straight decline. The 10-year jumped 15 basis points to 5.21 percent, its first year-end close above 5 percent since 2001, and futures price roughly a 90 percent chance of a Fed hike in January. Oil spiked almost 6 percent, with WTI at 81 and Brent at 90, on a report that the US is weighing new strikes on Iran. On M&A, Ares is taking XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and DuPont is buying Nelipak for 1.6 billion. With rates this high, cash-rich strategics have the edge over leveraged buyers.",
  "quiz": [
   {
-   "q": "Where did the S&P 500 close on Wed 30 Dec?",
-   "a": "7,331, down 0.8%.",
+   "q": "Where did the 10-year Treasury close on Thu 31 Dec?",
+   "a": "5.21%, up 15 bp.",
    "options": [
-    "About 7,230",
-    "About 7,331",
-    "About 7,393",
-    "About 7,450"
+    "About 4.9%",
+    "About 5.0%",
+    "About 5.2%",
+    "About 5.5%"
    ],
-   "correct": 1
+   "correct": 2
   },
   {
-   "q": "Why did oil fall on Wed 30 Dec?",
-   "a": "The EIA reported a 5 million barrel build in US crude stocks, far above expectations, adding to supply surplus worries.",
+   "q": "Why did oil jump on Thu 31 Dec?",
+   "a": "A New York Times report said the administration is weighing a return to major strikes on Iran, which lifted WTI 5.9% to $80.87.",
    "options": [
-    "A large US crude inventory build",
+    "A large US crude inventory draw",
+    "A report the US is weighing new Iran strikes",
     "A Fed rate cut",
-    "A Hormuz reopening deal",
     "A weaker dollar"
    ],
-   "correct": 0
+   "correct": 1
   },
   {
    "q": "Who is Barclays advising in the XPLR deal?",
@@ -277,18 +273,18 @@
   {
    "q": "What's your read on rates right now?",
    "kind": "coffee",
-   "a": "The 10-year closed at 5.06% and the Fed funds range is 4.00–4.25% after a 25 bp hike on 10 Dec. The minutes showed almost all officials expect more hikes, and futures show about 85% odds of one in January. Higher financing costs favor cash-rich strategics over leveraged buyers.",
-   "tip": "Mention the 26–27 Jan FOMC as the next catalyst."
+   "a": "The 10-year closed 2026 at 5.21%, up 15 bp on the day, and the Fed funds range is 4.00–4.25% after a 25 bp hike on 10 Dec. Futures show about 90% odds of another hike on 27 Jan. Higher financing costs favor cash-rich strategics over leveraged buyers.",
+   "tip": "Mention the 27 Jan FOMC as the next catalyst."
   },
   {
    "q": "What's your read on oil this week?",
    "kind": "coffee",
-   "a": "WTI settled at $76.36 and Brent at $87.03, down about 3% each on a 5 million barrel US crude build. Hormuz risk is still there, but supply signals won the day. Lower prices ease cost pressure for refiners and industrials but squeeze upstream cash flows in energy deal models."
+   "a": "WTI settled at $80.87, up 5.9%, and Brent at $90.33 after a report that the US is weighing new strikes on Iran. The report was unconfirmed and trading was thin, so the move is headline driven. Higher oil helps upstream cash flows in energy deal models but raises costs for industrials."
   },
   {
    "q": "If the 10-year rose 50 bp, what happens to a DCF?",
    "kind": "interview",
-   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.06%, a 50 bp rise would take it to about 5.6%. Terminal value is the most exposed.",
+   "a": "A higher risk-free rate raises the cost of equity and WACC, which lowers present value, and long-duration cash flows suffer most. With the 10-year at 5.21%, a 50 bp rise would take it to about 5.7%. Terminal value is the most exposed.",
    "tip": "Walk through WACC first, then terminal value."
   },
   {
@@ -300,7 +296,7 @@
   {
    "q": "How do hike odds affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.06% and about 85% odds of a January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 351 bp on 29 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.21% and about 90% odds of a January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 356 bp on 30 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -309,9 +305,9 @@
    "tip": "Say strategics can pay more than sponsors at today's rates."
   },
   {
-   "q": "What did the Fed minutes say?",
+   "q": "How did the year end for stocks?",
    "kind": "coffee",
-   "a": "All participants backed the 25 bp hike on 10 Dec, a couple saw merit in 50 bp, and almost all expect further increases. The S&P 500 fell 0.8% to 7,331 and the 10-year closed at 5.06%. For deals, it points to higher financing costs persisting into 2027."
+   "a": "The S&P 500 fell 0.9% to 7,266 on 31 Dec, its fourth straight decline, as the 10-year jumped to 5.21% and oil spiked. Higher yields raise discount rates and hurt valuations. For deals, it points to financing costs staying high into 2027."
   }
  ],
  "sources": [
@@ -336,13 +332,8 @@
    "paywall": false
   },
   {
-   "t": "Yahoo Finance: Stock market today, Wed 30 Dec 2026",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "paywall": false
-  },
-  {
-   "t": "Yahoo Finance: Fed minutes showed continued hawkishness",
-   "u": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html",
+   "t": "CNBC: 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+   "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
    "paywall": false
   },
   {
@@ -356,13 +347,13 @@
    "paywall": false
   },
   {
-   "t": "Federal Reserve: FOMC meeting calendars",
-   "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "t": "Investing.com: Fed rate monitor",
+   "u": "https://www.investing.com/central-banks/fed-rate-monitor",
    "paywall": false
   },
   {
-   "t": "NYSE: Holidays and trading hours",
-   "u": "https://www.nyse.com/trade/hours-calendars",
+   "t": "BLS: Employment Situation release schedule",
+   "u": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "paywall": false
   },
   {
@@ -376,18 +367,8 @@
    "paywall": false
   },
   {
-   "t": "Investing.com: Oil falls as US stockpile build offsets Hormuz risks",
-   "u": "https://investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
-   "paywall": false
-  },
-  {
    "t": "Yahoo Finance: Henry Hub gas history",
    "u": "https://finance.yahoo.com/quote/NG%3DF/history/",
-   "paywall": false
-  },
-  {
-   "t": "StockAnalysis: Warmer January forecasts send US natural gas futures down 13%",
-   "u": "https://stockanalysis.com/news/natural-gas-futures-plunge-warm-january-forecasts/",
    "paywall": false
   },
   {
