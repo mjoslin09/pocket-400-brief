@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "asof": "Markets as of the Thu 31 Dec close",
- "refreshed": "Fri 1 Jan, 6:45am CT",
+ "refreshed": "Sat 2 Jan, 6:35am CT",
  "numbers": [
   {
    "label": "S&P 500",
@@ -30,12 +30,12 @@
   {
    "label": "Fed funds",
    "value": "4.00–4.25%",
-   "change": "Next FOMC 27 Jan: ~90% odds of a hike",
+   "change": "Next FOMC 27 Jan: another hike widely expected",
    "dir": "flat",
-   "note": "Raised 25 bp on 10 Dec",
+   "note": "Raised 25 bp on 9 Dec (12-0 vote)",
    "src": {
-    "t": "Federal Reserve: Open market operations",
-    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "t": "Federal Reserve: FOMC statement, 9 Dec 2026",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "paywall": false
    }
   },
@@ -54,9 +54,9 @@
   {
    "label": "Brent crude",
    "value": "$90.33",
-   "change": "+~7% (CNBC)",
+   "change": "+$3.30 (+3.8%) on Yahoo; CNBC says +7%",
    "dir": "up",
-   "note": "WTI–Brent spread $9; contract rolled at year-end",
+   "note": "WTI–Brent spread $9; sources differ on the change, likely year-end contract roll",
    "src": {
     "t": "Yahoo Finance: Brent crude history",
     "u": "https://finance.yahoo.com/quote/BZ%3DF/history/",
@@ -66,7 +66,7 @@
   {
    "label": "Henry Hub gas",
    "value": "$2.69/MMBtu",
-   "change": "−$0.06 (−2.2%)",
+   "change": "−$0.06 (−2.1%)",
    "dir": "down",
    "note": "Feb futures; extends slide from the $3.44 of 24 Dec",
    "src": {
@@ -191,49 +191,34 @@
     "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
     "paywall": false
    }
-  },
-  {
-   "name": "NGL exits crude logistics",
-   "parties": [
-    "NGL Energy Partners"
-   ],
-   "value": "About $500M combined proceeds from four sales, incl. Grand Mesa Pipeline",
-   "status": "Signed; Grand Mesa sale expected to close on announcement",
-   "date": "Late Dec",
-   "banks": [
-    "Wells Fargo (NGL, lead financial adviser)",
-    "Intrepid Partners (NGL)",
-    "Baymont Advisors (NGL)"
-   ],
-   "src": {
-    "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
-    "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
-    "paywall": false
-   }
   }
  ],
  "calendar": [
   {
-   "d": "Fri 1 Jan",
-   "e": "New Year's Day, US stock markets closed"
+   "d": "Mon 4 Jan",
+   "e": "US stock markets reopen after New Year's Day; oil and Iran headlines in focus"
   },
   {
-   "d": "Mon 4 Jan",
-   "e": "US stock markets reopen; oil and Iran headlines in focus"
+   "d": "Tue 5 Jan",
+   "e": "November JOLTS job openings, 10am ET"
   },
   {
    "d": "Fri 8 Jan",
-   "e": "December jobs report, 8:30am ET"
+   "e": "December jobs report, 8:30am ET (consensus about +67,000, unemployment 4.1%)"
+  },
+  {
+   "d": "Wed 13 Jan",
+   "e": "December CPI, 8:30am ET"
   },
   {
    "d": "Wed 27 Jan",
-   "e": "FOMC decision (meeting 26–27 Jan); futures price a hike"
+   "e": "FOMC decision, 2pm ET (meeting 26–27 Jan); another hike widely expected"
   }
  ],
  "sowhat": {
-  "text": "A 5.21% 10-year and roughly 90% odds of a January hike keep financing costs high, though HY spreads near 356 bp show credit is still open. Strategics and infrastructure investors are still writing large checks, such as Ares for XPLR and Trane for Baltimore Aircoil, while an oil spike adds uncertainty to energy valuations."
+  "text": "A 5.21% 10-year and a widely expected January hike keep financing costs high, though HY spreads near 356 bp show credit is still open. Strategics and infrastructure investors are still writing large checks, such as Ares for XPLR and Trane for Baltimore Aircoil, while an oil spike adds uncertainty to energy valuations."
  },
- "pitch": "Stocks ended 2026 on a down note. The S&P 500 fell about 0.9 percent to 7,266, its fourth straight decline. The 10-year jumped 15 basis points to 5.21 percent, its first year-end close above 5 percent since 2001, and futures price roughly a 90 percent chance of a Fed hike in January. Oil spiked almost 6 percent, with WTI at 81 and Brent at 90, on a report that the US is weighing new strikes on Iran. On M&A, Ares is taking XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and DuPont is buying Nelipak for 1.6 billion. With rates this high, cash-rich strategics have the edge over leveraged buyers.",
+ "pitch": "Stocks ended 2026 on a down note. The S&P 500 fell about 0.9 percent to 7,266, its fourth straight decline. The 10-year jumped 15 basis points to 5.21 percent, its first year-end close above 5 percent since 2001, and investors expect another Fed hike in January. Oil spiked almost 6 percent, with WTI at 81 and Brent at 90, on a report that the US is weighing new strikes on Iran. On M&A, Ares is taking XPLR Infrastructure private at 11 dollars a unit, Trane is buying Baltimore Aircoil for 6.75 billion, and DuPont is buying Nelipak for 1.6 billion. With rates this high, cash-rich strategics have the edge over leveraged buyers.",
  "quiz": [
   {
    "q": "Where did the 10-year Treasury close on Thu 31 Dec?",
@@ -273,7 +258,7 @@
   {
    "q": "What's your read on rates right now?",
    "kind": "coffee",
-   "a": "The 10-year closed 2026 at 5.21%, up 15 bp on the day, and the Fed funds range is 4.00–4.25% after a 25 bp hike on 10 Dec. Futures show about 90% odds of another hike on 27 Jan. Higher financing costs favor cash-rich strategics over leveraged buyers.",
+   "a": "The 10-year closed 2026 at 5.21%, up 15 bp on the day, and the Fed funds range is 4.00–4.25% after a 25 bp hike on 9 Dec. Investors expect another hike at the 27 Jan meeting. Higher financing costs favor cash-rich strategics over leveraged buyers.",
    "tip": "Mention the 27 Jan FOMC as the next catalyst."
   },
   {
@@ -296,7 +281,7 @@
   {
    "q": "How do hike odds affect LBO math?",
    "kind": "interview",
-   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.21% and about 90% odds of a January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 356 bp on 30 Dec, so credit is still open. Strategic buyers with cash have an edge."
+   "a": "With Fed funds at 4.00–4.25%, the 10-year at 5.21% and a widely expected January hike, debt costs more, so sponsors can pay less for the same returns or need more equity. HY spreads were 356 bp on 30 Dec, so credit is still open. Strategic buyers with cash have an edge."
   },
   {
    "q": "Why would Trane pay about 16x EBITDA for Baltimore Aircoil?",
@@ -342,18 +327,23 @@
    "paywall": false
   },
   {
+   "t": "Federal Reserve: FOMC statement, 9 Dec 2026",
+   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "paywall": false
+  },
+  {
+   "t": "Reuters via Devdiscourse: Wall St Week Ahead, jobs data and early 2027",
+   "u": "https://www.devdiscourse.com/article/international/4027506-wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks",
+   "paywall": false
+  },
+  {
+   "t": "Regards of Wall Street: December jobs report, 8 Jan 2027",
+   "u": "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast",
+   "paywall": false
+  },
+  {
    "t": "Federal Reserve: Open market operations",
    "u": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
-   "paywall": false
-  },
-  {
-   "t": "Investing.com: Fed rate monitor",
-   "u": "https://www.investing.com/central-banks/fed-rate-monitor",
-   "paywall": false
-  },
-  {
-   "t": "BLS: Employment Situation release schedule",
-   "u": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "paywall": false
   },
   {
@@ -404,11 +394,6 @@
   {
    "t": "EconoTimes: DuPont agrees to buy Nelipak for $1.625 billion",
    "u": "https://econotimes.com/DuPont-Agrees-to-Buy-Nelipak-Corporation-for-1-625-Billion-1788384",
-   "paywall": false
-  },
-  {
-   "t": "NGL Energy Partners 8-K exhibit: sale of Grand Mesa Pipeline and other assets",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001504461/000150446126000023/exhibit991saleofgrandmesa.htm",
    "paywall": false
   }
  ]
